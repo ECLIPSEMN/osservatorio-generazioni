@@ -3,3 +3,5 @@ dist/
 .astro/
 data-staging/
 .env
+smoke-*.png
+lh.json

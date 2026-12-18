@@ -272,8 +272,10 @@ export function createGlobe(o: GlobeOpts) {
         li.append(l, document.createElement('br'), s); ul.append(li);
       }); panel.append(ul);
     }
-    const pa = document.createElement('a'); pa.className = 'btn'; pa.href = `${o.base}/paesi/${iso}/`; pa.textContent = 'Scheda Paese →'; pa.style.marginTop = '.8rem';
-    panel.append(pa);
+    if (o.casi.some((c) => c.p === iso)) {
+      const pa = document.createElement('a'); pa.className = 'btn'; pa.href = `${o.base}/paesi/${iso}/`; pa.textContent = 'Scheda Paese →'; pa.style.marginTop = '.8rem';
+      panel.append(pa);
+    }
     panel.classList.add('open'); if (focus) close.focus({ preventScroll: true });
   }
   function closePanel() { selected = null; panel.classList.remove('open'); dirty = true; }

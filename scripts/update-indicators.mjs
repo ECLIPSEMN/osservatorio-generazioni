@@ -12,7 +12,7 @@ const ES = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data'
 
 async function jget(u) {
   for (let i = 0; i < 3; i++) {
-    try { const r = await fetch(u, { headers: { 'User-Agent': 'osservatorio-generazioni-updater' } }); if (r.ok) return await r.json(); } catch {}
+    try { const r = await fetch(u, { headers: { 'User-Agent': 'osservatorio-generazioni-updater' }, signal: AbortSignal.timeout(60000) }); if (r.ok) return await r.json(); } catch {}
     await new Promise((r) => setTimeout(r, 1500));
   }
   throw new Error('fetch fallito: ' + u);
@@ -41,7 +41,7 @@ async function eurostat(code, filters) {
 async function worldbank(code) {
   const res = {}; let page = 1, pages = 1;
   do {
-    const j = await jget(`https://api.worldbank.org/v2/country/all/indicator/${code}?format=json&per_page=20000&date=2000:2025&page=${page}`);
+    const j = await jget(`https://api.worldbank.org/v2/country/all/indicator/${code}?format=json&per_page=3000&date=2000:2025&page=${page}`);
     pages = j[0].pages;
     for (const r of j[1] ?? []) if (r.value != null && /^[A-Z]{3}$/.test(r.countryiso3code) && paesi[r.countryiso3code]) (res[r.countryiso3code] ??= {})[r.date] = Math.round(r.value * 100) / 100;
     page++;
