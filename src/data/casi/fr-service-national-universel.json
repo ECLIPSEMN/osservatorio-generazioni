@@ -1,0 +1,33 @@
+{
+ "titolo": "Service national universel (SNU): bilancio critico della Cour des comptes",
+ "paese": "FRA",
+ "livello": "nazionale",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "servizio civico",
+  "coesione sociale",
+  "costi",
+  "giovani"
+ ],
+ "problema": "Il governo francese punta a rafforzare coesione sociale e impegno civico dei giovani con un percorso universale, ma l'attuazione è stata sperimentale e a larga scala difficile.",
+ "politica": "Il SNU è sperimentato dal 2019 e prevede un soggiorno di coesione e successive fasi di impegno per i giovani. La Corte dei conti ha esaminato il bilancio dopo cinque anni, con generalizzazione prevista dall'autunno 2026.",
+ "ente_responsabile": "Governo francese (Ministero dell'Educazione nazionale)",
+ "anno_avvio": 2019,
+ "risultati": "La Corte dei conti (settembre 2024) parla di assenza di un orizzonte chiaro, obiettivi incerti e mixité sociale non raggiunta: il 46% dei volontari 2023 aveva un genitore militare, poliziotto, gendarme o vigile del fuoco. Il costo per giovane sarebbe di circa 2.900 euro, contro 2.000 stimati dal bilancio 2024; l'intero dispositivo generalizzato costerebbe 3,5-5 miliardi l'anno. Il SNU accoglieva 40.000 giovani nel 2023 su circa 800.000 della classe di età.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "Il rapporto della Cour des comptes (13 settembre 2024), riportato da Public Sénat, giudica incerti obiettivi e costi e segnala problemi organizzativi e di sicurezza.",
+ "fonti": [
+  {
+   "titolo": "Risques pour la sécurité des jeunes, coût largement sous-estimé : la Cour des comptes étrille le déploiement du SNU",
+   "editore": "Public Sénat",
+   "url": "https://www.publicsenat.fr/actualites/societe/risques-pour-la-securite-des-jeunes-cout-largement-sous-estime-la-cour-des-comptes-etrille-le-deploiement-du-snu",
+   "data_pubblicazione": "2024-09-13",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

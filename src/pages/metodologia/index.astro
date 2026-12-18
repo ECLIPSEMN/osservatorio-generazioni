@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCasi, getIndicatori } from '../../lib/data';
+const casi = await getCasi();
+const ind = await getIndicatori();
+const editori = [...new Map(casi.flatMap((c) => c.fonti).map((f) => [f.editore, f.url])).entries()].sort((a, b) => a[0].localeCompare(b[0]));
+---
+<Base title="Metodologia e fonti" description="Come raccogliamo e verifichiamo i dati, come classifichiamo gli esiti, fonti e licenze.">
+  <section class="block"><div class="wrap narrow prose">
+    <h1>Metodologia e fonti</h1>
+    <h2>Come raccogliamo e verifichiamo</h2>
+    <ul>
+      <li>Ogni caso nasce da fonti realmente consultate, preferibilmente ufficiali: governi, UE, OCSE, ONU, Banca Mondiale, istituti di statistica, università, testate autorevoli.</li>
+      <li>I testi sono riassunti originali, brevi. Nulla è inserito se non è verificabile; i casi scartati sono tracciati.</li>
+      <li>Ogni caso ha una <b>data di verifica</b> e almeno un link alla fonte. La build del sito fallisce se un record è incompleto o ha un URL non valido.</li>
+      <li>Nessun caso viene pubblicato senza revisione umana (pull request).</li>
+    </ul>
+    <h2 id="esiti">Classificazione dell’esito</h2>
+    <p>L’esito si basa solo su valutazioni o dati citati nelle fonti. Non deduciamo risultati.</p>
+    <ul>
+      <li><span class="badge e-risultati_positivi">Risultati positivi</span> una valutazione o dati indicano effetti favorevoli sugli obiettivi.</li>
+      <li><span class="badge e-in_corso">In corso</span> la politica è attiva e gli esiti non sono ancora definitivi.</li>
+      <li><span class="badge e-risultati_misti">Risultati misti</span> effetti positivi su alcuni obiettivi e limiti su altri.</li>
+      <li><span class="badge e-in_difficolta">In difficoltà</span> valutazioni, audit o dati documentano criticità, contestazioni o mancato raggiungimento degli obiettivi.</li>
+      <li><span class="badge e-non_ancora_valutato">Non ancora valutato</span> non esiste una valutazione nelle fonti consultate.</li>
+    </ul>
+    <h2>Aggiornamenti</h2>
+    <p>Gli indicatori si aggiornano ogni giorno da API ufficiali (Eurostat, Banca Mondiale); i link delle fonti sono controllati ogni settimana; nuovi casi sono proposti ogni settimana e pubblicati solo dopo approvazione.</p>
+    <h2>Indicatori ({ind.length})</h2>
+    <ul>{ind.map((i) => <li><a href={i.url_fonte}>{i.nome}</a> — {i.fonte}, dataset <code>{i.codice_dataset}</code>, aggiornato al {i.ultimo_aggiornamento}</li>)}</ul>
+    <h2>Licenze</h2>
+    <p>Eurostat e Banca Mondiale: CC BY 4.0, con citazione della fonte. Confini: Natural Earth (pubblico dominio). Le fonti dei casi restano di proprietà degli editori.</p>
+    <h2>Editori delle fonti dei casi ({editori.length})</h2>
+    <ul class="small">{editori.map(([n, u]) => <li>{n}</li>)}</ul>
+  </div></section>
+</Base>

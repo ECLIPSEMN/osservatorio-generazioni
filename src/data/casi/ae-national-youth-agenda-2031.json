@@ -1,0 +1,41 @@
+{
+ "titolo": "National Youth Agenda 2031 degli Emirati Arabi Uniti",
+ "paese": "ARE",
+ "livello": "nazionale",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "agenda per i giovani",
+  "consigli dei giovani",
+  "carriera",
+  "qualità della vita"
+ ],
+ "problema": "Gli Emirati vogliono dare ai giovani cittadini un ruolo da protagonisti nello sviluppo economico e sociale e nella rappresentanza internazionale del Paese.",
+ "politica": "Lanciata il 3 luglio 2024 dalla Federal Youth Authority, l'agenda fissa cinque obiettivi (crescita economica, valori e comunità, ruolo globale, competenze future, salute e qualità della vita). Tra i traguardi: formare oltre 100 giovani a rappresentare il Paese in organismi internazionali, percorsi di carriera per tutti i giovani, un posto tra i primi 10 Paesi al mondo per qualità della vita giovanile e il raddoppio dei giovani con qualifiche. Il portale ufficiale cita anche consigli dei giovani e giovani nei CdA federali.",
+ "ente_responsabile": "Federal Youth Authority",
+ "anno_avvio": 2024,
+ "risultati": "Nelle fonti lette non compaiono ancora dati di risultato né valutazioni indipendenti: le fonti descrivono obiettivi e strutture. L'orizzonte dell'agenda è il 2031.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le fonti consultate (Gulf News, portale del governo) presentano solo obiettivi e organismi, senza valutazioni o dati di risultato.",
+ "fonti": [
+  {
+   "titolo": "UAE launches National Youth Agenda 2031 to lead country on global stage",
+   "editore": "Gulf News",
+   "url": "https://gulfnews.com/uae/uae-launches-national-youth-agenda-2031-to-lead-country-on-global-stage-1.103407968",
+   "data_pubblicazione": "2024-07-03",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Youth",
+   "editore": "Portale ufficiale del governo degli Emirati (u.ae)",
+   "url": "https://u.ae/en/information-and-services/social-affairs/Priority-groups/youth",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

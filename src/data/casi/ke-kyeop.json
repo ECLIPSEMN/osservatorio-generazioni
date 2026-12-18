@@ -1,0 +1,53 @@
+{
+ "titolo": "Kenya Youth Employment and Opportunities Project (KYEOP)",
+ "paese": "KEN",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "imprenditoria-giovanile",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "giovani vulnerabili",
+  "formazione",
+  "tirocini",
+  "sovvenzioni alle imprese"
+ ],
+ "problema": "In Kenya molti giovani vulnerabili non hanno competenze spendibili né accesso a opportunità di lavoro o di avvio d'impresa.",
+ "politica": "Progetto approvato dalla Banca Mondiale nel 2016 con un credito IDA di 150 milioni di dollari. Offre formazione e tirocini presso artigiani, servizi di sviluppo d'impresa e sovvenzioni, più un pilota di finanziamento basato sui risultati per i giovani difficili da raggiungere. Il successore NYOTA, da 229 milioni di dollari, punta a 800.000 giovani.",
+ "ente_responsabile": "Governo del Kenya con la Banca Mondiale (IDA)",
+ "anno_avvio": 2016,
+ "budget": {
+  "importo": 150000000,
+  "valuta": "USD",
+  "nota": "Credito IDA approvato il 20 maggio 2016."
+ },
+ "risultati": "Il progetto ha raggiunto 310.889 giovani contro un obiettivo di 280.500 e, secondo il rapporto della Banca Mondiale, l'86% dei beneficiari era occupato (obiettivo 75%), con redditi mensili medi saliti da 10.970 a 13.793 scellini. Una scheda del 2025 cita anche valutazioni d'impatto con maggiore sopravvivenza delle imprese. Sono dati di rendicontazione della stessa Banca Mondiale.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "Le schede di risultati della Banca Mondiale (2023, 2025) riportano obiettivi superati e valutazioni d'impatto favorevoli; sono fonti del finanziatore, non di un valutatore esterno.",
+ "fonti": [
+  {
+   "titolo": "Creating employment opportunities for vulnerable youth in Kenya",
+   "editore": "World Bank",
+   "url": "https://www.worldbank.org/en/results/2023/10/02/creating-employment-opportunities-for-vulnerable-youth-in-kenya",
+   "data_pubblicazione": "2023-10-02",
+   "lingua": "en"
+  },
+  {
+   "titolo": "The Youth Dividend: Investing in Kenya's Next Generation",
+   "editore": "World Bank",
+   "url": "https://www.worldbank.org/en/results/2025/04/15/the-youth-dividend-investing-in-kenya-s-next-generation",
+   "data_pubblicazione": "2025-04-15",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Restructuring Paper: Kenya Youth Employment and Opportunities (P151831)",
+   "editore": "World Bank",
+   "url": "http://documents1.worldbank.org/curated/en/099132207282222739/txt/P1518310ea65620eb0acf50213b899c10ca.txt",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

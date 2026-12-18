@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import Tag from '../../components/Tag.astro';
+import CaseCard from '../../components/CaseCard.astro';
+import { getCasi, ESITO_LABEL, LIVELLO_LABEL, nomePaese, temaById, url } from '../../lib/data';
+export async function getStaticPaths() {
+  const casi = await getCasi();
+  return casi.map((c) => ({ params: { id: c.id }, props: { c, casi } }));
+}
+const { c, casi } = Astro.props;
+const simili = casi.filter((x) => x.id !== c.id).map((x) => ({ x, s: x.temi.filter((t: string) => c.temi.includes(t)).length * 2 + x.parole_chiave.filter((k: string) => c.parole_chiave.includes(k)).length + (x.paese === c.paese ? 1 : 0) })).filter((r) => r.s > 0).sort((a, b) => b.s - a.s).slice(0, 3).map((r) => r.x);
+const fmt = (d: string) => new Date(d).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+const budget = c.budget ? `${new Intl.NumberFormat('it-IT').format(c.budget.importo)} ${c.budget.valuta}${c.budget.nota ? ` (${c.budget.nota})` : ''}` : 'Non noto';
+---
+<Base title={c.titolo} description={c.problema.slice(0, 155)}>
+  <article class="wrap narrow case-head">
+    <p class="eyebrow"><a href={url(`paesi/${c.paese}/`)}>{nomePaese(c.paese)}</a>{c.regione ? ` · ${c.regione}` : ''} · {LIVELLO_LABEL[c.livello]}</p>
+    <h1>{c.titolo}</h1>
+    <p><span class={`badge e-${c.esito}`}>{ESITO_LABEL[c.esito]}</span></p>
+    <dl class="kv">
+      <div><dt>Ente responsabile</dt><dd>{c.ente_responsabile}</dd></div>
+      <div><dt>Anno di avvio</dt><dd>{c.anno_avvio ?? "Non indicato nelle fonti"}</dd></div>
+      <div><dt>Budget</dt><dd>{budget}</dd></div>
+      <div><dt>Temi</dt><dd>{c.temi.map((t: string) => <a href={url(`temi/${t}/`)}>{temaById(t).nome}</a>).reduce((a: any, b: any) => [a, ', ', b])}</dd></div>
+    </dl>
+    <div class="prose">
+      <h2>Il problema</h2><p>{c.problema}</p>
+      <h2>La politica adottata</h2><p>{c.politica}</p>
+      <h2>Risultati</h2><p>{c.risultati}</p>
+      <div class="callout"><b>Perché questo esito: </b>{c.motivazione_esito}</div>
+      <h2>Parole chiave</h2>
+      <p>{c.parole_chiave.map((k: string) => <><Tag label={k} />{' '}</>)}</p>
+      <h2>Fonti</h2>
+      <ul class="src-list">
+        {c.fonti.map((f: any) => <li><a href={f.url} rel="noopener" target="_blank">{f.titolo}</a> — {f.editore}{f.data_pubblicazione ? `, ${f.data_pubblicazione}` : ''} <span class="chip">{f.lingua.toUpperCase()}</span></li>)}
+      </ul>
+      <p class="small muted">Data di verifica: <time datetime={c.data_verifica}>{fmt(c.data_verifica)}</time> · aggiunto il {fmt(c.aggiunto_il)}. Testo riassunto dall’osservatorio; per i dettagli fai riferimento alle fonti. <a href={url('metodologia/#esiti')}>Come classifichiamo gli esiti</a>.</p>
+    </div>
+  </article>
+  {simili.length > 0 && <section class="block"><div class="wrap"><h2>Casi simili</h2><div class="grid">{simili.map((s) => <CaseCard c={s} />)}</div></div></section>}
+</Base>

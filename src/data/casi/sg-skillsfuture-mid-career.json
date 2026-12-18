@@ -1,0 +1,33 @@
+{
+ "titolo": "Singapore: SkillsFuture Level-Up, crediti e indennità per la formazione",
+ "paese": "SGP",
+ "livello": "nazionale",
+ "temi": [
+  "istruzione-competenze",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "SkillsFuture",
+  "formazione continua",
+  "riqualificazione",
+  "mid-career"
+ ],
+ "problema": "L'evoluzione dell'economia richiede aggiornamento continuo delle competenze, ma costi e rinuncia al reddito frenano la formazione degli adulti.",
+ "politica": "SkillsFuture Credit (Mid-Career) assegna dal maggio 2024 un contributo di 4.000 dollari singaporiani ai cittadini di 40 anni e oltre, in aggiunta a sussidi fino al 90% sui corsi. Dal maggio 2025 un'indennità mensile pari al 50% del reddito medio, fino a 3.000 dollari, copre la formazione a tempo pieno per un massimo di 24 mesi nella vita.",
+ "ente_responsabile": "Ministry of Education; SkillsFuture Singapore",
+ "anno_avvio": 2024,
+ "risultati": "Dal maggio 2024 all'aprile 2025 oltre 36.000 cittadini hanno usato il credito, per più di 24 milioni di dollari. I partecipanti ai programmi di transizione di carriera sono passati da circa 1.500 a 8.500. Circa il 55% dei quasi 4.300 disoccupati formati tra 2022 e 2024 ha trovato lavoro entro sei mesi. Il Ministero non fornisce ancora dati occupazionali specifici sul programma.",
+ "esito": "in_corso",
+ "motivazione_esito": "La risposta parlamentare MOE del 25 settembre 2025 riporta dati di utilizzo e un tasso di inserimento del 55%, ma ammette che i risultati occupazionali sono ancora in monitoraggio.",
+ "fonti": [
+  {
+   "titolo": "Career impact of SkillsFuture Credits, Mid-Career Training Allowance and Level-Up Programme",
+   "editore": "Ministry of Education, Singapore",
+   "url": "https://www.moe.gov.sg/news/parliamentary-replies/20250925-career-impact-of-skillsfuture-credits-mid-career-training-allowance-and-level-up-programme",
+   "data_pubblicazione": "2025-09-25",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

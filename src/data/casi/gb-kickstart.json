@@ -1,0 +1,39 @@
+{
+ "titolo": "Kickstart Scheme: posti di lavoro sovvenzionati per giovani a rischio di disoccupazione di lungo periodo",
+ "paese": "GBR",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "NEET",
+  "sussidio all'assunzione",
+  "disoccupazione giovanile",
+  "Universal Credit"
+ ],
+ "problema": "Con la pandemia di COVID-19 i giovani di 16-24 anni che ricevevano l'Universal Credit rischiavano la disoccupazione di lungo periodo.",
+ "politica": "Il governo ha finanziato ai datori di lavoro posti di sei mesi, coprendo il 100% del salario minimo nazionale per 25 ore settimanali, per giovani di 16-24 anni in Universal Credit. I posti sono partiti da settembre 2020 e il programma si è chiuso a marzo 2022.",
+ "ente_responsabile": "Department for Work and Pensions (DWP)",
+ "anno_avvio": 2020,
+ "risultati": "Una valutazione quantitativa del DWP (ottobre 2024) stima 11 punti percentuali in più di giovani occupati senza sussidio a due anni rispetto a un gruppo di confronto e 3 punti in meno in Universal Credit. Il saldo costi-benefici per l'Erario è di 0,27 sterline per sterlina spesa a due anni e 0,49 a cinque anni; includendo tutte le prospettive sale a 1,18 e 3,15. Sono stati 163.000 i posti attivati.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "La valutazione d'impatto del DWP (ottobre 2024) trova un effetto positivo sull'occupazione stabile a due anni; la valutazione di processo del 2023 conferma esiti iniziali positivi.",
+ "fonti": [
+  {
+   "titolo": "Kickstart Scheme: a quantitative impact assessment - executive summary",
+   "editore": "GOV.UK (DWP)",
+   "url": "https://www.gov.uk/government/publications/kickstart-scheme-a-quantitative-impact-assessment/executive-summary-kickstart-scheme-a-quantitative-impact-assessment",
+   "data_pubblicazione": "2024-10-07",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Kickstart Scheme: process evaluation - summary",
+   "editore": "GOV.UK (DWP)",
+   "url": "https://www.gov.uk/government/publications/kickstart-scheme-process-evaluation/kickstart-scheme-process-evaluation-summary",
+   "data_pubblicazione": "2023-07-21",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCasi, TEMI, ESITO_LABEL, LIVELLO_LABEL, nomePaese, temaById, url } from '../../lib/data';
+const casi = await getCasi();
+const paesi = [...new Set(casi.map((c) => c.paese))].sort((a, b) => nomePaese(a).localeCompare(nomePaese(b), 'it'));
+---
+<Base title="Casi studio" description="Elenco filtrabile dei casi studio verificati sulle politiche generazionali.">
+  <section class="block"><div class="wrap">
+    <h1>Casi studio</h1>
+    <p class="muted">Ogni scheda riassume un problema, la politica adottata, i risultati documentati e rimanda alle fonti.</p>
+    <form class="filters" id="f" onsubmit="return false">
+      <label>Cerca<input type="search" name="q" placeholder="Parola chiave…" /></label>
+      <label>Paese<select name="paese"><option value="">Tutti</option>{paesi.map((p) => <option value={p}>{nomePaese(p)}</option>)}</select></label>
+      <label>Tema<select name="tema"><option value="">Tutti</option>{TEMI.map((t) => <option value={t.id}>{t.nome}</option>)}</select></label>
+      <label>Esito<select name="esito"><option value="">Tutti</option>{Object.entries(ESITO_LABEL).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+      <label>Livello<select name="livello"><option value="">Tutti</option>{Object.entries(LIVELLO_LABEL).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+      <label>Ordina per<select name="ord"><option value="paese">Paese</option><option value="anno">Anno (recenti)</option><option value="titolo">Titolo</option><option value="esito">Esito</option><option value="livello">Livello</option></select></label>
+    </form>
+    <p class="muted small" id="n" aria-live="polite"></p>
+    <div class="table-wrap">
+      <table id="t">
+        <thead><tr><th>Caso</th><th>Paese</th><th>Tema</th><th>Esito</th><th>Anno</th><th>Livello</th></tr></thead>
+        <tbody>
+          {casi.map((c) => (
+            <tr data-paese={c.paese} data-tema={c.temi.join(' ')} data-esito={c.esito} data-livello={c.livello} data-anno={c.anno_avvio ?? 0} data-titolo={c.titolo} data-pn={nomePaese(c.paese)} data-q={[c.titolo, c.parole_chiave.join(' '), c.problema, c.politica].join(' ')}>
+              <td><a href={url(`casi/${c.id}/`)}><b>{c.titolo}</b></a></td>
+              <td>{nomePaese(c.paese)}{c.regione ? <span class="muted"> · {c.regione}</span> : ''}</td>
+              <td>{c.temi.map((t) => temaById(t).nome).join(', ')}</td>
+              <td><span class={`badge e-${c.esito}`}>{ESITO_LABEL[c.esito]}</span></td>
+              <td>{c.anno_avvio ?? "n.d."}</td>
+              <td>{LIVELLO_LABEL[c.livello]}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div></section>
+  <script>
+    const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const f = document.getElementById('f') as HTMLFormElement;
+    const body = document.querySelector('#t tbody')!;
+    const rows = [...body.querySelectorAll<HTMLTableRowElement>('tr')];
+    const order = ['risultati_positivi', 'in_corso', 'risultati_misti', 'in_difficolta', 'non_ancora_valutato'];
+    const apply = () => {
+      const d = new FormData(f); const q = norm((d.get('q') as string) || '');
+      const [p, t, e, l] = ['paese', 'tema', 'esito', 'livello'].map((k) => d.get(k) as string);
+      let vis = rows.filter((r) => {
+        const ok = (!p || r.dataset.paese === p) && (!t || r.dataset.tema!.split(' ').includes(t)) && (!e || r.dataset.esito === e) && (!l || r.dataset.livello === l) && (!q || q.split(/\s+/).every((w) => norm(r.dataset.q!).includes(w)));
+        r.hidden = !ok; return ok;
+      });
+      const o = d.get('ord') as string;
+      const key: Record<string, (r: HTMLElement) => any> = { paese: (r) => r.dataset.pn, anno: (r) => -r.dataset.anno!, titolo: (r) => r.dataset.titolo, esito: (r) => order.indexOf(r.dataset.esito!), livello: (r) => r.dataset.livello };
+      vis.sort((a, b) => { const x = key[o](a), y = key[o](b); return typeof x === 'number' ? x - y : String(x).localeCompare(String(y), 'it'); }).forEach((r) => body.append(r));
+      document.getElementById('n')!.textContent = `${vis.length} casi su ${rows.length}`;
+    };
+    f.addEventListener('input', apply); apply();
+    const sp = new URLSearchParams(location.search); sp.forEach((v, k) => { const el = f.elements.namedItem(k) as HTMLInputElement | null; if (el) el.value = v; }); apply();
+  </script>
+</Base>

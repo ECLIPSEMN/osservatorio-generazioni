@@ -1,0 +1,46 @@
+{
+ "titolo": "Ungdomsgarantien: garanzia giovani di Nav e rilievi della Corte dei conti",
+ "paese": "NOR",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "benessere-salute-mentale"
+ ],
+ "parole_chiave": [
+  "garanzia giovani",
+  "NEET",
+  "Nav",
+  "salute mentale",
+  "sussidi di invalidità"
+ ],
+ "problema": "In Norvegia cresce il numero di giovani che ricevono prestazioni di invalidità o assegni di valutazione lavorativa; la Corte dei conti segnala che la quota è superiore a quella di altri Paesi OCSE.",
+ "politica": "Da luglio 2023 la garanzia per i giovani impegna Nav ad assegnare ai giovani tra 16 e 30 anni che non studiano né lavorano una persona di riferimento fissa, orientamento e coordinamento dei sostegni, con una dotazione iniziale di 175 milioni di corone nel 2023.",
+ "ente_responsabile": "Nav (amministrazione norvegese per lavoro e welfare); Ministero del lavoro e dell'inclusione sociale",
+ "anno_avvio": 2023,
+ "budget": {
+  "importo": 175000000,
+  "valuta": "NOK",
+  "nota": "Stanziamento per il 2023 secondo EU Youth Wiki; non risultano cifre per gli anni successivi nella fonte."
+ },
+ "risultati": "L'audit della Corte dei conti (agosto 2024) su circa 344.000 giovani assistiti da Nav nel 2018-2022 conclude che l'assistenza non contribuisce abbastanza a portare i giovani verso lavoro, istruzione o formazione e che il coordinamento tra Nav e servizi sanitari per chi ha problemi di salute mentale è insufficiente. Raccomanda di garantire il rispetto dell'obbligo di follow-up individuale previsto dalla garanzia. La Youth Wiki non riporta risultati specifici della garanzia del 2023.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "L'audit della Riksrevisjonen (26 agosto 2024) giudica insufficiente l'assistenza di Nav ai giovani fuori da lavoro e istruzione; non è stata trovata una valutazione specifica della garanzia 2023.",
+ "fonti": [
+  {
+   "titolo": "Vocational assistance from the authorities to young people not in employment (Document 3:17, 2023-2024)",
+   "editore": "Riksrevisjonen (Corte dei conti norvegese)",
+   "url": "https://www.riksrevisjonen.no/en/reports2/en-2023-20242/vocational-assistance-from-the-authorities-to-young-people-not-in-employment",
+   "data_pubblicazione": "2024-08-26",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Integration of young people in the labour market - Norway",
+   "editore": "EU Youth Wiki (EACEA)",
+   "url": "https://national-policies.eacea.ec.europa.eu/youthwiki/chapters/norway/36-integration-of-young-people-in-the-labour-market",
+   "data_pubblicazione": "2025-03-27",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

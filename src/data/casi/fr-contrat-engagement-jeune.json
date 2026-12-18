@@ -1,0 +1,39 @@
+{
+ "titolo": "Contrat d'engagement jeune (CEJ)",
+ "paese": "FRA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "NEET",
+  "garanzia giovani",
+  "Missions locales",
+  "accompagnamento intensivo"
+ ],
+ "problema": "In Francia circa 900.000 giovani sono NEET e hanno bisogno di un accompagnamento verso formazione e lavoro più intensivo di quello ordinario.",
+ "politica": "Dal 1 marzo 2022 il CEJ, rivolto ai 16-25 anni, ha sostituito la Garanzia giovani. Prevede in genere sei mesi di accompagnamento con almeno 15 ore settimanali di attività e un'indennità fino a 561,68 euro al mese (dato aprile 2025), tramite Missions locales e France Travail.",
+ "ente_responsabile": "Ministero del lavoro, France Travail e Missions locales",
+ "anno_avvio": 2022,
+ "risultati": "L'IGAS (marzo 2023) ha contato 301.725 giovani entrati nel CEJ a fine gennaio 2023, ma ha rilevato che il 40% non raggiungeva le 15 ore di attività e che il 70% era già seguito dai servizi per l'impiego. L'IPP (gennaio 2026) trova un effetto sull'occupazione a breve termine simile a quello della Garanzia giovani, con rientro al lavoro più rapido e costo medio per giovane inferiore del 17%; l'effetto assoluto non è misurabile perché la misura è stata estesa senza fase pilota.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Valutazione d'avvio dell'IGAS (2023) e studio IPP (gennaio 2026) indicano risultati comparabili alla Garanzia giovani a costo inferiore, con limiti di intensità e di copertura e senza misura dell'effetto assoluto.",
+ "fonti": [
+  {
+   "titolo": "The impact of the Youth Engagement Contract on beneficiaries' career progression (IPP Report no. 63)",
+   "editore": "Institut des politiques publiques (IPP)",
+   "url": "https://www.ipp.eu/en/publication/the-impact-of-the-youth-engagement-contract-on-beneficiaries-career-progression-professional-trajectories/",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Evaluation d'étape de l'accompagnement des jeunes dans le cadre du contrat engagement jeunes",
+   "editore": "IGAS - Inspection générale des affaires sociales",
+   "url": "https://igas.gouv.fr/sites/igas/files/2024-04/Evaluation%20d%E2%80%99%C3%A9tape%20de%20l%E2%80%99accompagnement%20des%20jeunes%20dans%20le%20cadre%20du%20contrat%20engagement%20jeunes.pdf",
+   "data_pubblicazione": "2023-03-01",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

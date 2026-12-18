@@ -1,0 +1,41 @@
+{
+ "titolo": "Ohjaamo: centri di orientamento a bassa soglia per under 30",
+ "paese": "FIN",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "benessere-salute-mentale",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "NEET",
+  "sportello unico",
+  "orientamento",
+  "servizi multisettoriali",
+  "under 30"
+ ],
+ "problema": "I giovani che non studiano né lavorano si trovano spesso davanti a servizi frammentati (lavoro, istruzione, sussidi, salute) e faticano a sapere a chi rivolgersi.",
+ "politica": "Gli Ohjaamo sono centri di servizio congiunto a bassa soglia, aperti a tutte le persone sotto i 30 anni, che offrono gratuitamente consulenza e orientamento su studio, lavoro, capacità personali e benessere. L'organizzazione delle condizioni operative spetta alle autorità locali per l'occupazione.",
+ "ente_responsabile": "Servizi pubblici per l'impiego finlandesi (Työmarkkinatori) e autorità locali per l'occupazione",
+ "risultati": "Nel 2025 sono state registrate circa 215.000 visite di giovani (121.000 consulenze individuali e 94.000 contatti in attività di gruppo ed eventi). I motivi più frequenti sono lavoro (36%), istruzione (31%) e benessere psicologico (27%). Nel 2025 sono stati aperti 19 nuovi centri, un record. Le fonti consultate non riportano una valutazione d'impatto sull'occupazione dei giovani.",
+ "esito": "in_corso",
+ "motivazione_esito": "La pagina di monitoraggio 2025 di Työmarkkinatori mostra un servizio attivo e in espansione, ma non riporta una valutazione d'impatto.",
+ "fonti": [
+  {
+   "titolo": "One-Stop Guidance Center visitor statistics 2025",
+   "editore": "Työmarkkinatori (servizio pubblico per il mercato del lavoro, Finlandia)",
+   "url": "https://tyomarkkinatori.fi/en/employment-and-statistics/evaluation-and-research/monitoring-of-multisectoral-services/one-stop-guidance-center/one-stop-guidance-center-visitor-statistics-2025",
+   "data_pubblicazione": "2026-06-16",
+   "lingua": "en"
+  },
+  {
+   "titolo": "One-Stop Guidance Center (monitoring of multisectoral services)",
+   "editore": "Työmarkkinatori",
+   "url": "https://tyomarkkinatori.fi/en/employment-and-statistics/evaluation-and-research/monitoring-of-multisectoral-services/one-stop-guidance-center",
+   "data_pubblicazione": "2025-02-21",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

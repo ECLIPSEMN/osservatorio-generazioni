@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import CaseCard from '../../components/CaseCard.astro';
+import ChartCard from '../../components/ChartCard.astro';
+import { getCasi, TEMI, url } from '../../lib/data';
+export function getStaticPaths() { return TEMI.map((t) => ({ params: { id: t.id }, props: { t } })); }
+const { t } = Astro.props;
+const casi = (await getCasi()).filter((c) => c.temi.includes(t.id));
+---
+<Base title={t.nome} description={t.descrizione}>
+  <section class="block"><div class="wrap narrow" style="max-width:none">
+    <p class="eyebrow">Tema</p><h1>{t.nome}</h1>
+    <div class="prose"><h2>Definizione</h2><p>{t.definizione}</p><h2>Perché è un problema</h2><p>{t.perche}</p></div>
+    {t.indicatori.length > 0 && <><h2>Indicatori a confronto</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(340px,1fr))">{t.indicatori.map((i: string) => <ChartCard ind={i} />)}</div></>}
+    <h2>Casi collegati ({casi.length})</h2>
+    <div class="grid">{casi.map((c, i) => <CaseCard c={c} delay={Math.min(i, 8) * 40} />)}</div>
+  </div></section>
+</Base>

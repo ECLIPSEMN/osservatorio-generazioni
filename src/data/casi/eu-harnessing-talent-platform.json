@@ -1,0 +1,40 @@
+{
+ "titolo": "Piattaforma Harnessing Talent per le regioni in declino demografico",
+ "paese": "EUU",
+ "livello": "ue",
+ "temi": [
+  "spopolamento-aree-interne",
+  "fuga-talenti-rientro"
+ ],
+ "parole_chiave": [
+  "declino demografico",
+  "trappola dei talenti",
+  "regioni",
+  "assistenza tecnica"
+ ],
+ "problema": "82 regioni di 16 Stati UE (quasi il 30% della popolazione) perdono popolazione in eta' lavorativa e hanno una quota stagnante di laureati; 46 di esse sono in una 'trappola dello sviluppo dei talenti'.",
+ "politica": "Piattaforma e Talent Booster Mechanism della Commissione: nel pilastro 1 assistenza tecnica a 11 regioni in trappola (80 giorni-esperto ciascuna), tra cui Lodzkie (PL), Peloponneso (EL), Dél-Dunántúl (HU), Croazia continentale, Alentejo (PT), Vest (RO), Yugoiztochen (BG), Moravia-Slesia (CZ), con diagnosi, rapporti di attuazione e roadmap strategiche.",
+ "ente_responsabile": "Commissione europea - DG REGIO",
+ "anno_avvio": 2023,
+ "risultati": "Ogni regione ha prodotto diagnosi, rapporto di attuazione e roadmap; a novembre 2025 e' uscito un playbook. La pagina ufficiale non riporta risultati quantificati (persone trattenute o fondi impegnati).",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le pagine della Commissione elencano prodotti e output ma nessun risultato quantificato o valutazione.",
+ "fonti": [
+  {
+   "titolo": "Harnessing Talent Platform - background",
+   "editore": "Commissione europea - DG REGIO",
+   "url": "https://ec.europa.eu/regional_policy/policy/communities-and-networks/harnessing-talent-platform/background_en",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Pillar 1 pilot project: 11 regions to harness talent",
+   "editore": "Commissione europea - DG REGIO",
+   "url": "https://ec.europa.eu/regional_policy/policy/communities-and-networks/harnessing-talent-platform/support-on-the-ground/pillar-1-pilot-project-11-regions-harness-talent_en",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

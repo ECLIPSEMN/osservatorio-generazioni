@@ -1,0 +1,40 @@
+{
+ "titolo": "Canada Summer Jobs: sussidi salariali per il primo lavoro estivo dei giovani",
+ "paese": "CAN",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "sussidio salariale",
+  "lavoro estivo",
+  "giovani 15-30",
+  "primo impiego"
+ ],
+ "problema": "I giovani senza esperienza lavorativa faticano a entrare nel mercato del lavoro e molte organizzazioni, soprattutto piccole e non profit, non hanno risorse per assumerli nei mesi estivi.",
+ "politica": "Il governo federale finanzia sussidi salariali ai datori di lavoro (non profit, settore pubblico e imprese private con al massimo 50 dipendenti a tempo pieno) che assumono giovani tra 15 e 30 anni per un lavoro estivo retribuito. Il programma fa parte della Youth Employment and Skills Strategy. (L'anno indicato corrisponde alla coorte di partecipanti valutata, 2019-2020, non alla creazione del programma.)",
+ "ente_responsabile": "Employment and Social Development Canada (ESDC)",
+ "anno_avvio": 2019,
+ "risultati": "Una valutazione tecnica di ESDC su circa 52.000 partecipanti (2019-2020) li confronta con giovani simili che hanno ricevuto solo servizi di orientamento: nel secondo anno dopo il programma la probabilita di avere un impiego e superiore di circa 10,9 punti percentuali e i redditi da lavoro crescono di 2.321 dollari. Cala anche la dipendenza da sussidi di disoccupazione e assistenza sociale. Il primo anno dopo il programma mostra invece un calo dei redditi, attribuito in parte al ritorno a scuola.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "Il rapporto tecnico di ESDC e la valutazione orizzontale della strategia indicano effetti positivi su occupazione e redditi nel secondo anno successivo, con la cautela che l'orizzonte e di due anni.",
+ "fonti": [
+  {
+   "titolo": "Technical report: Estimating the incremental impact of Canada Summer Jobs",
+   "editore": "Employment and Social Development Canada",
+   "url": "https://www.canada.ca/en/employment-social-development/corporate/reports/technical/incremental-impact-canada-summer-jobs.html",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Canada Summer Jobs: what this program offers",
+   "editore": "Employment and Social Development Canada",
+   "url": "https://www.canada.ca/en/employment-social-development/services/funding/canada-summer-jobs/overview.html",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

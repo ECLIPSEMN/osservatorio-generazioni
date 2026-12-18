@@ -1,0 +1,32 @@
+{
+ "titolo": "Svizzera: formazione professionale duale (apprendistato)",
+ "paese": "CHE",
+ "livello": "nazionale",
+ "temi": [
+  "istruzione-competenze",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "apprendistato",
+  "formazione duale",
+  "disoccupazione giovanile",
+  "formazione professionale"
+ ],
+ "problema": "Passare dalla scuola al lavoro è un punto critico per i giovani; servono percorsi che colleghino subito competenze e imprese.",
+ "politica": "Dopo la scuola dell'obbligo, circa due terzi dei giovani seguono un percorso professionale con formazione in azienda e a scuola per circa 250 professioni. Imprese e associazioni di settore definiscono le professioni e offrono i posti, mentre lo Stato svolge un ruolo di mediazione nella scelta del mestiere e nell'incentivare le aziende.",
+ "ente_responsabile": "Confederazione, Cantoni e organizzazioni del mondo del lavoro",
+ "risultati": "Nel 2025 erano in formazione circa 215.000 apprendisti e circa 65.000 hanno concluso il percorso. A fine 2025 la disoccupazione giovanile svizzera era del 9,3%, contro 11,2% della media OCSE e 14,7% dell'UE. Il confronto è fornito dal governo e non è una valutazione causale; nel 2020 solo l'8% delle imprese formava apprendisti.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "La pagina ufficiale admin.ch riporta una disoccupazione giovanile inferiore alle medie OCSE e UE, senza attribuire l'effetto in modo causale al solo sistema duale.",
+ "fonti": [
+  {
+   "titolo": "Vocational education and training in Switzerland",
+   "editore": "Confederazione svizzera (admin.ch)",
+   "url": "https://www.admin.ch/en/vocational-education-and-training-in-switzerland",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

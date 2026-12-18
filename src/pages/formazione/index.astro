@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/data';
+const moduli = [
+  { t: 'Modulo 1 · Che cosa sono le politiche generazionali', p: ['Le politiche generazionali riguardano il modo in cui istituzioni e società distribuiscono opportunità, risorse e oneri tra giovani, adulti e anziani, oggi e nel tempo.', 'Si dividono in politiche per i giovani (lavoro, casa, istruzione), per le famiglie (natalità, cura), per l’invecchiamento e per l’equità tra generazioni presenti e future.'], l: [['OECD Youth Policy Toolkit', 'https://www.oecd.org/en/topics/policy-issues/youth.html']] },
+  { t: 'Modulo 2 · Leggere gli indicatori demografici', p: ['Pochi indicatori bastano per orientarsi: tasso di fecondità totale, indice di vecchiaia, indice di dipendenza degli anziani e saldo migratorio.', 'Vanno sempre letti con anno, territorio e definizione: gli stessi nomi possono nascondere calcoli diversi tra fonti.'], l: [['Eurostat – Demografia', 'https://ec.europa.eu/eurostat/web/population-demography']] },
+  { t: 'Modulo 3 · Giovani, lavoro e NEET', p: ['Il tasso NEET misura la quota di giovani che non lavorano e non studiano; è diverso dalla disoccupazione giovanile, che riguarda solo chi cerca lavoro attivamente.', 'Le politiche tipiche sono le garanzie per i giovani, l’apprendistato e i servizi di orientamento.'], l: [['Eurostat – Statistics Explained', 'https://ec.europa.eu/eurostat/statistics-explained/'], ['Youth Wiki (EACEA)', 'https://youth-wiki.ec.europa.eu/']] },
+  { t: 'Modulo 4 · Territori che si svuotano', p: ['Lo spopolamento è la combinazione di denatalità, invecchiamento ed emigrazione dei giovani. In Italia si parla di aree interne, lontane dai servizi essenziali.', 'Le risposte combinano servizi, connessioni digitali, incentivi alla residenza e sviluppo locale.'], l: [['Agenzia per la Coesione Territoriale', 'https://www.agenziacoesione.gov.it/']] },
+  { t: 'Modulo 5 · Valutare una politica', p: ['Una politica funziona se si può mostrare che ha cambiato qualcosa rispetto a ciò che sarebbe successo senza. Servono obiettivi chiari, dati prima e dopo e, quando possibile, un gruppo di confronto.', 'Per questo l’osservatorio indica “non ancora valutato” quando le fonti non contengono una valutazione.'], l: [['OECD – Policy evaluation', 'https://www.oecd.org/en/topics/policy-issues/public-governance-evaluation.html']] },
+];
+---
+<Base title="Formazione" description="Moduli introduttivi sulle politiche generazionali (versione iniziale).">
+  <section class="block"><div class="wrap narrow">
+    <p><span class="beta">Versione iniziale</span></p>
+    <h1>Formazione</h1>
+    <p class="muted">Cinque moduli brevi per orientarsi. I link rimandano a risorse ufficiali; i contenuti saranno ampliati.</p>
+    {moduli.map((m) => (
+      <section class="card" style="margin:1.2rem 0;box-shadow:none"><h2 style="font-size:1.3rem">{m.t}</h2>{m.p.map((x) => <p>{x}</p>)}<p class="small">Per approfondire: {m.l.map(([n, u], i) => <>{i ? ' · ' : ''}<a href={u} rel="noopener">{n}</a></>)}</p></section>
+    ))}
+    <p><a href={url('glossario/')}>Consulta il glossario →</a></p>
+  </div></section>
+</Base>

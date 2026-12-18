@@ -1,0 +1,38 @@
+{
+ "titolo": "Garanzia europea per l'infanzia (Child Guarantee)",
+ "paese": "EUU",
+ "livello": "ue",
+ "temi": [
+  "equita-intergenerazionale",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "poverta' infantile",
+  "Child Guarantee",
+  "nidi",
+  "FSE+"
+ ],
+ "problema": "Nel 2025 il 24,3% dei minori UE era a rischio di poverta' o esclusione sociale (19,2 milioni), contro il 20,9% della popolazione; i divari di accesso a nidi e servizi restano ampi.",
+ "politica": "La Raccomandazione del Consiglio del 2021 chiede agli Stati di garantire ai bambini in difficolta' accesso gratuito a educazione e cura della prima infanzia, istruzione, un pasto sano a scuola, sanita', alimentazione e alloggio adeguati, con piani nazionali e rapporti biennali.",
+ "ente_responsabile": "Commissione europea e Stati membri",
+ "anno_avvio": 2021,
+ "budget": {
+  "importo": 9600000000,
+  "valuta": "EUR",
+  "nota": "Programmati in FSE+ 2021-2027 sul tema 'poverta' infantile' (6,7 miliardi di quota UE)."
+ },
+ "risultati": "Il documento di lavoro della Commissione (maggio 2026) rileva che il numero di minori a rischio e' calato da 19,8 a 19,2 milioni (2022-2025) ma e' stabile dal 2019, senza progressi verso il sotto-obiettivo 2030; solo Irlanda, Cipro e Svezia hanno raggiunto i target nazionali. Oltre il 30% di minori a rischio in Spagna, Bulgaria e Romania; il 23,6% dei bimbi under 3 poveri e' iscritto al nido contro il 43,9% degli altri.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "Il documento della Commissione del 6 maggio 2026 indica assenza di progressi verso l'obiettivo 2030 e divari di accesso persistenti.",
+ "fonti": [
+  {
+   "titolo": "Commission Staff Working Document reviewing progress in the implementation of the European Child Guarantee (SWD(2026) 772)",
+   "editore": "Commissione europea / Consiglio dell'UE",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-9079-2026-ADD-1/en/pdf",
+   "data_pubblicazione": "2026-05-06",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

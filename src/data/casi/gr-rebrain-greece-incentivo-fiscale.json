@@ -1,0 +1,39 @@
+{
+ "titolo": "Rebrain Greece e sgravio fiscale per chi rientra (Grecia)",
+ "paese": "GRC",
+ "livello": "nazionale",
+ "temi": [
+  "fuga-talenti-rientro"
+ ],
+ "parole_chiave": [
+  "brain drain",
+  "rientro",
+  "sgravio fiscale",
+  "piattaforma digitale"
+ ],
+ "problema": "Dopo la crisi del debito centinaia di migliaia di greci, in gran parte giovani qualificati, sono emigrati; il Paese soffre carenza di lavoratori altamente qualificati.",
+ "politica": "Dal 26 settembre 2023 la piattaforma digitale Rebrain Greece mette in contatto professionisti qualificati greci, in patria e all'estero, con offerte di imprese, e offre uno sportello informativo. Chi rientra puo' beneficiare di un'esenzione del 50% dell'imposta sul reddito da lavoro in Grecia per sette anni.",
+ "ente_responsabile": "Ministero del Lavoro della Grecia",
+ "anno_avvio": 2023,
+ "risultati": "La scheda Eurofound riporta, ad agosto 2024, 2.100 iscritti (1.900 professionisti e 200 imprese), oltre 450 posti pubblicati e 1.500 manifestazioni di interesse. Un sondaggio EKT dell'ottobre 2024 (602 persone) indica che per l'84% gli incentivi fiscali non hanno avuto un ruolo essenziale nella scelta di rientrare; per il 33% l'ostacolo principale sono i salari piu' bassi. Nel 2023 il saldo migratorio e' tornato positivo di circa 15.000 persone, secondo il presidente di SEV.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "I dati di adesione e il saldo migratorio positivo si affiancano a un sondaggio che ridimensiona il peso dell'incentivo fiscale; non esiste una valutazione formale.",
+ "fonti": [
+  {
+   "titolo": "Rebrain Greece Digital Platform (GR-2023-39)",
+   "editore": "Eurofound",
+   "url": "https://static.eurofound.europa.eu/covid19db/cases/GR-2023-39_3877.html",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Brain regain: for the first time in 14 years more people are returning to Greece than leaving",
+   "editore": "Protothema",
+   "url": "https://en.protothema.gr/2025/10/20/brain-regain-for-the-first-time-in-14-years-more-people-are-returning-to-greece-than-leaving",
+   "data_pubblicazione": "2025-10-20",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

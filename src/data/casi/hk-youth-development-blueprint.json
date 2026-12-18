@@ -1,0 +1,42 @@
+{
+ "titolo": "Hong Kong: Youth Development Blueprint",
+ "paese": "HKG",
+ "livello": "nazionale",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "istruzione-competenze",
+  "imprenditoria-giovanile"
+ ],
+ "parole_chiave": [
+  "giovani",
+  "tirocini",
+  "scambi",
+  "imprenditoria",
+  "blueprint"
+ ],
+ "problema": "Il governo di Hong Kong vuole offrire ai giovani prospettive di crescita personale e professionale, rafforzando scambi, tirocini, imprenditorialità e orientamento di vita.",
+ "politica": "Il Blueprint, pubblicato il 20 dicembre 2022, fissa visione e principi di lungo periodo e raccoglie azioni per le diverse fasi di sviluppo dei giovani. È coordinato dalla Youth Development Commission, che riceve periodici aggiornamenti sull'attuazione.",
+ "ente_responsabile": "Youth Development Commission; Home and Youth Affairs Bureau",
+ "anno_avvio": 2022,
+ "risultati": "Alla riunione del 5 maggio 2026 il governo ha riferito circa 160 azioni in corso e circa 130 nuove misure aggiunte dal 2022, giudicate in buon avanzamento. È un resoconto di attuazione redatto dal governo, non una valutazione indipendente degli effetti sui giovani.",
+ "esito": "in_corso",
+ "motivazione_esito": "Il comunicato ufficiale del 5 maggio 2026 descrive l'attuazione delle misure, senza dati di esito o valutazioni esterne.",
+ "fonti": [
+  {
+   "titolo": "Youth Development Commission convenes 21st meeting",
+   "editore": "Governo della RAS di Hong Kong (info.gov.hk)",
+   "url": "https://www.info.gov.hk/gia/general/202605/05/P2026050500655.htm",
+   "data_pubblicazione": "2026-05-05",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Youth Development Commission statement on the Blueprint release",
+   "editore": "Governo della RAS di Hong Kong (info.gov.hk)",
+   "url": "https://www.info.gov.hk/gia/general/202212/20/P2022122000588.htm",
+   "data_pubblicazione": "2022-12-20",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

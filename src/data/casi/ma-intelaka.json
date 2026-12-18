@@ -1,0 +1,33 @@
+{
+ "titolo": "Intelaka: finanziamento garantito per giovani imprenditori in Marocco",
+ "paese": "MAR",
+ "livello": "nazionale",
+ "temi": [
+  "imprenditoria-giovanile",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "credito garantito",
+  "giovani imprenditori",
+  "disoccupazione giovanile",
+  "aree rurali"
+ ],
+ "problema": "A fine 2023 la disoccupazione marocchina era circa il 13% a livello nazionale e il 30% tra i giovani, con una forte perdita di posti nelle aree rurali e un'inattività femminile oltre il 70% (dati citati nella fonte).",
+ "politica": "Lanciato nel 2020, Intelaka offre prestiti bancari garantiti dallo Stato a tassi agevolati, con accompagnamento, a giovani e piccoli imprenditori che non hanno garanzie proprie sufficienti.",
+ "ente_responsabile": "Governo del Marocco, con il sistema bancario",
+ "anno_avvio": 2020,
+ "risultati": "Secondo la stampa circa 35.000 imprenditori sono stati finanziati a maggio 2025. Il governatore della banca centrale ha ricordato che circa il 40% delle richieste è stato rifiutato e che il programma sarà rivisto. Un'indagine indipendente sugli effetti sull'occupazione, con il sostegno della Banca africana di sviluppo, era prevista tra luglio e settembre 2025; qui non risultano esiti pubblicati.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Hespress (maggio 2025) riferisce che la valutazione d'impatto sull'occupazione era ancora da condurre; non sono stati verificati risultati pubblicati.",
+ "fonti": [
+  {
+   "titolo": "« Intelaka » à l'épreuve des faits : une enquête pour mesurer l'impact sur l'emploi",
+   "editore": "Hespress FR",
+   "url": "https://fr.hespress.com/425587-425587.html",
+   "data_pubblicazione": "2025-05-23",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

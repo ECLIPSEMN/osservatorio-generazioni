@@ -1,0 +1,40 @@
+{
+ "titolo": "Australia: Intergenerational Report 2023, proiezioni a 40 anni su invecchiamento e bilancio",
+ "paese": "AUS",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale",
+  "invecchiamento-solidarieta"
+ ],
+ "parole_chiave": [
+  "rapporto intergenerazionale",
+  "invecchiamento",
+  "spesa pubblica",
+  "produttività"
+ ],
+ "problema": "L'invecchiamento della popolazione e la minore crescita della produttività mettono sotto pressione i conti pubblici che le generazioni future dovranno sostenere.",
+ "politica": "Ogni cinque anni circa il Tesoro pubblica un Intergenerational Report che proietta economia e bilancio fino al 2062-63 per orientare le scelte di politica pubblica. L'edizione del 24 agosto 2023 indica invecchiamento, tecnologia, clima, domanda di assistenza e rischi geopolitici tra le cinque grandi forze.",
+ "ente_responsabile": "Treasury, Governo dell'Australia",
+ "anno_avvio": 2023,
+ "risultati": "Secondo l'analisi di un ricercatore UNSW, gli over 65 dovrebbero raggiungere il 23,4% entro il 2063, la crescita della produttività è assunta all'1,2% annuo e la spesa sanitaria sale dal 4,6% al 6,2% del PIL. Il bilancio resterebbe in deficit per gran parte del periodo. È un esercizio di proiezione, non una politica con risultati misurabili.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Il rapporto è uno strumento di analisi e previsione; nelle fonti lette non c'è una valutazione del suo impatto sulle politiche.",
+ "fonti": [
+  {
+   "titolo": "2023 Intergenerational Report",
+   "editore": "Treasury, Government of Australia",
+   "url": "https://treasury.gov.au/publication/2023-intergenerational-report",
+   "data_pubblicazione": "2023-08-24",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Slower ageing, but slower economic growth: the Intergenerational Report",
+   "editore": "UNSW Sydney (da The Conversation)",
+   "url": "https://www.unsw.edu.au/content/unsw-sites/au/en/newsroom/news/2023/08/slower-ageing--but-slower-economic-growth--the-intergenerational.html",
+   "data_pubblicazione": "2023-08-25",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

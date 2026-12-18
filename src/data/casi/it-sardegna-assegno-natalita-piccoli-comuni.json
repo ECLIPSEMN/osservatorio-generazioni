@@ -1,0 +1,40 @@
+{
+ "titolo": "Sardegna: assegno di natalita' (bonus 600 euro) nei piccoli comuni",
+ "paese": "ITA",
+ "regione": "Sardegna",
+ "livello": "regionale",
+ "temi": [
+  "natalita-famiglie",
+  "spopolamento-aree-interne"
+ ],
+ "parole_chiave": [
+  "assegno di natalita'",
+  "bonus bebe'",
+  "spopolamento",
+  "piccoli comuni",
+  "Sardegna"
+ ],
+ "problema": "Calo delle nascite e spopolamento dei piccoli comuni sardi.",
+ "politica": "Per i nati, adottati o in preadozione dal 1 gennaio 2022, la Regione finanzia tramite i comuni sotto i 3.000 abitanti un assegno mensile di 600 euro per il primo figlio e 400 euro per i successivi, senza limiti di ISEE, fino ai 5 anni del bambino. Per averlo i genitori devono risiedere nel comune e mantenervi la residenza per almeno cinque anni. La domanda si presenta al comune.",
+ "ente_responsabile": "Regione Autonoma della Sardegna e comuni",
+ "anno_avvio": 2022,
+ "budget": {
+  "importo": 7100000,
+  "valuta": "EUR",
+  "nota": "Stanziamento per il primo anno, per 275 comuni potenzialmente interessati, secondo L'Unione Sarda."
+ },
+ "risultati": "Nell'ottobre 2022 la sindaca di Guasila giudicava l'aiuto utile ma dubitava che fermasse lo spopolamento, perche' contano sanita', scuole e trasporti; la consigliera di parita' segnalava il rischio di discriminazione per le donne dei comuni piu' grandi. Non ho trovato dati sul numero di beneficiari ne' valutazioni.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le fonti lette contengono solo il disegno della misura e commenti, senza dati di attuazione o valutazioni.",
+ "fonti": [
+  {
+   "titolo": "In Sardegna ora c'e' il bonus bebe'",
+   "editore": "L'Unione Sarda",
+   "url": "https://www.unionesarda.it/3-minuti-con/in-sardegna-ora-ce-il-bonus-bebe-idw61yjb",
+   "data_pubblicazione": "2022-10-04",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

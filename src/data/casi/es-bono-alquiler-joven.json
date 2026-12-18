@@ -1,0 +1,44 @@
+{
+ "titolo": "Bono Alquiler Joven (Spagna)",
+ "paese": "ESP",
+ "livello": "nazionale",
+ "temi": [
+  "casa-autonomia"
+ ],
+ "parole_chiave": [
+  "affitto",
+  "giovani 18-35",
+  "sussidio",
+  "emancipazione abitativa"
+ ],
+ "problema": "In Spagna l'accesso a un'abitazione in affitto e' difficile per i giovani, che rimandano l'uscita dalla casa dei genitori a causa di redditi bassi e canoni elevati.",
+ "politica": "Contributo di 250 euro al mese per due anni a chi ha tra 18 e 35 anni, un reddito regolare inferiore a tre volte l'IPREM e nessuna proprieta' immobiliare, con affitto fino a 600 euro (300 per una stanza). Le richieste sono gestite dalle comunita' autonome, con regole che possono variare; Paesi Baschi e Navarra non lo concedono.",
+ "ente_responsabile": "Ministero dell'Edilizia e Agenda Urbana, gestione delle comunita' autonome",
+ "anno_avvio": 2022,
+ "budget": {
+  "importo": 800000000,
+  "valuta": "EUR",
+  "nota": "800 milioni complessivi dal 2022, di cui 200 milioni aggiuntivi nel 2025 (fonte: Moncloa)."
+ },
+ "risultati": "Il Consiglio della Gioventu' di Spagna (CJE) ha dichiarato in Parlamento nel febbraio 2026 che l'aiuto non raggiunge l'1% dei giovani e circa il 15% dei potenziali beneficiari, per copertura limitata, scarso coordinamento tra regioni e ritardi. Il CJE chiede una misura sostitutiva piu' efficace. Non ho trovato una valutazione ufficiale nazionale.",
+ "esito": "in_corso",
+ "motivazione_esito": "Politica attiva e finanziata; l'unico giudizio sugli esiti trovato e' quello di una organizzazione giovanile (CJE), non una valutazione indipendente.",
+ "fonti": [
+  {
+   "titolo": "Bono Alquiler Joven: que es y quien puede solicitar la ayuda",
+   "editore": "La Moncloa - Ministerio de Vivienda y Agenda Urbana",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2024/251024-bono-alquiler-joven-solicitar-ayuda.aspx",
+   "data_pubblicazione": "2025-11-20",
+   "lingua": "es"
+  },
+  {
+   "titolo": "El Consejo de la Juventud critica que el bono de alquiler joven no alcanza ni al 1% de los jovenes",
+   "editore": "Bolsamania",
+   "url": "https://www.bolsamania.com/noticias/empresas/economia--el-consejo-de-la-juventud-critica-que-el-bono-de-alquiler-joven-no-alcanza-ni-al-1-de-los-jovenes--21729390.html",
+   "data_pubblicazione": "2026-02-17",
+   "lingua": "es"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

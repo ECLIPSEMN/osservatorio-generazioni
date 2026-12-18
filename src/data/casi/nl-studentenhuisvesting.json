@@ -1,0 +1,40 @@
+{
+ "titolo": "Landelijk Actieplan Studentenhuisvesting 2022-2030",
+ "paese": "NLD",
+ "livello": "nazionale",
+ "temi": [
+  "casa-autonomia",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "alloggi studenti",
+  "carenza di alloggi",
+  "edilizia",
+  "affitti"
+ ],
+ "problema": "Nelle città universitarie olandesi mancano stanze e alloggi per studenti, e la carenza rende più difficile studiare lontano da casa.",
+ "politica": "Il piano nazionale punta a 60.000 alloggi aggiuntivi per studenti entro il 2030, con accordi regionali nelle 35 regioni, fondi per costruire più in fretta (49 milioni di euro nel 2025 e 20 milioni nel 2026), incentivi per l'affitto di stanze nelle case private e norme in preparazione su contratti temporanei per studenti.",
+ "ente_responsabile": "Governo olandese (Rijksoverheid) con comuni e istituti di istruzione",
+ "anno_avvio": 2022,
+ "risultati": "Ogni anno vengono realizzati circa 5.000 nuovi alloggi: 5.000 nel 2024 e quasi 5.000 nel 2025. Il governo giudica la costruzione in linea con l'obiettivo, e il monitoraggio 2026 stima la carenza a circa 20.200 alloggi, calata anche per effetto di meno studenti e meno studenti stranieri. Nel 2024 i proprietari privati hanno però ritirato 9.000 unità dal mercato.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "I comunicati del governo (settembre 2025 e 2026) riportano costruzione in linea con il piano ma una carenza ancora ampia e il calo dell'offerta privata.",
+ "fonti": [
+  {
+   "titolo": "Bijna 5.000 nieuwe studentenwoningen in 2025",
+   "editore": "Rijksoverheid.nl",
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/09/03/bijna-5.000-nieuwe-studentenwoningen-in-2025",
+   "data_pubblicazione": "2026-09-03",
+   "lingua": "nl"
+  },
+  {
+   "titolo": "5.000 nieuwe studentenwoningen maar tekort blijft groot",
+   "editore": "Rijksoverheid.nl",
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/09/03/5.000-nieuwe-studentenwoningen-maar-tekort-blijft-groot",
+   "data_pubblicazione": "2025-09-03",
+   "lingua": "nl"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

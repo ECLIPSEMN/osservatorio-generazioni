@@ -1,0 +1,37 @@
+{
+ "titolo": "Piano di alloggi pubblici in affitto (Slovenia)",
+ "paese": "SVN",
+ "livello": "nazionale",
+ "temi": [
+  "casa-autonomia"
+ ],
+ "parole_chiave": [
+  "alloggi pubblici",
+  "affitto",
+  "giovani",
+  "fondo abitativo"
+ ],
+ "problema": "In Slovenia i giovani restano piu' a lungo a casa dei genitori; i prezzi e gli affitti salgono e l'offerta di alloggi pubblici in affitto e' scarsa.",
+ "politica": "Il Governo stanzia 100 milioni di euro l'anno per costruire alloggi pubblici in affitto, con quadro finanziario di lungo periodo per comuni e fondi abitativi e attivazione di terreni pubblici. L'obiettivo e' fino a 20.000 nuove unita' entro il 2035, per circa 150.000 persone; i giovani sono tra i gruppi destinatari.",
+ "ente_responsabile": "Governo della Slovenia - Ministero delle Risorse Naturali e dell'Edilizia",
+ "anno_avvio": 2025,
+ "budget": {
+  "importo": 100000000,
+  "valuta": "EUR",
+  "nota": "Per anno, per la costruzione di alloggi pubblici in affitto (annuncio del 12 settembre 2025)."
+ },
+ "risultati": "La fonte governativa presenta obiettivi (20.000 alloggi entro il 2035) ma non risultati o valutazioni, trattandosi di un programma appena rilanciato.",
+ "esito": "in_corso",
+ "motivazione_esito": "Programma attivo con obiettivi dichiarati e senza ancora dati di risultato.",
+ "fonti": [
+  {
+   "titolo": "Housing policy with new momentum: 100 million annually for public rental housing",
+   "editore": "Governo della Slovenia (gov.si)",
+   "url": "https://www.gov.si/en/news/2025-09-12-housing-policy-with-new-momentum-100-million-annually-for-public-rental-housing/",
+   "data_pubblicazione": "2025-09-12",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

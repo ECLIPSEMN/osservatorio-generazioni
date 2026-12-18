@@ -1,0 +1,39 @@
+{
+ "titolo": "Triple lock sulle pensioni statali e riforma prevista dal 2030",
+ "paese": "GBR",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale",
+  "invecchiamento-solidarieta"
+ ],
+ "parole_chiave": [
+  "pensioni",
+  "triple lock",
+  "equità intergenerazionale",
+  "spesa previdenziale"
+ ],
+ "problema": "La rivalutazione automatica delle pensioni pubbliche sopra l'andamento dei salari sposta costi crescenti sui lavoratori attuali, in un sistema a ripartizione.",
+ "politica": "Il triple lock rivaluta ogni anno la pensione statale in base al valore più alto tra inflazione, crescita dei salari e 2,5%. Il governo ha dichiarato che la garanzia resta per questa legislatura e che dal 2030 la rivalutazione userà il più alto tra inflazione, 2,5% e l'importo necessario a mantenere il valore della pensione rispetto ai salari.",
+ "ente_responsabile": "Department for Work and Pensions (DWP)",
+ "risultati": "Secondo Economics Observatory (2024), che cita stime della House of Commons Library, il triple lock aggiunge circa 10 miliardi di sterline alla spesa pensionistica rispetto a un'indicizzazione solo a prezzi o salari; sostiene anche che oggi pagano i lavoratori e che la misura è politicamente difficile da abolire. Il documento ufficiale sulla riforma non fornisce una stima dei costi.",
+ "esito": "in_corso",
+ "motivazione_esito": "Non esiste una valutazione formale in fonti consultate; la politica è attiva e il governo ha annunciato una riforma dal 2030 (scheda DWP, ottobre 2026).",
+ "fonti": [
+  {
+   "titolo": "Triple lock reform factsheet",
+   "editore": "GOV.UK (DWP)",
+   "url": "https://www.gov.uk/government/publications/state-pension-uprating-analysis-2026/triple-lock-reform-factsheet",
+   "data_pubblicazione": "2026-10-06",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Can the UK afford the triple lock on state pensions?",
+   "editore": "Economics Observatory",
+   "url": "https://economicsobservatory.com/can-the-uk-afford-the-triple-lock-on-state-pensions",
+   "data_pubblicazione": "2024-06-06",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

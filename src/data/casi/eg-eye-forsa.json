@@ -1,0 +1,47 @@
+{
+ "titolo": "Egypt Youth Employment (EYE) nel programma nazionale Forsa",
+ "paese": "EGY",
+ "livello": "regionale",
+ "regione": "Assiut e Sharkeya",
+ "temi": [
+  "lavoro-neet",
+  "imprenditoria-giovanile"
+ ],
+ "parole_chiave": [
+  "Forsa",
+  "Takaful e Karama",
+  "autoimpiego",
+  "donne",
+  "formazione"
+ ],
+ "problema": "Molti beneficiari dei trasferimenti monetari Takaful e Karama in Egitto, giovani e donne inclusi, restano esclusi dal mercato del lavoro e temono di perdere i sussidi se si attivano.",
+ "politica": "Dal 2017 il programma nazionale Forsa, sostenuto dalla Banca Mondiale, aiuta i beneficiari dei sussidi a passare all'autonomia economica. Il progetto ILO EYE (gennaio 2021 - giugno 2024, finanziato dalla Norvegia) ha offerto formazione e accesso al capitale per lavoro dipendente e autoimpiego nei governatorati di Assiut e Sharkeya, con attenzione alle donne.",
+ "ente_responsabile": "ILO Cairo, con il Ministero della Solidarietà sociale (programma Forsa)",
+ "anno_avvio": 2021,
+ "budget": {
+  "importo": 3634941,
+  "valuta": "USD",
+  "nota": "Budget del progetto ILO EYE finanziato dalla Norvegia."
+ },
+ "risultati": "La valutazione finale indipendente dell'ILO ha rilevato che il percorso di autoimpiego è stato più efficace, con crescita d'impresa e posti creati, mentre il percorso del lavoro dipendente ha avuto problemi di qualità e accessibilità dei posti, soprattutto per le donne. Solo il 14% dei formati ha trovato un impiego formale. Il progetto è stato rallentato da ritardi dei fondi e dal timore dei beneficiari di perdere il sussidio.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "La valutazione finale indipendente ILO (completata nel 2024) distingue un autoimpiego efficace da un lavoro dipendente con esiti deboli.",
+ "fonti": [
+  {
+   "titolo": "Egypt Youth Employment (EYE): Empowerment under FORSA Programme - Evaluation Summary",
+   "editore": "ILO Evaluation Office",
+   "url": "https://webapps.ilo.org/ievaldiscovery/files/file/2343431",
+   "data_pubblicazione": "2024-12-16",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Lesson learned: employability training and formal employment (EGY/20/01/NOR)",
+   "editore": "ILO Evaluation Office",
+   "url": "https://webapps.ilo.org/ievaldiscovery/lessons/2343488",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

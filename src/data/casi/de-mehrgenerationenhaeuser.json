@@ -1,0 +1,46 @@
+{
+ "titolo": "Mehrgenerationenhaus: case multigenerazionali come infrastruttura sociale locale",
+ "paese": "DEU",
+ "livello": "nazionale",
+ "temi": [
+  "invecchiamento-solidarieta",
+  "partecipazione-rappresentanza",
+  "spopolamento-aree-interne"
+ ],
+ "parole_chiave": [
+  "case multigenerazionali",
+  "solidarietà tra generazioni",
+  "solitudine",
+  "volontariato"
+ ],
+ "problema": "Il cambiamento demografico e le differenze territoriali riducono le occasioni di incontro tra generazioni e aumentano il rischio di solitudine e di perdita di fiducia nelle istituzioni.",
+ "politica": "Il ministero federale per la famiglia finanzia dal 2006 luoghi di incontro aperti a tutte le età. Nella fase 2021-2028 sono circa 530 case, con un contributo federale fino a 40.000 euro l'anno per casa e un cofinanziamento di 10.000 euro l'anno da parte di comuni, circondari o Länder.",
+ "ente_responsabile": "Ministero federale per la famiglia (BMFSFJ)",
+ "anno_avvio": 2006,
+ "budget": {
+  "importo": 40000,
+  "valuta": "EUR",
+  "nota": "Contributo federale massimo annuo per ciascuna casa, più 10.000 euro l'anno di cofinanziamento locale."
+ },
+ "risultati": "La valutazione intermedia 2021-2024 di InterVal, commissionata dal ministero, conclude che il programma si è finora rivelato valido. Tre quarti dei visitatori intervistati nel 2023 dicono di incontrare regolarmente persone molto più giovani o più anziane; il 98% dei coordinatori conferma incontri tra generazioni che altrimenti non avverrebbero. I dati provengono da sondaggi di visitatori e coordinatori e la valutazione stima che molte case non sarebbero operative senza il fondo federale.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "Il rapporto intermedio di valutazione InterVal (dicembre 2024) giudica efficace la fase 2021-2024; le prove sono prevalentemente da sondaggi e il programma non è mirato solo ai giovani.",
+ "fonti": [
+  {
+   "titolo": "Zwischenbericht Evaluation Bundesprogramm Mehrgenerationenhaus 2021-2024",
+   "editore": "InterVal GmbH per BMFSFJ",
+   "url": "https://www.mehrgenerationenhaeuser.de/fileadmin/Daten/Zwischenbericht_BPMGH_Evaluationszeitraum_2021-2024-2.pdf",
+   "data_pubblicazione": "2024-12-19",
+   "lingua": "de"
+  },
+  {
+   "titolo": "Mehrgenerationenhaus. Miteinander - Füreinander (Hintergrundinformation)",
+   "editore": "Bundesfamilienministerium",
+   "url": "https://www.bmbfsfj.bund.de/bmbfsfj/themen/engagement-und-gesellschaft/mehrgenerationenhaeuser/mehrgenerationenhaeuser-74018",
+   "data_pubblicazione": "2024-07-22",
+   "lingua": "de"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

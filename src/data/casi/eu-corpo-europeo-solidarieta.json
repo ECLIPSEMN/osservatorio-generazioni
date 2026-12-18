@@ -1,0 +1,38 @@
+{
+ "titolo": "Corpo europeo di solidarieta'",
+ "paese": "EUU",
+ "livello": "ue",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "invecchiamento-solidarieta"
+ ],
+ "parole_chiave": [
+  "volontariato",
+  "solidarieta'",
+  "inclusione",
+  "giovani"
+ ],
+ "problema": "I giovani europei hanno poche opportunita' strutturate di volontariato e impegno civico, soprattutto chi ha meno opportunita'.",
+ "politica": "Programma UE che finanzia attivita' di volontariato, progetti di solidarieta' e, dal 2023, una componente di aiuto umanitario per i giovani.",
+ "ente_responsabile": "Commissione europea",
+ "anno_avvio": 2018,
+ "budget": {
+  "importo": 1009000000,
+  "valuta": "EUR",
+  "nota": "Dotazione 2021-2027 (375,6 milioni nel 2018-2020)."
+ },
+ "risultati": "La valutazione intermedia adottata dalla Commissione il 1 aprile 2025 riporta oltre 100.000 giovani coinvolti, il 71% dei partecipanti senza opportunita' simili altrove, e la quota di giovani con minori opportunita' salita dal 25% (2018) al 40% (2023). Segnala margini su inclusione, bilancio rispetto alla domanda, burocrazia e squilibri geografici.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "La valutazione intermedia della Commissione (2025) riporta impatto e costo-efficacia positivi, con aree di miglioramento; e' una valutazione interna all'istituzione.",
+ "fonti": [
+  {
+   "titolo": "European Solidarity Corps interim evaluation out",
+   "editore": "Portale europeo della gioventu' (Commissione europea)",
+   "url": "https://youth.europa.eu/news/european-solidarity-corps-interim-evaluation-out_en",
+   "data_pubblicazione": "2025-04-01",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

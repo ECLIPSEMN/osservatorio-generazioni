@@ -1,0 +1,42 @@
+{
+ "titolo": "Matera Capitale europea della cultura 2019: effetti su turismo, redditi e case",
+ "paese": "ITA",
+ "regione": "Basilicata",
+ "livello": "locale",
+ "temi": [
+  "spopolamento-aree-interne",
+  "casa-autonomia"
+ ],
+ "parole_chiave": [
+  "Matera",
+  "capitale della cultura",
+  "turismo",
+  "prezzi delle case",
+  "Basilicata"
+ ],
+ "problema": "Il titolo di Capitale europea della cultura e' stato usato da Matera e dalla Basilicata come leva di sviluppo e di attrattivita' territoriale. Il caso e' incluso per gli effetti economici e abitativi locali; il legame con le politiche generazionali e' indiretto.",
+ "politica": "Matera e' stata designata nel 2014 Capitale europea della cultura per il 2019, con un anno di programmazione culturale e investimenti sul territorio. Gli studi la confrontano con le altre citta' italiane finaliste non scelte (Cagliari, Lecce, Perugia, Ravenna, Siena).",
+ "ente_responsabile": "Citta' di Matera e Fondazione Matera-Basilicata 2019 (con il titolo conferito dall'Unione europea)",
+ "anno_avvio": 2014,
+ "risultati": "Macri' e Sama' (2022) trovano che flussi di visitatori, servizi turistici e occupazione sono cresciuti in modo significativo a Matera rispetto al periodo precedente e alle altre candidate, con un modesto guadagno di valore aggiunto pro capite. Grassia e altri (preliminare) stimano un effetto robusto sull'offerta extra-alberghiera e un aumento dei prezzi delle abitazioni, ma un calo del reddito da lavoro dopo il 2019 e nessun effetto generalizzato sull'economia; avvertono che alcune tendenze erano precedenti al titolo e che il COVID puo' distorcere i dati dal 2020.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Due studi accademici mostrano un effetto positivo sul turismo ma anche pressione sui prezzi delle case e assenza di ricadute economiche generali.",
+ "fonti": [
+  {
+   "titolo": "Studio sugli effetti del titolo di Capitale europea della cultura a Matera (Regional Economy, vol. 6, n. 1, pp. 33-40)",
+   "editore": "EconPapers / Regional Economy (Macri' e Sama')",
+   "url": "https://econpapers.repec.org/RePEc:atk:issues:q12022:10166",
+   "data_pubblicazione": "2022-01-01",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Exploring the Connection Between European Capital of Culture, Tourism and Economic Growth",
+   "editore": "Universita' di Napoli Federico II / Universita' di Bari (Grassia et al.)",
+   "url": "https://iris.unina.it/retrieve/b681806b-057f-4c96-bfc0-e29c7938dee6/Exploring%20the%20Connection%20Between%20European.pdf",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

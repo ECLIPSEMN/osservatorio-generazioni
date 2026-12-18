@@ -1,0 +1,41 @@
+{
+ "titolo": "Carta Giovani Nazionale",
+ "paese": "ITA",
+ "livello": "nazionale",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "carta giovani",
+  "sconti",
+  "App IO",
+  "cultura",
+  "sport"
+ ],
+ "problema": "Facilitare l'accesso dei giovani ad attivita' culturali, sportive e ricreative.",
+ "politica": "Strumento digitale gratuito, attivabile tramite App IO, per giovani tra 18 e 35 anni residenti in Italia, che da' accesso ad agevolazioni presso operatori pubblici e privati aderenti. E' stata istituita con decreto del 27 febbraio 2020 (L. 160/2019) ed e' collegata al circuito europeo delle youth card (EYCA).",
+ "ente_responsabile": "Dipartimento per le politiche giovanili e il Servizio civile universale, con PagoPA",
+ "anno_avvio": 2020,
+ "risultati": "Il ministro per lo Sport e i Giovani, citato da Tecnica della Scuola (29 aprile 2026), parla di quasi 4 milioni di utenti attivi, +30% da inizio legislatura, pari al 40% degli aventi diritto. E' allo studio l'estensione ai 14enni e dal 2027 la carta dovrebbe integrare il bonus cultura.",
+ "esito": "in_corso",
+ "motivazione_esito": "Sono disponibili solo dati di adesione dichiarati dal ministro, nessuna valutazione indipendente.",
+ "fonti": [
+  {
+   "titolo": "Carta Giovani Nazionale: premessa",
+   "editore": "PagoPA - documentazione tecnica CGN",
+   "url": "https://docs.pagopa.it/carta-giovani-nazionale/v1.1.0/premessa",
+   "data_pubblicazione": null,
+   "lingua": "it"
+  },
+  {
+   "titolo": "Carta Giovani anche ai 14enni, Abodi: stiamo studiando una formula",
+   "editore": "Tecnica della Scuola",
+   "url": "https://www.tecnicadellascuola.it/carta-giovani-anche-ai-14enni-abodi-stiamo-studiando-una-formula-per-garantirne-laccesso",
+   "data_pubblicazione": "2026-04-29",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

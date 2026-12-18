@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getGlossario } from '../../lib/data';
+const gl = await getGlossario();
+const byId = Object.fromEntries(gl.map((g) => [g.id, g]));
+const letters = [...new Set(gl.map((g) => g.termine[0].toUpperCase()))];
+---
+<Base title="Glossario" description="Definizioni brevi ed estese dei termini usati nell’osservatorio, con fonte.">
+  <section class="block"><div class="wrap narrow">
+    <h1>Glossario</h1>
+    <p class="muted">{gl.length} termini, ognuno con la fonte da cui è tratta la definizione.</p>
+    <p>{letters.map((l) => <a class="chip" href={`#l-${l}`}>{l}</a>)}</p>
+    {letters.map((l) => (
+      <section id={`l-${l}`}><h2>{l}</h2>
+        {gl.filter((g) => g.termine[0].toUpperCase() === l).map((g) => (
+          <article id={g.id} style="margin:1.5rem 0;scroll-margin-top:80px">
+            <h3>{g.termine}</h3>
+            <p><b>{g.definizione_breve}</b></p>
+            <p>{g.definizione_estesa}</p>
+            <p class="small">Fonte: <a href={g.fonte.url} rel="noopener">{g.fonte.titolo}</a> — {g.fonte.editore}{g.correlati.length > 0 && <> · Vedi anche: {g.correlati.filter((r: string) => byId[r]).map((r: string, i: number) => <>{i ? ', ' : ''}<a href={`#${r}`}>{byId[r].termine}</a></>)}</>}</p>
+          </article>
+        ))}
+      </section>
+    ))}
+  </div></section>
+</Base>

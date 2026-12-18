@@ -1,0 +1,41 @@
+{
+ "titolo": "Messico: Jóvenes Construyendo el Futuro, borse per tirocini aziendali",
+ "paese": "MEX",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "NEET",
+  "tirocinio",
+  "borsa di studio",
+  "giovani 18-29",
+  "valutazione di processo"
+ ],
+ "problema": "Molti giovani messicani tra 18 e 29 anni, soprattutto in zone di alta marginalita, hanno difficolta a entrare nel mercato del lavoro.",
+ "politica": "Il programma, avviato alla fine del 2019, assegna una borsa ai giovani che svolgono un periodo di formazione presso un centro di lavoro (azienda, ente o organizzazione) con un tutor, e prevede copertura sanitaria IMSS.",
+ "ente_responsabile": "Secretaria del Trabajo y Prevision Social (STPS)",
+ "anno_avvio": 2019,
+ "risultati": "La valutazione di disegno di CONEVAL (2019-2020) segnala che il problema pubblico e definito in modo diverso nei documenti normativi e che mancano informazioni per caratterizzare i beneficiari. La valutazione di processi di Idea Consultores (2022) conclude con 26 raccomandazioni, tra cui conciliare gli obiettivi di occupabilita e di inclusione sociale e rafforzare monitoraggio e valutazione. Le fonti lette non riportano una valutazione d'impatto sull'occupazione.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le valutazioni lette (CONEVAL 2020, Idea Consultores 2022) sono di disegno e di processo e non stimano l'effetto sull'occupazione; per questo l'impatto resta non valutato.",
+ "fonti": [
+  {
+   "titolo": "Avances y retos del Programa Jovenes Construyendo el Futuro (Comunicado No. 10)",
+   "editore": "CONEVAL",
+   "url": "https://www.coneval.org.mx/SalaPrensa/Comunicadosprensa/Documents/2020/Comunicado_10_JOVENES_CONSTRUYENDO_EL_FUTURO.pdf",
+   "data_pubblicazione": "2020-07-09",
+   "lingua": "es"
+  },
+  {
+   "titolo": "Informe final de la Evaluacion de Procesos del Programa Jovenes Construyendo el Futuro (S280)",
+   "editore": "Idea Consultores per STPS (gob.mx)",
+   "url": "https://www.gob.mx/cms/uploads/attachment/file/801606/Informe_Final_Evaluacio_n_de_Procesos_s280_PJCF.pdf",
+   "data_pubblicazione": null,
+   "lingua": "es"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

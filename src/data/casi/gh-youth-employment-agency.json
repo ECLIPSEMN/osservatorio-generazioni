@@ -1,0 +1,33 @@
+{
+ "titolo": "Youth Employment Agency (YEA) del Ghana: moduli di impiego e apprendistato",
+ "paese": "GHA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "Youth Employment Agency",
+  "apprendistato",
+  "programmi pubblici",
+  "monitoraggio e valutazione"
+ ],
+ "problema": "Il Ghana ha molti programmi per l'occupazione giovanile, ma frammentati e poco coordinati. Cambi di governo tendono a interromperli o ristrutturarli, e mancano dati sul loro impatto.",
+ "politica": "L'agenzia nasce dal programma NYEP del 2006, poi trasformato in GYEEDA e infine in Youth Employment Agency con la legge 887 del 2015. Offre moduli di formazione, apprendistato e impiego temporaneo per accompagnare i giovani verso il lavoro. Insieme al programma NABCO è tra i più grandi interventi pubblici, con circa 100.000 giovani l'anno ciascuno.",
+ "ente_responsabile": "Youth Employment Agency (governo del Ghana)",
+ "anno_avvio": 2015,
+ "risultati": "Il rapporto della Banca Mondiale del 2020 osserva che per i programmi giovanili del Ghana non esistono valutazioni d'impatto né studi di tracciamento. Nell'analisi SWOT elenca come punti di forza copertura nazionale e basso costo unitario, come debolezze finanziamenti irregolari, assenza di strategie di uscita e monitoraggio debole.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La Banca Mondiale (2020) afferma che non esistono valutazioni d'impatto dei programmi giovanili pubblici del Ghana, quindi non si può attribuire un esito.",
+ "fonti": [
+  {
+   "titolo": "Youth Employment Programs in Ghana: Options for Effective Policy Making and Implementation",
+   "editore": "World Bank",
+   "url": "https://documents1.worldbank.org/curated/en/658821597419558922/pdf/Youth-Employment-Programs-in-Ghana-Options-for-Effective-Policy-Making-and-Implementation.pdf",
+   "data_pubblicazione": "2020-01-01",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

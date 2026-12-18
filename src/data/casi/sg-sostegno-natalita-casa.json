@@ -1,0 +1,33 @@
+{
+ "titolo": "Singapore: Baby Bonus, sostegni alle famiglie e più alloggi BTO per giovani coppie",
+ "paese": "SGP",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie",
+  "casa-autonomia"
+ ],
+ "parole_chiave": [
+  "Baby Bonus",
+  "BTO",
+  "fecondità",
+  "giovani coppie",
+  "casa"
+ ],
+ "problema": "La fecondità di Singapore è scesa a 0,87 nel 2025, il minimo storico, da 0,97 nel 2024. Il governo cita costi, stress e conciliazione lavoro-famiglia, e definisce il calo una sfida esistenziale.",
+ "politica": "Il pacchetto comprende Baby Bonus, MediSave per i neonati e Large Families Scheme, per un sostegno fino a 54.000 dollari singaporiani per figlio. Si aggiungono crediti per i bambini, sussidi scolastici e un nuovo congedo parentale condiviso di 10 settimane. Sul fronte casa, più appartamenti Build-To-Order e più alloggi con tempi di attesa ridotti per coppie e giovani famiglie.",
+ "ente_responsabile": "National Population and Talent Division; Ministry of National Development",
+ "risultati": "Il discorso di bilancio 2026 indica fecondità a 0,87 nel 2025 e nascite in calo in tutti i gruppi etnici, in parte per l'effetto Anno del Drago. I primi riscontri sul congedo condiviso sono positivi ma i tassi di utilizzo non sono ancora disponibili.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "Il ministro Indranee Rajah (CoS 2026) riporta il minimo storico della fecondità e parla di sfida esistenziale nonostante gli incentivi esistenti.",
+ "fonti": [
+  {
+   "titolo": "Speech by Minister Indranee Rajah on Population at the Committee of Supply Debate 2026",
+   "editore": "National Population and Talent Division, Singapore",
+   "url": "https://www.population.gov.sg/speech-by-minister-indranee-rajah-on-population-at-the-committee-of-supply-debate-2026/",
+   "data_pubblicazione": "2026-02-26",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

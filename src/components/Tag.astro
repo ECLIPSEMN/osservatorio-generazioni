@@ -1,0 +1,10 @@
+---
+import { getGlossario, norm } from '../lib/data';
+const { label } = Astro.props as { label: string };
+const gl = await getGlossario();
+const key = norm(label);
+const hit = gl.find((g) => norm(g.termine) === key || g.alias.some((a) => norm(a) === key));
+---
+{hit
+  ? <button type="button" class="term" data-term={hit.id} aria-expanded="false">{label}</button>
+  : <span class="chip">{label}</span>}

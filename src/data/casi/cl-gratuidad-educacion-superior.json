@@ -1,0 +1,38 @@
+{
+ "titolo": "Cile: Gratuidad, istruzione superiore gratuita per le famiglie piu vulnerabili",
+ "paese": "CHL",
+ "livello": "nazionale",
+ "temi": [
+  "istruzione-competenze",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "universita gratuita",
+  "tasse universitarie",
+  "famiglie vulnerabili",
+  "accesso all'istruzione"
+ ],
+ "problema": "Il costo dell'istruzione superiore escludeva o indebitava molti giovani delle famiglie piu povere.",
+ "politica": "Dal 2016 lo Stato paga direttamente alle istituzioni aderenti la retta degli studenti idonei provenienti dalle famiglie piu vulnerabili, in modo permanente e senza debito per lo studente.",
+ "ente_responsabile": "Subsecretaria de Educacion Superior, Ministerio de Educacion",
+ "anno_avvio": 2016,
+ "budget": {
+  "importo": 1000579000000,
+  "valuta": "CLP",
+  "nota": "Spesa eseguita nel 2019 secondo la scheda DIPRES (1.000.579 milioni di pesos)."
+ },
+ "risultati": "La scheda di monitoraggio DIPRES 2019 giudica adeguati criteri di targeting e selezione e bassi i costi amministrativi (0,32% della spesa), ma segnala sotto-esecuzione rispetto al bilancio finale (sotto il 90%) e indicatori che non permettono di valutare pienamente l'efficacia. Non ci sono valutazioni esterne indicate.",
+ "esito": "in_corso",
+ "motivazione_esito": "La scheda DIPRES (2019) rileva che l'efficacia non e pienamente valutabile; la politica e permanente e attiva.",
+ "fonti": [
+  {
+   "titolo": "Ficha de seguimiento de programas sociales: Gratuidad Educacion Superior",
+   "editore": "DIPRES, Gobierno de Chile",
+   "url": "https://www.dipres.gob.cl/597/articles-206589_doc_pdf.pdf",
+   "data_pubblicazione": null,
+   "lingua": "es"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

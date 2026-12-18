@@ -1,0 +1,41 @@
+{
+ "titolo": "Youth Employment Service (YES): esperienza di lavoro di 12 mesi per giovani svantaggiati",
+ "paese": "ZAF",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "disoccupazione giovanile",
+  "primo impiego",
+  "tirocinio retribuito",
+  "competenze trasversali",
+  "partenariato pubblico-privato"
+ ],
+ "problema": "In Sudafrica la disoccupazione giovanile è tra le più alte al mondo e molti giovani poco istruiti non hanno mai avuto un lavoro. I datori di lavoro chiedono diploma ed esperienza che questi giovani non possiedono.",
+ "politica": "Lanciato nel 2018 dalla Presidenza insieme alle imprese, YES è un'organizzazione senza scopo di lucro che collega le aziende a giovani svantaggiati, offrendo 12 mesi di lavoro retribuito nel settore privato. Include anche una formazione sulle competenze trasversali (21st century skills) fruibile da smartphone. L'obiettivo era raggiungere 400.000 giovani.",
+ "ente_responsabile": "Youth Employment Service (YES), con la Presidenza del Sudafrica e il settore privato",
+ "anno_avvio": 2018,
+ "risultati": "A novembre 2022 YES aveva coinvolto oltre 92.000 giovani. Una valutazione randomizzata della Banca Mondiale ha rilevato un'autoefficacia più alta dell'8% e una probabilità di trovare lavoro più alta del 6% rispetto al gruppo di controllo. Chi trovava lavoro aveva il 29% di probabilità in più di guadagnare più dello stipendio YES. Secondo la stima della Banca Mondiale il programma si ripagherebbe in circa 43 mesi.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "La valutazione d'impatto randomizzata della Banca Mondiale documenta effetti positivi su competenze e occupazione; gli effetti sull'occupazione sono però di entità contenuta e il campione di valutazione finale è parziale.",
+ "fonti": [
+  {
+   "titolo": "Strengthening 21st Century Skills is a Viable Pathway to Improving Youth Labor Market Outcomes in South Africa: An Impact Evaluation of the YES Program",
+   "editore": "World Bank",
+   "url": "https://documents1.worldbank.org/curated/en/099925001092361952/pdf/P1685080fe52cc0d109b750129ac67555f1.pdf",
+   "data_pubblicazione": "2022-12-22",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Working to Learn: An Evaluation of an Industry-led and Publicly-Supported On-the-Job Training Program",
+   "editore": "J-PAL (Abdul Latif Jameel Poverty Action Lab)",
+   "url": "https://www.povertyactionlab.org/initiative-project/working-learn-evaluation-industry-led-and-publicly-supported-job-training",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

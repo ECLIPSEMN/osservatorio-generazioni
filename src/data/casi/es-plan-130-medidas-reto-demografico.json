@@ -1,0 +1,46 @@
+{
+ "titolo": "Plan di 130 misure contro la sfida demografica (Spagna)",
+ "paese": "ESP",
+ "livello": "nazionale",
+ "temi": [
+  "spopolamento-aree-interne",
+  "imprenditoria-giovanile"
+ ],
+ "parole_chiave": [
+  "spopolamento",
+  "piccoli comuni",
+  "giovani e donne",
+  "coesione territoriale",
+  "PNRR"
+ ],
+ "problema": "Molti piccoli comuni spagnoli perdono abitanti e servizi. Il divario tra aree urbane e rurali spinge i giovani ad andarsene e rende difficile fermare il declino demografico.",
+ "politica": "Il Governo ha presentato nel maggio 2021 un piano con 130 azioni coordinate tra i ministeri, allineato al Piano di ripresa e resilienza. Punta a garantire diritti e servizi pubblici adeguati e a creare attivita' economica nei territori colpiti, dando piu' ruolo a giovani e donne.",
+ "ente_responsabile": "Governo di Spagna - Ministero per la Transizione Ecologica e la Sfida Demografica",
+ "anno_avvio": 2021,
+ "budget": {
+  "importo": 10000000000,
+  "valuta": "EUR",
+  "nota": "Oltre 10.000 milioni di euro, circa il 10% del Piano di ripresa, secondo la presentazione ufficiale del 2021."
+ },
+ "risultati": "Le fonti ufficiali consultate descrivono impostazione, risorse e azioni (periodo 2021-2023) ma non una valutazione indipendente degli effetti sullo spopolamento. Il Ministero indica che il piano rientra ora in un nuovo quadro strategico, con la Strategia nazionale per l'equita' territoriale e la sfida demografica, ancora in sviluppo dal 2025.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Nelle pagine del Governo e del Ministero non compare alcuna valutazione degli esiti; esiste solo un rapporto di attuazione per ministero.",
+ "fonti": [
+  {
+   "titolo": "Plan de 130 medidas frente al Reto Demografico",
+   "editore": "La Moncloa - Presidenza del Governo",
+   "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2021/220521reto-demografico.aspx",
+   "data_pubblicazione": "2021-05-22",
+   "lingua": "es"
+  },
+  {
+   "titolo": "Estrategias y Planes - Reto Demografico",
+   "editore": "MITECO - Ministerio para la Transicion Ecologica",
+   "url": "https://www.miteco.gob.es/gl/reto-demografico/estrategias-planes.html",
+   "data_pubblicazione": null,
+   "lingua": "es"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

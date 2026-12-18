@@ -1,0 +1,38 @@
+{
+ "titolo": "DiscoverEU: pass ferroviari gratuiti per i diciottenni",
+ "paese": "EUU",
+ "livello": "ue",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "mobilita' giovanile",
+  "Interrail",
+  "Erasmus+",
+  "identita' europea"
+ ],
+ "problema": "Molti giovani hanno poche occasioni di conoscere altri Paesi e culture europee e di sentirsi parte di una identita' europea.",
+ "politica": "Azione di Erasmus+ che assegna ai diciottenni, UE e Paesi associati, pass di viaggio in treno in Europa, con due turni di candidatura all'anno, un'azione di inclusione per giovani con meno opportunita' e la carta europea Youth Card gratuita. Nato come azione preparatoria del Parlamento europeo, e' stato integrato in Erasmus+ nel 2021.",
+ "ente_responsabile": "Commissione europea (Erasmus+), con le agenzie nazionali",
+ "anno_avvio": 2018,
+ "budget": {
+  "importo": 47000000,
+  "valuta": "EUR",
+  "nota": "Budget 2026 secondo la scheda informativa di maggio 2026."
+ },
+ "risultati": "Dal 2018 oltre 2,1 milioni di giovani hanno fatto domanda per 472.843 pass in 14 turni; nel turno di aprile 2026 220.942 candidature e 40.912 selezionati. La scheda ufficiale riporta dati di accesso e testimonianze, non una valutazione degli effetti.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La fonte consultata contiene solo dati di partecipazione e testimonianze, nessuna valutazione di impatto.",
+ "fonti": [
+  {
+   "titolo": "DiscoverEU factsheet May 2026",
+   "editore": "Portale europeo della gioventu' (Commissione europea)",
+   "url": "https://youth.europa.eu/sites/default/files/inline-files/DiscoverEU_factsheet_May-2026.pdf",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

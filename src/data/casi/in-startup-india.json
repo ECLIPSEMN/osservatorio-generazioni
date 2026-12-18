@@ -1,0 +1,39 @@
+{
+ "titolo": "India: Startup India, riconoscimento e sostegno alle nuove imprese",
+ "paese": "IND",
+ "livello": "nazionale",
+ "temi": [
+  "imprenditoria-giovanile",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "startup",
+  "imprenditoria",
+  "fondo di fondi",
+  "garanzia del credito"
+ ],
+ "problema": "L'India ha una popolazione giovane e un mercato del lavoro che fatica ad assorbirla; il governo punta sulle startup per creare occupazione e innovazione.",
+ "politica": "Startup India riconosce le imprese innovative tramite il DPIIT e offre strumenti come un Fondo di fondi da 10.000 crore di rupie, uno schema di garanzia del credito senza garanzie reali e un Seed Fund da 945 crore.",
+ "ente_responsabile": "DPIIT, Ministero del Commercio e dell'Industria (India)",
+ "risultati": "Al 31 marzo 2026 le startup riconosciute superavano 223.000, con oltre 55.000 riconosciute nell'anno fiscale 2025-26 (+51,6%) e oltre 2,3 milioni di posti di lavoro diretti dichiarati. Sono dati governativi su riconoscimenti e occupazione, non una valutazione indipendente e non riguardano specificamente i giovani.",
+ "esito": "in_corso",
+ "motivazione_esito": "Le cifre vengono dal Ministero (via All India Radio e Drishti IAS) e misurano la crescita del programma, senza valutazioni esterne.",
+ "fonti": [
+  {
+   "titolo": "Over 55,000 startups recognised in 2025-26: Ministry of Commerce",
+   "editore": "All India Radio (newsonair)",
+   "url": "https://www.newsonair.gov.in/over-55000-startups-recognised-in-2025-26-ministry-of-commerce/",
+   "data_pubblicazione": "2026-04-17",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Startup India's Record Growth in FY 2025-26",
+   "editore": "Drishti IAS",
+   "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/startup-indias-record-growth-in-fy-2025-26/print_manually",
+   "data_pubblicazione": "2026-04-20",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

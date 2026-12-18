@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import ThemeIcon from '../../components/ThemeIcon.astro';
+import { getCasi, TEMI, url } from '../../lib/data';
+const casi = await getCasi();
+---
+<Base title="Temi" description="I temi dell’osservatorio sulle politiche generazionali.">
+  <section class="block"><div class="wrap"><h1>Temi</h1>
+    <div class="grid">{TEMI.map((t) => <a class="card" href={url(`temi/${t.id}/`)}><ThemeIcon name={t.icona} /><h3>{t.nome}</h3><p>{t.descrizione}</p><div class="meta">{casi.filter((c) => c.temi.includes(t.id)).length} casi</div></a>)}</div>
+  </div></section>
+</Base>

@@ -1,0 +1,60 @@
+{
+ "titolo": "Corea del Sud: piani di base contro la bassa natalità e nuova strategia demografica",
+ "paese": "KOR",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie",
+  "casa-autonomia",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "natalità",
+  "fecondità",
+  "case pubbliche",
+  "piano demografico"
+ ],
+ "problema": "La Corea del Sud ha il tasso di fecondità più basso tra i Paesi OCSE (0,72 nel 2023). Il calo delle nascite è legato a costi, casa e difficoltà di conciliazione tra lavoro e famiglia.",
+ "politica": "Il Comitato presidenziale su società che invecchia e politica demografica coordina i piani di base; nel 2025 il bilancio complessivo era di 88,5 mila miliardi di won, di cui 28,6 diretti alla bassa natalità. Dal 2025 i progetti sono valutati su 15 indicatori e possono essere ristrutturati. Nell'ottobre 2026 il governo ha presentato una strategia quinquennale che abbandona un obiettivo numerico di fecondità, prevede 571.000 alloggi pubblici per giovani, sposi e famiglie e 10 milioni di won alla nascita del primo figlio.",
+ "ente_responsabile": "Comitato presidenziale su società che invecchia e politica demografica; Ministero della Salute e del Welfare",
+ "anno_avvio": 2021,
+ "budget": {
+  "importo": 28600000000000,
+  "valuta": "KRW",
+  "nota": "Quota 2025 destinata direttamente ai progetti per la bassa natalità, su 88,5 mila miliardi totali di risposta a bassa natalità e invecchiamento"
+ },
+ "risultati": "La fecondità è risalita a 0,75 nel 2024 e a 0,80 nel 2025, con 254.457 nati, il dato più alto dal 2021. La Corea resta comunque la più bassa tra i Paesi OCSE. Le fonti citano la ripresa dei matrimoni dopo la pandemia; non attribuiscono il rialzo alle politiche.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Korea Times riporta la risalita della fecondità ma il livello resta il più basso dell'OCSE, e il governo stesso ha avviato una valutazione di efficienza dei progetti (Asiae, luglio 2025).",
+ "fonti": [
+  {
+   "titolo": "No. of newborns hits 4-year high in 2025",
+   "editore": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20260225/no-of-newborns-hits-4-year-high-in-2025",
+   "data_pubblicazione": "2026-02-25",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Govt cautiously forecasts total fertility rate to rise this year",
+   "editore": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/southkorea/society/20250226/govt-cautiously-forecasts-total-fertility-rate-to-rise-this-year-to-reach-079-from-072-in-2023",
+   "data_pubblicazione": "2025-02-26",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Low Birth Rate Response Budget Set at 88.5 Trillion Won... Policy Efficiency Evaluation to Begin in Earnest",
+   "editore": "Asia Economy (Asiae)",
+   "url": "https://view.asiae.co.kr/en/article/2025070411255995963",
+   "data_pubblicazione": "2025-07-04",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Lee shifts focus from birthrate to quality of life with Korea's new population strategy",
+   "editore": "Korea JoongAng Daily",
+   "url": "https://koreajoongangdaily.com/korea/lee-shifts-focus-from-birthrate-to-quality-of-life-with-koreas-new-population-strategy/12920259",
+   "data_pubblicazione": "2026-10-14",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

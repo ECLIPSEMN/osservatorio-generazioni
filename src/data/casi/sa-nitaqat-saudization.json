@@ -1,0 +1,40 @@
+{
+ "titolo": "Nitaqat: quote di lavoratori sauditi nelle imprese private",
+ "paese": "SAU",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "saudizzazione",
+  "quote di assunzione",
+  "disoccupazione giovanile",
+  "lavoro femminile"
+ ],
+ "problema": "Il settore privato saudita impiega prevalentemente lavoratori stranieri, mentre molti cittadini, soprattutto giovani, cercano lavoro. Il governo ha voluto aumentare l'occupazione dei cittadini nel privato.",
+ "politica": "Dalla fine del 2011 il sistema Nitaqat fissa per settore e dimensione d'impresa una quota minima di lavoratori sauditi, con regole fatte rispettare in modo stringente. È la prima delle politiche di nazionalizzazione del lavoro del Paese.",
+ "ente_responsabile": "Governo dell'Arabia Saudita",
+ "anno_avvio": 2011,
+ "risultati": "Gli studi accademici trovano un aumento iniziale dell'occupazione dei sauditi e della partecipazione al lavoro, anche femminile. Lavori su dati 2011-2017 concludono però che a lungo termine i costi hanno superato i benefici: imprese più piccole, minore produttività, più uscite dal mercato e maggiore quota di lavoratori sauditi poco qualificati. Per gli esportatori le esportazioni sono scese di circa il 14%.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Due working paper di Harvard CID e NBER mostrano guadagni iniziali di occupazione dei sauditi ma costi crescenti per le imprese e produttività più bassa nel tempo.",
+ "fonti": [
+  {
+   "titolo": "The Quest for Increased Saudization: Labor Market Outcomes and the Shadow Price of Workforce Nationalization Policies (CID Working Paper 132)",
+   "editore": "Harvard Kennedy School, Center for International Development",
+   "url": "https://www.hks.harvard.edu/centers/cid/publications/fellow-graduate-student-working-papers/saudization-labor-market-outcomes",
+   "data_pubblicazione": "2021-07-01",
+   "lingua": "en"
+  },
+  {
+   "titolo": "The Costs of Using Quotas to Nationalize the Labor Force: Evidence from Saudi Arabia",
+   "editore": "Boston University Global Development Policy Center",
+   "url": "https://www.bu.edu/gdp/2021/10/19/the-costs-of-using-quotas-to-nationalize-the-labor-force-evidence-from-saudi-arabia",
+   "data_pubblicazione": "2021-10-19",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,44 @@
+{
+ "titolo": "Svezia: sussidio abitativo (bostadsbidrag) per giovani di 18-28 anni senza figli",
+ "paese": "SWE",
+ "livello": "nazionale",
+ "temi": [
+  "casa-autonomia",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "sussidio abitativo",
+  "giovani adulti",
+  "affitti",
+  "sovraffollamento"
+ ],
+ "problema": "I giovani con redditi bassi hanno difficoltà a pagare l'affitto; il sussidio serve anche a sostenere nuclei con figli, e i due obiettivi possono entrare in conflitto.",
+ "politica": "Il bostadsbidrag è una prestazione assicurativa soggetta a verifica dei redditi a cui hanno accesso nuclei con figli e persone di 18-28 anni senza figli (fino ai 29 anni nel 2017). Ha un duplice scopo, politica familiare e politica abitativa.",
+ "ente_responsabile": "Governo svedese",
+ "budget": {
+  "importo": 4700000000,
+  "valuta": "SEK",
+  "nota": "Erogazioni a oltre 190.000 nuclei nel 2022, per la prestazione nel suo complesso e non solo per i giovani."
+ },
+ "risultati": "L'audit del 2024 (Riksrevisionen) rileva che il sovraffollamento è aumentato tra i beneficiari e che l'efficacia sull'obiettivo abitativo è in calo, mentre l'obiettivo di politica familiare è migliorato; raccomanda di rivedere il disegno della misura. L'audit del 2017 sui giovani senza figli ha rilevato che chi perde il sussidio a 29 anni aumenta in media il reddito da lavoro, suggerendo un modesto effetto negativo sull'offerta di lavoro; circa un terzo riceve il sussidio per un solo anno.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Gli audit della Corte dei conti svedese (2017 e 2024) trovano effetti contrastanti: ottimi sul versante familiare, in calo su quello abitativo; i risultati del 2024 non sono specifici per i giovani.",
+ "fonti": [
+  {
+   "titolo": "Increased overcrowding among households receiving housing allowance (RiR 2024:15)",
+   "editore": "Riksrevisionen (Corte dei conti svedese)",
+   "url": "https://www.riksrevisionen.se/en/news-archive/nyhetsarkiv-eng/2024-10-01-increased-overcrowding-among-households-receiving-housing-allowance.html",
+   "data_pubblicazione": "2024-10-01",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Housing allowance from the perspective of distribution policy and the labour market (RiR 2017:9, summary)",
+   "editore": "Riksrevisionen (Corte dei conti svedese)",
+   "url": "https://www.riksrevisionen.se/download/18.2008b69c18bd0f6ed3f2e32c/1518435468817/Summary%20RiR%202017_9.pdf",
+   "data_pubblicazione": "2017-04-27",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

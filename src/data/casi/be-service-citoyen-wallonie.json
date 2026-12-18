@@ -1,0 +1,40 @@
+{
+ "titolo": "Service Citoyen in Vallonia: servizio civico per i giovani",
+ "paese": "BEL",
+ "regione": "Vallonia",
+ "livello": "regionale",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "servizio civico",
+  "coesione sociale",
+  "sviluppo personale",
+  "NEET"
+ ],
+ "problema": "Molti giovani hanno poche occasioni di incontro con persone diverse da sé e di impegno civico, e alcuni sono isolati o fuori da scuola e lavoro.",
+ "politica": "Il governo vallone ha affidato alla Plateforme pour le service citoyen un servizio di sei mesi per giovani, con gruppi di partecipanti diversi tra loro, formazioni su cittadinanza e missioni di utilità sociale, con l'obiettivo di favorire sviluppo personale, cittadinanza attiva, solidarietà e coesione sociale. Il governo ha incaricato l'IWEPS della valutazione.",
+ "ente_responsabile": "Governo della Vallonia; Plateforme pour le service citoyen (PSC)",
+ "risultati": "La valutazione IWEPS (giugno 2023) si basa su questionari prima e dopo e su un'analisi di contributo. Oltre il 90% dei giovani dichiara di avere migliorato conoscenza di sé e competenze; la quota con un progetto personale sale dal 64% all'82%. La mixité sociale dei gruppi è raggiunta solo in parte (giovani meno qualificati e più giovani poco rappresentati). L'IWEPS avverte che il disegno non prova che il cambiamento sia dovuto solo al servizio.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "La valutazione IWEPS (giugno 2023) conclude che il servizio è profittevole per i giovani e raccomanda un finanziamento di lungo periodo, pur con limiti metodologici dichiarati.",
+ "fonti": [
+  {
+   "titolo": "Le service citoyen pour les jeunes : développement personnel et cohésion sociale au coeur des changements (comunicato)",
+   "editore": "IWEPS",
+   "url": "https://www.iweps.be/wp-content/uploads/2023/06/Communique-de-presse-Evaluation-service-citoyen.pdf",
+   "data_pubblicazione": "2023-06-22",
+   "lingua": "fr"
+  },
+  {
+   "titolo": "Rapport de recherche IWEPS n°54 - Résumé",
+   "editore": "IWEPS",
+   "url": "https://www.iweps.be/wp-content/uploads/2023/06/RR54-Resume.pdf",
+   "data_pubblicazione": "2023-06-22",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

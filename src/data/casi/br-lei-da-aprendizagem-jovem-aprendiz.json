@@ -1,0 +1,33 @@
+{
+ "titolo": "Brasile: Lei da Aprendizagem (Jovem Aprendiz), quota di apprendisti nelle imprese",
+ "paese": "BRA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "apprendistato",
+  "quota obbligatoria",
+  "primo impiego",
+  "giovani 14-24"
+ ],
+ "problema": "I giovani brasiliani faticano ad avere un primo impiego formale che si concili con gli studi.",
+ "politica": "La legge sull'apprendistato obbliga gli stabilimenti con almeno sette addetti in mansioni che richiedono formazione professionale ad assumere apprendisti tra il 5% e il 15% di tali posti. I giovani tra 14 e 24 anni hanno un contratto speciale fino a due anni, con diritti del lavoro, e devono frequentare scuola e formazione tecnica.",
+ "ente_responsabile": "Ministerio do Trabalho e Emprego (MTE)",
+ "anno_avvio": 2000,
+ "risultati": "Secondo il MTE, a marzo 2025 gli apprendisti in impiego formale erano 646.407, il massimo dalla legge e il 10,28% in piu rispetto a marzo 2024 (586.164). Le fonti lette non contengono valutazioni d'impatto ne dati sul rispetto della quota.",
+ "esito": "in_corso",
+ "motivazione_esito": "Il comunicato del MTE (maggio 2025) mostra una crescita del numero di apprendisti, ma si tratta di dati di stock senza valutazione degli effetti sui percorsi dei giovani.",
+ "fonti": [
+  {
+   "titolo": "Aprendizagem Profissional tem melhor desempenho da historia com estoque de marco alcancando 646.407 aprendizes empregados",
+   "editore": "Ministerio do Trabalho e Emprego",
+   "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2025/maio/aprendizagem-profissional-tem-melhor-desempenho-da-historia-com-estoque-de-marco-alcancando-646-407-aprendizes-empregados",
+   "data_pubblicazione": null,
+   "lingua": "pt"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

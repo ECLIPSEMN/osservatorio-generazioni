@@ -1,0 +1,40 @@
+{
+ "titolo": "Sicilia: contratti di ricerca biennali per giovani ricercatori (FSE+)",
+ "paese": "ITA",
+ "regione": "Sicilia",
+ "livello": "regionale",
+ "temi": [
+  "fuga-talenti-rientro",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "ricerca",
+  "giovani ricercatori",
+  "universita'",
+  "FSE+",
+  "Sicilia"
+ ],
+ "problema": "La Regione intende invogliare i giovani ricercatori a restare in Sicilia, offrendo contratti nelle universita' dell'isola.",
+ "politica": "Avviso pubblicato il 30 marzo 2026 con oltre 8,3 milioni di euro del FSE+ 2021-2027 per contratti di ricerca biennali nelle universita' siciliane, fino a 54.910,36 euro l'anno per contratto. Ogni ateneo puo' presentare una proposta (scadenza 15 maggio 2026) su ambiti come salute, cultura digitale, clima, energia e bioeconomia; attivazione dei contratti prevista entro il 31 ottobre 2026.",
+ "ente_responsabile": "Regione Siciliana",
+ "anno_avvio": 2026,
+ "budget": {
+  "importo": 8300000,
+  "valuta": "EUR",
+  "nota": "'Oltre 8,3 milioni' dal FSE+ 2021-2027, secondo la nota regionale."
+ },
+ "risultati": "La nota regionale descrive solo l'avviso; non ho trovato dati su contratti attivati o esiti occupazionali.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "L'avviso e' recente e non ci sono dati di attuazione o valutazioni.",
+ "fonti": [
+  {
+   "titolo": "Universita', fondi per l'alta formazione accademica: Schifani, invogliamo ricercatori a restare",
+   "editore": "Regione Siciliana",
+   "url": "https://www.regione.sicilia.it/la-regione-informa/universita-fondi-l-alta-formazione-accademica-schifani-invogliamo-ricercatori-restare",
+   "data_pubblicazione": "2026-03-30",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

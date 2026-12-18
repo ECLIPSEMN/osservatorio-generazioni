@@ -1,0 +1,52 @@
+---
+import { url } from '../lib/data';
+const { big = true } = Astro.props as { big?: boolean };
+---
+<div class="searchbox" data-search data-index={url('search-index.json')}>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+  <label for="q" class="sr" style="position:absolute;left:-999px">Cerca casi, Paesi, temi e parole chiave</label>
+  <input id="q" type="search" autocomplete="off" placeholder="Cerca: NEET, spopolamento, casa, Portogallo…" role="combobox" aria-expanded="false" aria-controls="q-results" />
+  <div class="results" id="q-results" role="listbox" hidden></div>
+</div>
+<script>
+  import Fuse from 'fuse.js';
+  const root = document.querySelector<HTMLElement>('[data-search]')!;
+  const input = root.querySelector('input')!;
+  const box = root.querySelector<HTMLElement>('.results')!;
+  let fuse: Fuse<any> | null = null;
+  let loading: Promise<void> | null = null;
+  const load = () => (loading ??= fetch(root.dataset.index!).then((r) => r.json()).then((d) => {
+    fuse = new Fuse(d, { keys: [{ name: 't', weight: 3 }, { name: 'x', weight: 1 }, { name: 's', weight: 0.5 }], threshold: 0.32, ignoreLocation: true, minMatchCharLength: 2, ignoreDiacritics: true } as any);
+  }));
+  input.addEventListener('focus', load);
+  let t: number;
+  input.addEventListener('input', () => { clearTimeout(t); t = window.setTimeout(run, 120); });
+  async function run() {
+    const q = input.value.trim();
+    if (q.length < 2) { box.hidden = true; input.setAttribute('aria-expanded', 'false'); document.dispatchEvent(new CustomEvent('search-highlight', { detail: null })); return; }
+    await load();
+    const res = fuse!.search(q, { limit: 40 });
+    const countries = new Set<string>(res.filter((r) => r.item.p).map((r) => r.item.p));
+    document.dispatchEvent(new CustomEvent('search-highlight', { detail: countries.size ? countries : null }));
+    box.textContent = '';
+    res.slice(0, 8).forEach((r) => {
+      const a = document.createElement('a'); a.href = r.item.u; a.setAttribute('role', 'option');
+      const k = document.createElement('div'); k.className = 'kind'; k.textContent = r.item.k + (r.item.s ? ' · ' + r.item.s : '');
+      const s = document.createElement('div'); s.textContent = r.item.t;
+      a.append(k, s); box.append(a);
+    });
+    if (!res.length) { const d = document.createElement('div'); d.style.padding = '.8rem 1rem'; d.textContent = 'Nessun risultato. Prova con un altro termine.'; box.append(d); }
+    box.hidden = false; input.setAttribute('aria-expanded', 'true');
+  }
+  document.addEventListener('click', (e) => { if (!root.contains(e.target as Node)) box.hidden = true; });
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { box.hidden = true; }
+    if (e.key === 'ArrowDown') { (box.querySelector('a') as HTMLElement | null)?.focus(); e.preventDefault(); }
+    if (e.key === 'Enter') { (box.querySelector('a') as HTMLAnchorElement | null)?.click(); }
+  });
+  box.addEventListener('keydown', (e) => {
+    const els = [...box.querySelectorAll('a')]; const i = els.indexOf(document.activeElement as HTMLAnchorElement);
+    if (e.key === 'ArrowDown') { els[Math.min(i + 1, els.length - 1)]?.focus(); e.preventDefault(); }
+    if (e.key === 'ArrowUp') { (i <= 0 ? input : els[i - 1]).focus(); e.preventDefault(); }
+  });
+</script>

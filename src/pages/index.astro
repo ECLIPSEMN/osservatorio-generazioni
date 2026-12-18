@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import GlobeView from '../components/GlobeView.astro';
+import SearchBox from '../components/SearchBox.astro';
+import CaseCard from '../components/CaseCard.astro';
+import ThemeIcon from '../components/ThemeIcon.astro';
+import ChartCard from '../components/ChartCard.astro';
+import { getCasi, getIndicatori, TEMI, url } from '../lib/data';
+const casi = await getCasi();
+const ind = await getIndicatori();
+const paesi = new Set(casi.map((c) => c.paese)).size;
+const fonti = new Set(casi.flatMap((c) => c.fonti.map((f) => f.url))).size;
+const ultimo = [...casi.map((c) => c.data_verifica), ...ind.map((i) => i.ultimo_aggiornamento)].sort().pop()!;
+const nTema = (id: string) => casi.filter((c) => c.temi.includes(id)).length;
+const ultimi = [...casi].sort((a, b) => b.aggiunto_il.localeCompare(a.aggiunto_il)).slice(0, 6);
+const fmt = (d: string) => new Date(d).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base title="Osservatorio sulle Politiche Generazionali">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Osservatorio internazionale</p>
+      <h1>Che cosa fanno i Paesi per le nuove generazioni, e che cosa funziona</h1>
+      <p class="lead">Problemi, politiche adottate e risultati documentati in tutto il mondo, con il link alla fonte originale. Dall’Italia alle sue Regioni, fino ai cinque continenti.</p>
+      <SearchBox />
+      <div class="counters" aria-label="Numeri dell’osservatorio">
+        <div class="counter"><b data-count={paesi}>{paesi}</b><span>Paesi monitorati</span></div>
+        <div class="counter"><b data-count={casi.length}>{casi.length}</b><span>casi studio</span></div>
+        <div class="counter"><b data-count={TEMI.length}>{TEMI.length}</b><span>temi</span></div>
+        <div class="counter"><b data-count={fonti}>{fonti}</b><span>fonti verificate</span></div>
+        <div class="counter"><b style="font-size:1.25rem;line-height:1.3">{fmt(ultimo)}</b><span>ultimo aggiornamento</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block"><div class="wrap">
+    <h2>Il mondo in un globo</h2>
+    <p class="muted">Ogni Paese è colorato in base ai casi studio raccolti, all’esito prevalente o a un indicatore. Cerca una parola chiave per evidenziare i Paesi pertinenti.</p>
+    <GlobeView wheelNeedsCtrl={true} />
+    <p><a class="btn" href={url('esplora/')}>Apri la mappa a tutto schermo con i filtri</a></p>
+  </div></section>
+
+  <section class="block" style="background:var(--surface-2)"><div class="wrap">
+    <h2>Temi</h2>
+    <div class="grid">
+      {TEMI.map((t, i) => (
+        <a class="card reveal" style={`animation-delay:${i * 40}ms`} href={url(`temi/${t.id}/`)}>
+          <ThemeIcon name={t.icona} /><h3>{t.nome}</h3><p>{t.descrizione}</p>
+          <div class="meta"><span>{nTema(t.id)} casi</span></div>
+        </a>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <h2>Ultimi casi aggiunti</h2>
+    <div class="grid">{ultimi.map((c, i) => <CaseCard c={c} delay={i * 50} />)}</div>
+    <p><a href={url('casi/')}>Tutti i {casi.length} casi studio →</a></p>
+  </div></section>
+
+  <section class="block" style="background:var(--surface-2)"><div class="wrap">
+    <h2>Alcuni dati a confronto</h2>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(340px,1fr))">
+      <ChartCard ind="neet-15-29" title="Giovani NEET 15-29 anni (% della popolazione)" />
+      <ChartCard ind="disoccupazione-giovanile" title="Disoccupazione giovanile (15-24 anni)" />
+      <ChartCard ind="fecondita" title="Tasso di fecondità totale" />
+      <ChartCard ind="eta-uscita-famiglia" title="Età media di uscita dalla famiglia d’origine" />
+    </div>
+    <p><a href={url('dati/')}>Dashboard completa con download CSV →</a></p>
+  </div></section>
+  <script>
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.querySelectorAll<HTMLElement>('[data-count]').forEach((el) => {
+      const to = +el.dataset.count!; if (reduce) return;
+      const io = new IntersectionObserver((e) => { if (!e[0].isIntersecting) return; io.disconnect();
+        const t0 = performance.now(); const f = (n: number) => { const p = Math.min(1, (n - t0) / 1100); el.textContent = String(Math.round(to * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(f); }; requestAnimationFrame(f);
+      }); io.observe(el);
+    });
+  </script>
+</Base>

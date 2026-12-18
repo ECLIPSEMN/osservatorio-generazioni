@@ -1,0 +1,39 @@
+{
+ "titolo": "Garanzia Giovani rafforzata in Romania",
+ "paese": "ROU",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "NEET",
+  "Garanzia Giovani",
+  "FSE+",
+  "servizi per l'impiego"
+ ],
+ "problema": "La Romania ha il piu' alto tasso di NEET (15-29 anni) dell'UE: 19,2% nel 2025.",
+ "politica": "Attua la Garanzia Giovani rafforzata (Raccomandazione UE 2020) soprattutto con fondi FSE+, con progetti su misura per i giovani, consulenza dei servizi pubblici per l'impiego e strumenti digitali per individuare precocemente i NEET.",
+ "ente_responsabile": "Governo nazionale e servizi pubblici per l'impiego (Garanzia Giovani rafforzata, Raccomandazione UE 2020)",
+ "anno_avvio": 2020,
+ "risultati": "La revisione del Comitato per l'occupazione (febbraio 2026) parla di sfide gravi: NEET piu' alti dell'UE, disoccupazione giovanile molto sopra la media, poco cambiamento negli ultimi anni e copertura dei NEET estremamente bassa. Qualche progresso con strumenti digitali e identificazione precoce.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "La revisione EMCO 2026 descrive sfide gravi e copertura molto bassa; Eurostat conferma il tasso piu' alto dell'UE (19,2% nel 2025).",
+ "fonti": [
+  {
+   "titolo": "EMCO review of the implementation of the Youth Guarantee - Country-specific conclusions",
+   "editore": "Consiglio dell'UE (Comitato per l'occupazione)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-6184-2026-ADD-1/en/pdf",
+   "data_pubblicazione": "2026-02-20",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Fewer young people not in work or education in 2025",
+   "editore": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260528-2",
+   "data_pubblicazione": "2026-05-28",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,436 @@
+[
+  {
+    "id": "neet",
+    "termine": "NEET",
+    "alias": ["neet", "giovani neet", "neet rate", "not in education employment or training"],
+    "definizione_breve": "Sono NEET i giovani di 15-29 anni che non lavorano, non studiano e non seguono corsi di formazione. L'indicatore si esprime come quota sulla popolazione della stessa fascia d'età.",
+    "definizione_estesa": "Nell'indicatore Eurostat rientrano nel numeratore le persone senza occupazione, disoccupate o inattive, che nelle quattro settimane precedenti l'indagine sulle forze di lavoro non hanno seguito alcuna istruzione o formazione, formale o non formale. Il denominatore è l'intera popolazione della stessa età, escluse le mancate risposte alla domanda sulla formazione. La fascia 15-29 anni è quella usata per l'obiettivo UE di scendere al 9% entro il 2030. Eurostat collega una lunga permanenza nella condizione di NEET a rischi di povertà, esclusione sociale e problemi di salute.",
+    "fonte": {
+      "titolo": "Statistics on young people neither in employment nor in education or training",
+      "editore": "Eurostat - Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Statistics_on_young_people_neither_in_employment_nor_in_education_or_training",
+      "lingua": "en"
+    },
+    "correlati": ["disoccupazione-giovanile", "garanzia-per-i-giovani", "abbandono-scolastico-precoce", "garanzia-giovani"]
+  },
+  {
+    "id": "spopolamento",
+    "termine": "Spopolamento",
+    "alias": ["spopolamento", "spopolamento demografico", "calo demografico locale"],
+    "definizione_breve": "Calo marcato del numero di abitanti, e quindi della densità demografica, di un territorio. Nasce da forti cambiamenti socioeconomici.",
+    "definizione_estesa": "Il vocabolario Treccani indica come cause tipiche l'industrializzazione, che ha svuotato le campagne, e la scarsità di servizi sociali nelle zone montane, che spinge la popolazione verso le città. Nelle politiche generazionali il tema è legato alla partenza dei giovani, che a sua volta riduce le nascite e accelera l'invecchiamento locale. Si osserva confrontando i residenti di un'area in anni diversi, ad esempio con i dati anagrafici.",
+    "fonte": {
+      "titolo": "Spopolamento",
+      "editore": "Treccani - Vocabolario",
+      "url": "https://www.treccani.it/vocabolario/spopolamento/",
+      "lingua": "it"
+    },
+    "correlati": ["aree-interne", "fuga-dei-cervelli", "inverno-demografico", "saldo-migratorio"]
+  },
+  {
+    "id": "aree-interne",
+    "termine": "Aree interne",
+    "alias": ["aree interne", "area interna", "snai", "strategia nazionale aree interne", "aree marginali"],
+    "definizione_breve": "In Italia sono i comuni lontani dai centri che offrono servizi essenziali come ospedali, scuole superiori e stazioni ferroviarie. Sono definite dal tempo di percorrenza verso questi centri.",
+    "definizione_estesa": "La Strategia nazionale per le aree interne (SNAI), avviata nel 2013 dall'Agenzia per la coesione territoriale, classifica i comuni in base al tempo di viaggio dal polo di servizi più vicino. Oltre i 20 minuti un comune è considerato area interna, con fasce intermedia, periferica e ultra-periferica. Secondo la fonte consultata, queste aree coprono circa il 60% del territorio e il 22% della popolazione italiana e sono spesso colpite da spopolamento. La strategia agisce su due piani: rafforzare i servizi di base e sostenere progetti di sviluppo locale.",
+    "fonte": {
+      "titolo": "Strategia nazionale per le aree interne",
+      "editore": "Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Strategia_nazionale_per_le_aree_interne",
+      "lingua": "it"
+    },
+    "correlati": ["spopolamento", "saldo-migratorio", "fuga-dei-cervelli"]
+  },
+  {
+    "id": "fuga-dei-cervelli",
+    "termine": "Fuga dei cervelli",
+    "alias": ["fuga dei cervelli", "fuga di cervelli", "brain drain", "emigrazione qualificata"],
+    "definizione_breve": "Emigrazione di persone molto qualificate, spesso laureate e ricercatrici, verso Paesi con migliori condizioni di lavoro. Il Paese d'origine perde capitale umano nel cui percorso formativo aveva investito.",
+    "definizione_estesa": "Secondo Treccani il fenomeno indebolisce il Paese di partenza, che non riesce a offrire carriere adeguate, mentre per i singoli può significare accedere a centri di eccellenza. L'OCSE distingue scambio di cervelli, circolazione con rientro, spreco di cervelli (lavoro non coerente con le competenze) e fuga vera e propria, cioè un flusso a senso unico. La fonte riporta che in Italia circa il 7% dei dottori di ricerca conseguiti tra il 2004 e il 2006 si era trasferito all'estero nel 2009-2010. Tra le risposte citate vi sono le agevolazioni per il rientro.",
+    "fonte": {
+      "titolo": "Fuga dei cervelli",
+      "editore": "Treccani - Lessico del XXI Secolo",
+      "url": "https://www.treccani.it/enciclopedia/fuga-dei-cervelli_(Lessico-del-XXI-Secolo)/",
+      "lingua": "it"
+    },
+    "correlati": ["brain-gain", "overeducation", "saldo-migratorio", "spopolamento"]
+  },
+  {
+    "id": "brain-gain",
+    "termine": "Brain gain",
+    "alias": ["brain gain", "rientro dei cervelli", "migrazione di ritorno", "return migration"],
+    "definizione_breve": "È il vantaggio netto che un Paese ottiene attirando persone qualificate. Il termine è usato anche per gli effetti positivi del ritorno di chi era emigrato.",
+    "definizione_estesa": "Opposto della fuga dei cervelli, indica che un territorio guadagna più competenze di quante ne perde. La fonte descrive anche la migrazione di ritorno, che può portare nel Paese d'origine competenze, risparmi e capitale, con effetti positivi sulla produttività. Come esempio recente cita la Grecia, dove circa 350.000 dei 600.000 partiti tra 2010 e 2021 sarebbero tornati secondo dati Eurostat 2025. Alcuni studiosi preferiscono termini più neutri rispetto a brain drain, perché l'emigrazione non è sempre un danno.",
+    "fonte": {
+      "titolo": "Human capital flight",
+      "editore": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Human_capital_flight",
+      "lingua": "en"
+    },
+    "correlati": ["fuga-dei-cervelli", "saldo-migratorio"]
+  },
+  {
+    "id": "inverno-demografico",
+    "termine": "Inverno demografico",
+    "alias": ["inverno demografico", "denatalita", "calo delle nascite", "demographic winter"],
+    "definizione_breve": "Espressione per indicare l'invecchiamento della popolazione dovuto a poche nascite e vite più lunghe. Mancano giovani sufficienti a sostituire gli anziani.",
+    "definizione_estesa": "Il termine è attribuito al professor Michel Schooyans. Per mantenere stabile una popolazione servono circa 2,1 figli per donna, mentre la fonte indica per l'Europa circa 1,3. Per l'Italia riporta nascite scese da 576.000 nel 2008 a 355.000 nel 2025, con fecondità a 1,14 e saldo naturale negativo dal 2007. È un'espressione divulgativa più che tecnica: gli indicatori di riferimento sono il tasso di fecondità totale e l'indice di vecchiaia.",
+    "fonte": {
+      "titolo": "Inverno demografico",
+      "editore": "Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Inverno_demografico",
+      "lingua": "it"
+    },
+    "correlati": ["tasso-di-fecondita-totale", "indice-di-vecchiaia", "indice-di-dipendenza-degli-anziani", "invecchiamento-della-popolazione"]
+  },
+  {
+    "id": "tasso-di-fecondita-totale",
+    "termine": "Tasso di fecondità totale",
+    "alias": ["tasso di fecondita totale", "fecondita", "numero medio di figli per donna", "total fertility rate", "tft"],
+    "definizione_breve": "Numero medio di figli che una donna avrebbe nella vita se in ogni fascia d'età si comportasse come le donne di un dato anno.",
+    "definizione_estesa": "Eurostat lo calcola a partire dai tassi di fecondità per età, cioè il rapporto tra i nati da madri di una certa età e la popolazione femminile media di quell'età. Sommando questi tassi si ottiene un valore sintetico, confrontabile tra Paesi e anni. Non descrive il numero di figli di una donna reale, ma una situazione ipotetica basata sull'anno considerato.",
+    "fonte": {
+      "titolo": "Glossary: Total fertility rate",
+      "editore": "Eurostat - Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Total_fertility_rate",
+      "lingua": "en"
+    },
+    "correlati": ["inverno-demografico", "indice-di-vecchiaia", "finestra-demografica"]
+  },
+  {
+    "id": "indice-di-vecchiaia",
+    "termine": "Indice di vecchiaia",
+    "alias": ["indice di vecchiaia", "ageing index", "old-age index"],
+    "definizione_breve": "Rapporto tra le persone di 65 anni e più e quelle di 0-14 anni, moltiplicato per 100. Sopra 100 gli anziani superano i giovanissimi.",
+    "definizione_estesa": "La formula è IV = (popolazione 65+ / popolazione 0-14) x 100. Misura quanto una popolazione sia invecchiata e si calcola facilmente da dati anagrafici, per Paesi, regioni o comuni. A differenza degli indici di dipendenza non considera la popolazione in età di lavoro.",
+    "fonte": {
+      "titolo": "Indice di vecchiaia",
+      "editore": "Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Indice_di_vecchiaia",
+      "lingua": "it"
+    },
+    "correlati": ["indice-di-dipendenza-degli-anziani", "inverno-demografico", "invecchiamento-della-popolazione"]
+  },
+  {
+    "id": "indice-di-dipendenza-degli-anziani",
+    "termine": "Indice di dipendenza degli anziani",
+    "alias": ["indice di dipendenza degli anziani", "old-age dependency ratio", "rapporto di dipendenza anziani", "tasso di dipendenza degli anziani"],
+    "definizione_breve": "Confronta il numero di persone di 65 anni e più con quello delle persone in età lavorativa (15-64 anni).",
+    "definizione_estesa": "Eurostat considera gli over 65 generalmente inattivi dal punto di vista economico e i 15-64enni come popolazione in età di lavoro. Il rapporto indica quante persone anziane gravano, in senso statistico, su ciascun gruppo di persone attive. Un valore in crescita segnala pressione potenziale su pensioni e sanità, ma non misura la reale partecipazione al lavoro.",
+    "fonte": {
+      "titolo": "Glossary: Old-age dependency ratio",
+      "editore": "Eurostat - Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Old-age_dependency_ratio",
+      "lingua": "en"
+    },
+    "correlati": ["indice-di-vecchiaia", "invecchiamento-della-popolazione", "invecchiamento-attivo", "finestra-demografica"]
+  },
+  {
+    "id": "invecchiamento-della-popolazione",
+    "termine": "Invecchiamento della popolazione",
+    "alias": ["invecchiamento della popolazione", "invecchiamento demografico", "population ageing", "ageing population"],
+    "definizione_breve": "Crescita del numero e della quota di persone anziane in una popolazione. Secondo l'OMS riguarda ormai tutti i Paesi.",
+    "definizione_estesa": "L'OMS stima che entro il 2050 gli over 60 raggiungeranno 2,1 miliardi, due terzi dei quali in Paesi a reddito basso e medio. Il processo è partito dai Paesi ad alto reddito ma ora procede più in fretta altrove. La scheda sottolinea che gli anni in più contano se vissuti in buona salute e richiama il Decennio ONU dell'invecchiamento in salute 2021-2030.",
+    "fonte": {
+      "titolo": "Ageing and health",
+      "editore": "Organizzazione mondiale della sanità (OMS)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health",
+      "lingua": "en"
+    },
+    "correlati": ["invecchiamento-attivo", "indice-di-vecchiaia", "indice-di-dipendenza-degli-anziani"]
+  },
+  {
+    "id": "invecchiamento-attivo",
+    "termine": "Invecchiamento attivo",
+    "alias": ["invecchiamento attivo", "active ageing", "active aging", "invecchiare attivamente"],
+    "definizione_breve": "Concetto promosso da Commissione europea e OMS: gli anziani restano attivi nel lavoro e nella comunità, e si previene la perdita di salute.",
+    "definizione_estesa": "Nel contesto UE il concetto ha risposto all'invecchiamento e al calo delle nascite, che mettono sotto pressione sistemi sanitari e pensionistici. Puntava a far lavorare più a lungo, con pensionamento più tardivo e luoghi di lavoro adatti ai lavoratori anziani, e a favorire l'impegno nella comunità. Nel 2002 l'OMS ne ha riformulato l'accento sulla prevenzione dei problemi di salute. La fonte non fornisce una definizione formale OMS, quindi il termine va usato con questa cautela.",
+    "fonte": {
+      "titolo": "Active ageing",
+      "editore": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Active_ageing",
+      "lingua": "en"
+    },
+    "correlati": ["invecchiamento-della-popolazione", "indice-di-dipendenza-degli-anziani", "equita-intergenerazionale"]
+  },
+  {
+    "id": "finestra-demografica",
+    "termine": "Finestra demografica",
+    "alias": ["finestra demografica", "dividendo demografico", "demographic window", "demographic dividend"],
+    "definizione_breve": "Periodo in cui la quota di popolazione in età di lavoro raggiunge il massimo e il rapporto di dipendenza è basso, di solito per 30-40 anni.",
+    "definizione_estesa": "Segue il calo della fecondità: i giovani diminuiscono prima che gli anziani aumentino. Questa situazione può favorire la crescita economica, il cosiddetto dividendo demografico, ma non è automatica: bassa partecipazione femminile o alta disoccupazione possono impedirne i benefici. La fonte indica che la finestra europea è durata circa dal 1950 al 2000.",
+    "fonte": {
+      "titolo": "Demographic window",
+      "editore": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Demographic_window",
+      "lingua": "en"
+    },
+    "correlati": ["tasso-di-fecondita-totale", "indice-di-dipendenza-degli-anziani"]
+  },
+  {
+    "id": "abbandono-scolastico-precoce",
+    "termine": "Abbandono scolastico precoce",
+    "alias": ["abbandono scolastico precoce", "abbandono scolastico", "dispersione scolastica", "early leavers", "early school leaving", "elet"],
+    "definizione_breve": "Per Eurostat sono i 18-24enni con al massimo la licenza media che non seguono altra istruzione o formazione.",
+    "definizione_estesa": "Il termine ha sostituito la vecchia dicitura early school leaver. Nell'indagine sulle forze di lavoro si identificano con due criteri: titolo di studio al più secondario inferiore (ISCED 0-2) e nessuna istruzione o formazione, formale o non formale, nelle quattro settimane precedenti. L'indicatore è il numero di early leavers diviso per la popolazione 18-24 anni, in percentuale.",
+    "fonte": {
+      "titolo": "Glossary: Early leaver from education and training",
+      "editore": "Eurostat - Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Early_leaver_from_education_and_training",
+      "lingua": "en"
+    },
+    "correlati": ["neet", "istruzione-e-formazione-professionale", "apprendistato"]
+  },
+  {
+    "id": "disoccupazione-giovanile",
+    "termine": "Disoccupazione giovanile",
+    "alias": ["disoccupazione giovanile", "tasso di disoccupazione giovanile", "youth unemployment", "disoccupati giovani"],
+    "definizione_breve": "Riguarda i giovani di 15-24 anni, talvolta 15-29, che sono disoccupati. Il tasso si calcola sulle forze di lavoro della stessa età.",
+    "definizione_estesa": "Il tasso di disoccupazione giovanile è la quota di giovani disoccupati sul totale di occupati e disoccupati della stessa fascia. Poiché molti giovani sono fuori dalle forze di lavoro, ad esempio gli studenti a tempo pieno, è di solito più alto del tasso generale 15-74 anni. Eurostat propone anche il rapporto di disoccupazione, che divide i disoccupati per l'intera popolazione giovanile.",
+    "fonte": {
+      "titolo": "Glossary: Youth unemployment",
+      "editore": "Eurostat - Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Youth_unemployment",
+      "lingua": "en"
+    },
+    "correlati": ["neet", "garanzia-per-i-giovani", "politiche-attive-del-lavoro", "precariato"]
+  },
+  {
+    "id": "apprendistato",
+    "termine": "Apprendistato",
+    "alias": ["apprendistato", "apprendista", "apprendisti", "apprenticeship"],
+    "definizione_breve": "Contratto di lavoro dipendente in cui un datore assume un giovane under 30 per formarlo e fargli acquisire una specializzazione.",
+    "definizione_estesa": "Secondo il vocabolario Treccani l'apprendista presta di norma un'attività retribuita in cambio della formazione professionale. Il termine indica anche la durata del rapporto e, in senso collettivo, l'insieme degli apprendisti. Nelle politiche giovanili è visto come ponte tra scuola e lavoro, vicino alla formazione professionale.",
+    "fonte": {
+      "titolo": "Apprendistato",
+      "editore": "Treccani - Vocabolario",
+      "url": "https://www.treccani.it/vocabolario/apprendistato/",
+      "lingua": "it"
+    },
+    "correlati": ["istruzione-e-formazione-professionale", "abbandono-scolastico-precoce", "politiche-attive-del-lavoro"]
+  },
+  {
+    "id": "istruzione-e-formazione-professionale",
+    "termine": "Istruzione e formazione professionale (IFP/VET)",
+    "alias": ["istruzione e formazione professionale", "ifp", "vet", "vocational education and training", "formazione professionale"],
+    "definizione_breve": "Percorsi che insegnano le competenze necessarie per un mestiere o una professione specifici.",
+    "definizione_estesa": "Secondo Eurostat può svolgersi in istituti di istruzione secondaria o terziaria, come formazione iniziale durante l'impiego, ad esempio l'apprendistato, o in forma mista tra scuola e lavoro. È uno strumento centrale per ridurre l'abbandono scolastico e facilitare l'ingresso nel mercato del lavoro.",
+    "fonte": {
+      "titolo": "Glossary: Vocational education and training (VET)",
+      "editore": "Eurostat - Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Vocational_education_and_training_(VET)",
+      "lingua": "en"
+    },
+    "correlati": ["apprendistato", "abbandono-scolastico-precoce", "neet"]
+  },
+  {
+    "id": "garanzia-per-i-giovani",
+    "termine": "Garanzia per i giovani (Youth Guarantee)",
+    "alias": ["garanzia per i giovani", "youth guarantee", "garanzia giovani ue", "rafforzata garanzia giovani"],
+    "definizione_breve": "Impegno degli Stati UE a offrire ai giovani sotto i 30 anni un lavoro, uno studio, un apprendistato o un tirocinio entro quattro mesi da disoccupazione o uscita dalla scuola.",
+    "definizione_estesa": "Il programma opera dal 2013. Nel 2020 è stato rafforzato da una Raccomandazione del Consiglio, su proposta della Commissione, estendendo il target ai 15-29enni. La scheda della Commissione descrive l'impegno ma non fornisce una valutazione degli esiti, che va cercata in rapporti di valutazione specifici.",
+    "fonte": {
+      "titolo": "Youth Guarantee",
+      "editore": "Commissione europea - Occupazione, affari sociali e inclusione",
+      "url": "https://employment-social-affairs.ec.europa.eu/node/110_en",
+      "lingua": "en"
+    },
+    "correlati": ["garanzia-giovani", "neet", "disoccupazione-giovanile", "politiche-attive-del-lavoro"]
+  },
+  {
+    "id": "garanzia-giovani",
+    "termine": "Garanzia Giovani",
+    "alias": ["garanzia giovani", "garanzia giovani italia", "pon iog", "iniziativa occupazione giovani"],
+    "definizione_breve": "È l'attuazione italiana della Garanzia per i giovani UE, partita dal 2013, per favorire l'ingresso dei giovani nel lavoro.",
+    "definizione_estesa": "Secondo la fonte consultata, è stata ideata dal ministro Giovannini e realizzata sotto Poletti. Prevede percorsi di inserimento lavorativo, tirocini, servizio civile, formazione, accompagnamento all'autoimpiego, un sistema informativo nazionale e misure su orientamento e alternanza scuola-lavoro. La pagina riporta anche critiche: tirocini interrompibili senza preavviso e tutele limitate, e giudizi molto negativi di alcuni quotidiani dal 2014. Non è una valutazione ufficiale degli esiti.",
+    "fonte": {
+      "titolo": "Garanzia giovani",
+      "editore": "Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Garanzia_giovani",
+      "lingua": "it"
+    },
+    "correlati": ["garanzia-per-i-giovani", "neet", "servizio-civile-universale", "politiche-attive-del-lavoro"]
+  },
+  {
+    "id": "child-guarantee",
+    "termine": "Garanzia europea per l'infanzia (Child Guarantee)",
+    "alias": ["child guarantee", "garanzia per l'infanzia", "garanzia europea per l'infanzia", "garanzia infanzia"],
+    "definizione_breve": "Strumento principale dell'UE contro lo svantaggio dei minori: garantisce ai bambini a rischio di povertà o esclusione l'accesso effettivo a servizi chiave.",
+    "definizione_estesa": "I servizi coperti sono educazione e cura della prima infanzia, istruzione, almeno un pasto sano a scuola, assistenza sanitaria, alimentazione sana e alloggio adeguato. Secondo la Commissione il gruppo target conta circa 19,3 milioni di minori. Gli Stati hanno nominato coordinatori e predispongono piani d'azione fino al 2030, con relazioni ogni due anni. I Paesi con povertà minorile sopra la media UE devono destinare almeno il 5% delle risorse FSE+ a questo scopo.",
+    "fonte": {
+      "titolo": "European Child Guarantee",
+      "editore": "Commissione europea - Occupazione, affari sociali e inclusione",
+      "url": "https://employment-social-affairs.ec.europa.eu/node/209_en",
+      "lingua": "en"
+    },
+    "correlati": ["equita-intergenerazionale", "social-housing"]
+  },
+  {
+    "id": "servizio-civile-universale",
+    "termine": "Servizio civile universale",
+    "alias": ["servizio civile", "servizio civile universale", "scu", "servizio civile nazionale"],
+    "definizione_breve": "Servizio volontario di circa un anno per giovani tra 18 e 29 anni, dedicato ad attività di utilità sociale e al territorio.",
+    "definizione_estesa": "La pagina consultata indica progetti di 8-12 mesi con 25 ore settimanali (o 1145 ore annue) e almeno 80 ore di formazione. Le attività riguardano assistenza, utilità sociale e promozione culturale. L'importo mensile riportato (519,47 euro) proviene da una fonte non istituzionale e andrebbe verificato sui bandi ufficiali prima di citarlo.",
+    "fonte": {
+      "titolo": "Servizio civile universale",
+      "editore": "Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Servizio_civile_universale",
+      "lingua": "it"
+    },
+    "correlati": ["garanzia-giovani", "neet"]
+  },
+  {
+    "id": "saldo-migratorio",
+    "termine": "Saldo migratorio",
+    "alias": ["saldo migratorio", "migrazione netta", "net migration", "saldo migratorio netto"],
+    "definizione_breve": "Differenza tra immigrati ed emigrati in un territorio in un dato periodo.",
+    "definizione_estesa": "Nel bilancio demografico annuale Eurostat lo ottiene per differenza: variazione totale della popolazione meno saldo naturale (nati meno morti), e lo chiama migrazione netta più correzioni statistiche. Essendo un residuo assorbe gli errori delle altre componenti. Il tasso grezzo lo divide per la popolazione media e lo esprime per mille abitanti.",
+    "fonte": {
+      "titolo": "Glossary: Net migration",
+      "editore": "Eurostat - Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Net_migration",
+      "lingua": "en"
+    },
+    "correlati": ["spopolamento", "fuga-dei-cervelli", "brain-gain", "aree-interne"]
+  },
+  {
+    "id": "equita-intergenerazionale",
+    "termine": "Equità intergenerazionale",
+    "alias": ["equita intergenerazionale", "equità intergenerazionale", "giustizia intergenerazionale", "intergenerational equity", "intergenerational fairness"],
+    "definizione_breve": "Principio di giustizia ed equità tra generazioni: tra giovani, adulti e anziani di oggi e verso le generazioni future.",
+    "definizione_estesa": "Riguarda il modo in cui costi e benefici di pensioni, debito pubblico, ambiente, lavoro e servizi sono distribuiti tra età diverse e tra chi vive oggi e chi verrà. Le fonti accademiche e istituzionali la trattano spesso nei campi del welfare e della sostenibilità. Questa voce si basa su una fonte generale e quindi ne dà solo la definizione di principio.",
+    "fonte": {
+      "titolo": "Intergenerational equity",
+      "editore": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Intergenerational_equity",
+      "lingua": "en"
+    },
+    "correlati": ["invecchiamento-attivo", "child-guarantee", "social-housing"]
+  },
+  {
+    "id": "lavoro-da-remoto",
+    "termine": "Lavoro da remoto",
+    "alias": ["lavoro da remoto", "telelavoro", "remote work", "lavoro a distanza", "telecommuting"],
+    "definizione_breve": "Lavoro svolto fuori dalla sede aziendale con strumenti informatici e telematici, da casa o da altri luoghi.",
+    "definizione_estesa": "Il dizionario Treccani descrive il telelavoro come modalità valida sia per il lavoro autonomo sia per quello dipendente, con tipologie come telelavoro a domicilio, mobile, in telecentri e ufficio satellite. Nel privato l'accordo interconfederale del 2004 si fonda sulla volontarietà, con attrezzature a carico del datore di lavoro e stessi diritti dei colleghi in sede.",
+    "fonte": {
+      "titolo": "Telelavoro",
+      "editore": "Treccani - Dizionario di Economia e Finanza",
+      "url": "https://www.treccani.it/enciclopedia/telelavoro_(Dizionario-di-Economia-e-Finanza)/",
+      "lingua": "it"
+    },
+    "correlati": ["lavoro-agile", "nomadismo-digitale", "aree-interne"]
+  },
+  {
+    "id": "lavoro-agile",
+    "termine": "Lavoro agile (smart working)",
+    "alias": ["lavoro agile", "smart working", "legge 81/2017"],
+    "definizione_breve": "Modalità di lavoro dipendente concordata tra le parti, senza vincoli fissi di orario o luogo, prevista in Italia dalla legge 81/2017.",
+    "definizione_estesa": "Gli articoli 18-24 della legge 81/2017 si applicano a imprese e pubbliche amministrazioni; gli accordi individuali devono prevedere misure per la disconnessione. A differenza del telelavoro non ha una postazione fissa e si svolge in parte in azienda e in parte fuori. Si è diffuso molto durante la pandemia. La fonte è una voce collaborativa che segnala dubbi sulla neutralità, quindi le cifre di diffusione vanno verificate presso gli osservatori specializzati.",
+    "fonte": {
+      "titolo": "Lavoro agile",
+      "editore": "Wikipedia (it)",
+      "url": "https://it.wikipedia.org/wiki/Lavoro_agile",
+      "lingua": "it"
+    },
+    "correlati": ["lavoro-da-remoto", "nomadismo-digitale"]
+  },
+  {
+    "id": "nomadismo-digitale",
+    "termine": "Nomadismo digitale",
+    "alias": ["nomadismo digitale", "nomade digitale", "nomadi digitali", "digital nomad", "digital nomads"],
+    "definizione_breve": "Stile di vita di chi viaggia o cambia spesso luogo lavorando a distanza tramite internet e strumenti digitali.",
+    "definizione_estesa": "I nomadi digitali lavorano da alloggi temporanei, caffè, biblioteche o spazi di coworking, con connessione wifi o mobile. Alcuni si spostano di continuo, altri adottano lo stile di vita solo per un periodo.",
+    "fonte": {
+      "titolo": "Digital nomad",
+      "editore": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Digital_nomad",
+      "lingua": "en"
+    },
+    "correlati": ["lavoro-da-remoto", "lavoro-agile", "aree-interne"]
+  },
+  {
+    "id": "politiche-attive-del-lavoro",
+    "termine": "Politiche attive del lavoro",
+    "alias": ["politiche attive del lavoro", "politiche attive", "active labour market policies", "almp", "alm policies"],
+    "definizione_breve": "Programmi pubblici che intervengono sul mercato del lavoro per aiutare disoccupati, sottoccupati e lavoratori a trovare o migliorare un impiego. Si contrappongono alle politiche passive, come i sussidi.",
+    "definizione_estesa": "Seguendo la classificazione di Giuliano Bonoli, ci sono quattro tipi: rafforzamento degli incentivi al lavoro, servizi pubblici per l'impiego (orientamento, collocamento), riqualificazione (formazione, apprendistato) e sussidi all'occupazione o all'avvio di impresa. La Garanzia per i giovani rientra in questa famiglia di interventi.",
+    "fonte": {
+      "titolo": "Active labour market policies",
+      "editore": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Active_labour_market_policies",
+      "lingua": "en"
+    },
+    "correlati": ["garanzia-per-i-giovani", "apprendistato", "disoccupazione-giovanile"]
+  },
+  {
+    "id": "precariato",
+    "termine": "Precariato (trappola del lavoro temporaneo)",
+    "alias": ["precariato", "lavoro precario", "precari", "precarieta lavorativa", "trappola del lavoro temporaneo"],
+    "definizione_breve": "Condizione di chi svolge un lavoro precario, e per estensione l'insieme dei lavoratori precari.",
+    "definizione_estesa": "Secondo Treccani il termine deriva da precario e può riferirsi a un settore specifico, come la scuola, o al mercato del lavoro in generale. Il precariato non coincide con ogni contratto a termine: Eurostat definisce il lavoro temporaneo come contratto con fine predeterminata. L'espressione trappola del lavoro temporaneo, riferita a chi non riesce a passare a un impiego stabile, non è definita dalle fonti consultate e va quindi trattata come descrizione, non come indicatore.",
+    "fonte": {
+      "titolo": "Precariato",
+      "editore": "Treccani - Vocabolario",
+      "url": "https://www.treccani.it/vocabolario/precariato/",
+      "lingua": "it"
+    },
+    "correlati": ["lavoro-temporaneo", "disoccupazione-giovanile", "overeducation"]
+  },
+  {
+    "id": "lavoro-temporaneo",
+    "termine": "Lavoro temporaneo (a termine)",
+    "alias": ["lavoro temporaneo", "contratto a termine", "lavoro a tempo determinato", "temporary employment", "fixed-term contract"],
+    "definizione_breve": "Lavoro con contratto a durata determinata, in contrapposizione al lavoro permanente senza data di fine.",
+    "definizione_estesa": "Per Eurostat la fine del contratto è stabilita da regole oggettive accettate da datore e lavoratore, come una data, il completamento di un compito o il rientro di un lavoratore sostituito. Rientrano lavori stagionali, lavoratori in agenzia assegnati a un compito specifico e alcuni contratti di formazione. Il confronto tra giovani e adulti nella quota di lavoro temporaneo è un indicatore usato per leggere la qualità dell'inserimento lavorativo.",
+    "fonte": {
+      "titolo": "Glossary: Temporary employment",
+      "editore": "Eurostat - Statistics Explained",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Temporary_employment",
+      "lingua": "en"
+    },
+    "correlati": ["precariato", "apprendistato", "disoccupazione-giovanile"]
+  },
+  {
+    "id": "overeducation",
+    "termine": "Overeducation (sovraistruzione)",
+    "alias": ["overeducation", "sovraistruzione", "sovraqualificazione", "overqualification", "spreco di cervelli"],
+    "definizione_breve": "Condizione di chi ha un'istruzione superiore a quella richiesta dal lavoro che svolge.",
+    "definizione_estesa": "La voce consultata la tratta come sinonimo di sovraqualificazione e osserva che l'etichetta dipende dal punto di vista di chi valuta. Non spiega come misurarla: per indicatori ufficiali occorre rifarsi a fonti statistiche specifiche. L'OCSE, citata da Treccani, parla di spreco di cervelli per il lavoro non coerente con le competenze.",
+    "fonte": {
+      "titolo": "Overeducation (Overqualification)",
+      "editore": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Overeducation",
+      "lingua": "en"
+    },
+    "correlati": ["fuga-dei-cervelli", "precariato"]
+  },
+  {
+    "id": "salute-mentale-dei-giovani",
+    "termine": "Salute mentale dei giovani",
+    "alias": ["salute mentale dei giovani", "salute mentale adolescenti", "benessere psicologico giovani", "adolescent mental health"],
+    "definizione_breve": "Comprende disturbi emotivi, comportamentali, alimentari e psicotici, oltre a suicidio, autolesionismo e comportamenti a rischio, in adolescenti e giovani.",
+    "definizione_estesa": "Secondo l'OMS circa 1 persona su 7 tra 10 e 19 anni (14,3%) ha una condizione di salute mentale, pari al 15% del carico di malattia di questa età, e la maggior parte non viene riconosciuta né trattata. Il suicidio è la terza causa di morte tra i 15 e i 29 anni. Le condizioni non trattate possono compromettere scuola, relazioni e opportunità da adulti.",
+    "fonte": {
+      "titolo": "Adolescent mental health",
+      "editore": "Organizzazione mondiale della sanità (OMS)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health",
+      "lingua": "en"
+    },
+    "correlati": ["neet", "abbandono-scolastico-precoce"]
+  },
+  {
+    "id": "social-housing",
+    "termine": "Social housing (edilizia sociale)",
+    "alias": ["social housing", "edilizia sociale", "housing sociale", "edilizia residenziale pubblica", "alloggi popolari"],
+    "definizione_breve": "Abitazioni sovvenzionate o a canone accessibile, di norma di proprietà di enti pubblici o non profit, riservate a chi ha un bisogno abitativo.",
+    "definizione_estesa": "L'accesso è in genere limitato da requisiti di reddito o di bisogno. La fonte lo presenta come possibile rimedio alla disuguaglianza abitativa e lo distingue dall'edilizia sovvenzionata privata, dove i proprietari ricevono sussidi in cambio di affitti accessibili.",
+    "fonte": {
+      "titolo": "Social housing",
+      "editore": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Social_housing",
+      "lingua": "en"
+    },
+    "correlati": ["child-guarantee", "equita-intergenerazionale"]
+  }
+]

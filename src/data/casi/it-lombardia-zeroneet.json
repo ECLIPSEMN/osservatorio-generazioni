@@ -1,0 +1,47 @@
+{
+ "titolo": "Lombardia: ZeroNeet, alleanza pubblico-privata per riattivare i giovani NEET",
+ "paese": "ITA",
+ "regione": "Lombardia",
+ "livello": "regionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "NEET",
+  "ZeroNeet",
+  "Fondazione Cariplo",
+  "dispersione scolastica",
+  "FSE+"
+ ],
+ "problema": "In Lombardia i NEET tra 15 e 29 anni sono circa 150.000: il tasso e' sotto la media nazionale (10,1% contro 15,2%) ma il numero e' il terzo piu' alto tra le regioni.",
+ "politica": "Programma di Regione Lombardia con Fondazione Cariplo e Intesa Sanpaolo, su tre pilastri (sensibilizzazione, intervento, prevenzione). Finanzia 55 reti di progetti in tutte le province con 26,3 milioni di fondi regionali FSE+, 20 milioni di Fondazione Cariplo e 10 milioni di Intesa Sanpaolo; obiettivo dichiarato portare il tasso NEET al 9% (target UE 2030).",
+ "ente_responsabile": "Regione Lombardia, Fondazione Cariplo, Intesa Sanpaolo",
+ "anno_avvio": 2025,
+ "budget": {
+  "importo": 56300000,
+  "valuta": "EUR",
+  "nota": "26,3 mln regionali + 20 mln Fondazione Cariplo + 10 mln Intesa Sanpaolo, secondo Il Sole 24 Ore (novembre 2026)."
+ },
+ "risultati": "I progetti puntano a raggiungere circa 8.450 giovani e a seguirne circa 4.532. Polis Lombardia riporta che la quota di inattivi 15-29 anni e' scesa dal 14,7% del 2019 al 10,6% del 2023, ma e' un dato di contesto precedente al programma, non un suo effetto.",
+ "esito": "in_corso",
+ "motivazione_esito": "Il programma e' in fase di attuazione (obiettivi al 2028) e non ci sono ancora valutazioni dei risultati.",
+ "fonti": [
+  {
+   "titolo": "ZeroNeet: Lombardy programme to get young people back into work",
+   "editore": "Il Sole 24 Ore (edizione in inglese)",
+   "url": "https://en.ilsole24ore.com/art/zeroneet-lombardy-programme-to-get-young-people-back-into-work-AJuedZKC",
+   "data_pubblicazione": "2026-11-18",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Alleanza per i NEET: trenta milioni per azzerare i giovani inoccupati",
+   "editore": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/alleanza-per-i-neet-trenta-a768db96",
+   "data_pubblicazione": "2025-02-13",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,39 @@
+{
+ "titolo": "Taiwan: bonus nascita unico da 100.000 NT$ e più fondi per la procreazione assistita",
+ "paese": "TWN",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie"
+ ],
+ "parole_chiave": [
+  "natalità",
+  "bonus nascita",
+  "fecondazione assistita",
+  "invecchiamento"
+ ],
+ "problema": "Le nascite a Taiwan calano da nove anni consecutivi (dato 2024) e il Paese è diventato una società super-anziana nel 2025, con oltre il 20% di over 65.",
+ "politica": "Il Gabinetto ha approvato nel settembre 2025 un pagamento standard di 100.000 dollari taiwanesi per neonato (il doppio per i gemelli), in vigore dal 1° gennaio 2026, al posto di importi più bassi che dipendevano dalla condizione lavorativa della madre. Aumentano anche i contributi per la fecondazione assistita: fino a sei tentativi di IVF per le donne fino a 39 anni.",
+ "ente_responsabile": "Governo di Taiwan (Gabinetto)",
+ "anno_avvio": 2026,
+ "risultati": "Dati del Ministero dell'Interno riportati dal Taipei Times: 98.785 nascite fino a ottobre 2025, il 20% in meno dell'anno precedente. Un presidente dell'associazione di ostetricia ha dichiarato che un pagamento una tantum non basterà da solo e servono interventi su istruzione, lavoro e casa.",
+ "esito": "in_corso",
+ "motivazione_esito": "La misura è attiva dal gennaio 2026 e non ha valutazioni d'impatto; il Taipei Times riporta solo il giudizio critico di un esperto.",
+ "fonti": [
+  {
+   "titolo": "Taiwan battles low birth rate with new family subsidies",
+   "editore": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2025/9/18/taiwan-battles-low-birth-rate-with-new-family-subsidies",
+   "data_pubblicazione": "2025-09-18",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Taiwan newborn subsidy of NT$100,000 (Taipei Times, 2 January 2026)",
+   "editore": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/01/02/2003849909",
+   "data_pubblicazione": "2026-01-02",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

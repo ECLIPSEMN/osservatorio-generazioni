@@ -1,0 +1,10 @@
+---
+import { url, nomePaese, ESITO_LABEL, temaById } from '../lib/data';
+const { c, delay = 0 } = Astro.props as { c: any; delay?: number };
+---
+<a class="card reveal" style={`animation-delay:${delay}ms`} href={url(`casi/${c.id}/`)}>
+  <span class={`badge e-${c.esito}`}>{ESITO_LABEL[c.esito]}</span>
+  <h3>{c.titolo}</h3>
+  <p>{c.problema.length > 130 ? c.problema.slice(0, 127) + '…' : c.problema}</p>
+  <div class="meta"><span>{nomePaese(c.paese)}{c.regione ? ` · ${c.regione}` : ''}</span>{c.anno_avvio && <span>· dal {c.anno_avvio}</span>}<span>· {temaById(c.temi[0]).nome}</span></div>
+</a>

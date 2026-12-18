@@ -1,0 +1,52 @@
+{
+ "titolo": "N-Power: programma di impiego e formazione per giovani, sospeso nel 2023 per irregolarità",
+ "paese": "NGA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "disoccupazione giovanile",
+  "stipendio ai beneficiari",
+  "audit",
+  "sospensione"
+ ],
+ "problema": "La Nigeria ha un'elevata disoccupazione giovanile. Secondo una fonte giornalistica, il tasso di disoccupazione è passato dal 23% del 2018 al 27,1% nel secondo trimestre 2020.",
+ "politica": "Lanciato nel 2016 dentro il Programma nazionale di investimento sociale, N-Power offre a giovani nigeriani (18-35 anni) un periodo retribuito di impiego e formazione in aree come istruzione, sanità, agricoltura, edilizia e tecnologia. Nell'ottobre 2023 il governo lo ha sospeso per un audit sull'uso dei fondi, dichiarando di voler poi ristrutturarlo ed estenderlo.",
+ "ente_responsabile": "Governo federale della Nigeria (Ministero degli Affari umanitari e della riduzione della povertà)",
+ "anno_avvio": 2016,
+ "budget": {
+  "importo": 279000000000,
+  "valuta": "NGN",
+  "nota": "Spesa dichiarata dal governo per i pagamenti ai beneficiari a luglio 2019, riportata dalla stampa."
+ },
+ "risultati": "Nel 2020 il ministro dichiarava oltre 500.000 giovani formati e 109.823 beneficiari che avevano avviato un'attività. Nel 2023 il governo ha parlato di circa 960.000 iscritti dall'inizio, di beneficiari ancora pagati pur avendo concluso il periodo e di altri che non si presentavano al posto assegnato. Non risulta pubblicato in queste fonti l'esito dell'audit.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "Il programma è stato sospeso a tempo indeterminato dal governo per irregolarità (ThisDay, ottobre 2023), con avvio di un audit; i dati sui risultati sono dichiarazioni governative non verificate.",
+ "fonti": [
+  {
+   "titolo": "FG Suspends Temporarily N-Power Programme",
+   "editore": "ThisDay",
+   "url": "https://www.thisdaylive.com/2023/10/08/fg-suspends-temporarily-n-power-programme/",
+   "data_pubblicazione": "2023-10-08",
+   "lingua": "en"
+  },
+  {
+   "titolo": "FG suspends N-Power programme indefinitely over irregularities",
+   "editore": "The Nigeria Lawyer",
+   "url": "https://thenigerialawyer.com/fg-suspends-n-power-programme-indefinitely-over-irregularities/",
+   "data_pubblicazione": "2023-10-07",
+   "lingua": "en"
+  },
+  {
+   "titolo": "N-Power: How Far, So Far?",
+   "editore": "ThisDay",
+   "url": "https://www.thisdaylive.com/2020/10/11/n-power-how-far-so-far/",
+   "data_pubblicazione": "2020-10-11",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

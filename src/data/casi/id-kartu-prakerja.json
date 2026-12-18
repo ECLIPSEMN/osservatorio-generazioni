@@ -1,0 +1,40 @@
+{
+ "titolo": "Indonesia: Kartu Prakerja, formazione e sussidio per chi cerca lavoro",
+ "paese": "IDN",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "Prakerja",
+  "formazione professionale",
+  "disoccupazione giovanile",
+  "trasferimenti monetari"
+ ],
+ "problema": "In Indonesia molti giovani e lavoratori hanno competenze insufficienti o sono disoccupati, specie dopo lo shock della pandemia.",
+ "politica": "Kartu Prakerja (Carta pre-occupazione) è stata lanciata a inizio 2020 e unisce corsi di formazione online a un trasferimento monetario, con pagamenti digitali e iscrizione tramite una piattaforma web. L'ammissione avviene per sorteggio tra i candidati idonei.",
+ "ente_responsabile": "Governo dell'Indonesia (programma Kartu Prakerja)",
+ "anno_avvio": 2020,
+ "risultati": "Uno studio accademico del 2025 (propensity score matching, Economic and Labour Relations Review) trova un effetto significativo sulla probabilità di occupazione per i giovani disoccupati, ma nessun effetto significativo sulle ore lavorate per chi già lavorava. Gli autori lo definiscono una valutazione iniziale. Una valutazione sperimentale basata sulla lotteria, guidata da J-PAL, è in corso su candidati 2020-2021 e la pagina non riporta ancora risultati.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Lo studio di Anggara e Auwalin (2025) mostra effetto sull'occupazione dei disoccupati ma non sulle ore di lavoro degli occupati.",
+ "fonti": [
+  {
+   "titolo": "Evaluating active labour market programmes: Possibilities for youth employment in Indonesia and beyond",
+   "editore": "The Economic and Labour Relations Review (Cambridge University Press)",
+   "url": "https://www.cambridge.org/core/journals/the-economic-and-labour-relations-review/article/evaluating-active-labour-market-programmes-possibilities-for-youth-employment-in-indonesia-and-beyond/00C6F0505AB48C3C5A57EEDB240D24A5",
+   "data_pubblicazione": "2025-06-16",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Impact Evaluation of Indonesia's Pre-employment Card (Kartu Prakerja)",
+   "editore": "J-PAL (Abdul Latif Jameel Poverty Action Lab)",
+   "url": "https://www.povertyactionlab.org/initiative-project/impact-evaluation-indonesias-pre-employment-card-kartu-prakerja",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

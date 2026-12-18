@@ -1,0 +1,40 @@
+{
+ "titolo": "Youth Livelihood Programme (YLP): fondo rotativo per gruppi di giovani",
+ "paese": "UGA",
+ "livello": "nazionale",
+ "temi": [
+  "imprenditoria-giovanile",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "fondo rotativo",
+  "autoimpiego",
+  "microcredito",
+  "gruppi di giovani"
+ ],
+ "problema": "La maggior parte dei giovani ugandesi tra 18 e 30 anni è disoccupata o sottoccupata e non ha capitale né competenze per avviare un'attività. La crescita economica non ha generato abbastanza lavoro per loro.",
+ "politica": "Dal 2013/14 il programma finanzia gruppi di 10-15 giovani con un fondo rotativo: i rimborsi tornano in cassa e finanziano altri gruppi. La sovvenzione media nello studio è di circa 9,2 milioni di scellini (circa 2.500 dollari). Il FMI indica fino a 7.000 dollari per gruppo, da restituire in tre anni.",
+ "ente_responsabile": "Ministero del Genere, Lavoro e Sviluppo Sociale (MGLSD)",
+ "anno_avvio": 2013,
+ "risultati": "Una valutazione sperimentale (402 gruppi, 16 distretti) ha trovato, dopo 12 mesi, nessun effetto statisticamente significativo sulla maggior parte degli esiti socio-economici. Si sono però visti più accesso ai servizi finanziari e più persone impiegate nelle imprese dei beneficiari. Gli autori segnalano ritardi nei fondi e scarso supporto complementare. Il FMI riportava un tasso di rimborso stimato del 70% per il 2018/19.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "La valutazione d'impatto 3ie/Makerere (2019) rileva effetti non significativi a 12 mesi con alcuni segnali positivi, ma con limiti dovuti ai ritardi e alla contaminazione del gruppo di controllo.",
+ "fonti": [
+  {
+   "titolo": "Do revolving funds generate self-employment and increase incomes for the poor? Experimental evidence from Uganda's Youth Livelihood Programme (Grantee Final Report)",
+   "editore": "3ie / Makerere University",
+   "url": "https://www.3ieimpact.org/sites/default/files/2019-04/GFR-UPW.03-IE-UYDL-Evaluation-Uganda-youth-livelihoods-programme.pdf",
+   "data_pubblicazione": "2019-04-01",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Uganda: Selected Issues / Summary of Major Employment Social Programs in Uganda",
+   "editore": "Fondo Monetario Internazionale",
+   "url": "https://www.imf.org/-/media/files/publications/cr/2019/1ugaea2019002.pdf.md",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

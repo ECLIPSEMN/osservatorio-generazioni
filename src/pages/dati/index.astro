@@ -1,0 +1,64 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getIndicatori, url, PAESI } from '../../lib/data';
+const ind = await getIndicatori();
+const names = Object.fromEntries(Object.entries(PAESI).map(([k, v]) => [k, v.nome]));
+---
+<Base title="Dati e grafici" description="Indicatori comparabili tra Paesi con selezione di Paesi e periodo e download CSV.">
+  <section class="block"><div class="wrap">
+    <h1>Dati e grafici</h1>
+    <p class="muted">Indicatori ufficiali di Eurostat e Banca Mondiale, aggiornati automaticamente ogni giorno. Seleziona gli indicatori, i Paesi e il periodo.</p>
+    <form id="f" class="filters" onsubmit="return false">
+      <label>Indicatore<select name="ind">{ind.map((i) => <option value={i.id}>{i.nome}</option>)}</select></label>
+      <label>Paesi (Ctrl/Cmd per più)<select name="paesi" multiple size="8" id="paesi"></select></label>
+      <label>Dal<input type="number" name="da" value="2005" min="1990" max="2030" /></label>
+      <label>Al<input type="number" name="a" value="2030" min="1990" max="2030" /></label>
+      <button class="btn secondary" type="button" id="csv">Scarica CSV</button>
+    </form>
+    <figure class="chart-card"><div class="chart" id="chart" style="height:420px" role="img" aria-label="Grafico dell’indicatore selezionato"></div><figcaption id="cap"></figcaption></figure>
+    <p class="small muted">Dati: Eurostat (CC BY 4.0) e Banca Mondiale (CC BY 4.0). I Paesi UE con dati Eurostat, gli altri dalla Banca Mondiale dove disponibile. I dati non disponibili restano vuoti.</p>
+    <div class="table-wrap" style="margin-top:1rem;max-height:340px"><table id="tbl"></table></div>
+  </div></section>
+  <script define:vars={{ dataUrl: url('dati/indicatori.json'), names }}>
+    window.__dati = { dataUrl, names };
+  </script>
+  <script>
+    import { render } from '../../lib/charts';
+    const { dataUrl, names } = (window as any).__dati as { dataUrl: string; names: Record<string, string> };
+    const f = document.getElementById('f') as HTMLFormElement;
+    const sel = document.getElementById('paesi') as HTMLSelectElement;
+    let all: any[] = []; let chart: any;
+    const defaults = ['ITA', 'DEU', 'FRA', 'ESP', 'SWE', 'POL'];
+    const cur = () => all.find((i) => i.id === (f.elements.namedItem('ind') as HTMLSelectElement).value);
+    function fillCountries() {
+      const keep = new Set([...sel.selectedOptions].map((o) => o.value)); const first = !sel.options.length;
+      sel.textContent = '';
+      Object.keys(cur().serie).sort((a, b) => (names[a] ?? a).localeCompare(names[b] ?? b, 'it')).forEach((iso) => {
+        const o = new Option(names[iso] ?? iso, iso); o.selected = first ? defaults.includes(iso) : keep.has(iso); sel.add(o);
+      });
+      if (![...sel.options].some((o) => o.selected)) [...sel.options].slice(0, 3).forEach((o) => (o.selected = true));
+    }
+    function draw() {
+      const i = cur(); const da = +(f.elements.namedItem('da') as HTMLInputElement).value, a = +(f.elements.namedItem('a') as HTMLInputElement).value;
+      const series = [...sel.selectedOptions].map((o) => ({ name: o.text, iso: o.value, data: Object.entries(i.serie[o.value] as Record<string, number>).filter(([y]) => +y >= da && +y <= a).sort() }));
+      chart?.dispose?.(); chart = render(document.getElementById('chart')!, { unit: i.unita, series });
+      document.getElementById('cap')!.innerHTML = `Fonte: <a href="${i.url_fonte}">${i.fonte}</a> (${i.codice_dataset}) · aggiornato al ${new Date(i.ultimo_aggiornamento).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}. ${i.definizione}`;
+      const years = [...new Set(series.flatMap((s) => s.data.map((d) => d[0])))].sort();
+      const tbl = document.getElementById('tbl')!; tbl.textContent = '';
+      const head = tbl.createTHead().insertRow(); ['Anno', ...series.map((s) => s.name)].forEach((t) => { const th = document.createElement('th'); th.textContent = t; head.append(th); });
+      const body = tbl.createTBody();
+      years.reverse().forEach((y) => { const r = body.insertRow(); r.insertCell().textContent = y; series.forEach((s) => (r.insertCell().textContent = String(new Map(s.data).get(y) ?? '–'))); });
+      (draw as any).last = { i, series, years: [...years].reverse() };
+    }
+    document.getElementById('csv')!.addEventListener('click', () => {
+      const { i, series, years } = (draw as any).last; const esc = (s: string) => `"${s.replace(/"/g, '""')}"`;
+      const rows = [['anno', ...series.map((s: any) => s.name)].map(esc).join(',')];
+      years.forEach((y: string) => rows.push([y, ...series.map((s: any) => new Map(s.data).get(y) ?? '')].join(',')));
+      rows.push(''); rows.push(esc(`Fonte: ${i.fonte} (${i.codice_dataset}) - ${i.url_fonte} - aggiornato al ${i.ultimo_aggiornamento} - licenza CC BY 4.0`));
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + rows.join('\n')], { type: 'text/csv' })); a.download = `${i.id}.csv`; a.click();
+    });
+    fetch(dataUrl).then((r) => r.json()).then((d) => { all = d; fillCountries(); draw(); });
+    f.elements.namedItem('ind')!.addEventListener('change', () => { fillCountries(); draw(); });
+    ['paesi', 'da', 'a'].forEach((n) => f.elements.namedItem(n)!.addEventListener('change', draw));
+  </script>
+</Base>

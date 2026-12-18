@@ -1,0 +1,39 @@
+{
+ "titolo": "Australia: garanzia statale per acquirenti della prima casa con deposito al 5%",
+ "paese": "AUS",
+ "livello": "nazionale",
+ "temi": [
+  "casa-autonomia"
+ ],
+ "parole_chiave": [
+  "prima casa",
+  "garanzia statale",
+  "deposito",
+  "Home Guarantee"
+ ],
+ "problema": "Con il prezzo mediano delle case a 844.000 dollari, risparmiare il deposito richiede molti anni ai giovani acquirenti.",
+ "politica": "Lo schema statale garantisce una parte del mutuo, così chi ha un deposito del 5% evita l'assicurazione per il prestatore (LMI). Dal 1° ottobre 2025 non ci sono limiti al numero di garanzie né tetti di reddito, i tetti di prezzo delle case sono stati alzati, ad esempio a 1,5 milioni per Sydney, e lo schema è stato rinominato 5% Deposit Scheme.",
+ "ente_responsabile": "Housing Australia; Governo federale",
+ "anno_avvio": 2025,
+ "risultati": "Il governo dichiara oltre 185.000 australiani entrati nella proprietà con lo schema e stima che il tempo medio di risparmio scenda da 11 a 2-3 anni. Sono stime dell'esecutivo; nelle fonti lette non risultano valutazioni indipendenti dell'effetto sui prezzi o sull'accessibilità.",
+ "esito": "in_corso",
+ "motivazione_esito": "Le cifre vengono dal comunicato del Primo ministro (1 ottobre 2025); manca una valutazione esterna dell'espansione.",
+ "fonti": [
+  {
+   "titolo": "Uncapped 5 per cent deposits available for first home buyers from today",
+   "editore": "Prime Minister of Australia",
+   "url": "https://www.pm.gov.au/media/uncapped-5-cent-deposits-available-first-home-buyers-today",
+   "data_pubblicazione": "2025-10-01",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Unlimited places, higher property price caps for first home buyers from 1 October 2025",
+   "editore": "Housing Australia",
+   "url": "https://www.housingaustralia.gov.au/media/unlimited-places-higher-property-price-caps-first-homebuyers-1-october-2025",
+   "data_pubblicazione": "2025-08-24",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

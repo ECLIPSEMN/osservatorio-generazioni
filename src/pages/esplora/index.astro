@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import GlobeView from '../../components/GlobeView.astro';
+import SearchBox from '../../components/SearchBox.astro';
+import { TEMI, ESITO_LABEL, LIVELLO_LABEL, getCasi } from '../../lib/data';
+const casi = await getCasi();
+const anni = casi.map((c) => c.anno_avvio).filter(Boolean) as number[];
+const min = Math.min(...anni), max = Math.max(...anni);
+---
+<Base title="Esplora la mappa" description="Globo interattivo con filtri per tema, esito, livello e anno di avvio.">
+  <div class="full-map">
+    <aside aria-label="Filtri">
+      <h1 style="font-size:1.4rem">Esplora</h1>
+      <SearchBox />
+      <form id="f" class="filters" style="flex-direction:column;align-items:stretch" onsubmit="return false">
+        <label>Tema<select name="tema"><option value="">Tutti</option>{TEMI.map((t) => <option value={t.id}>{t.nome}</option>)}</select></label>
+        <label>Esito<select name="esito"><option value="">Tutti</option>{Object.entries(ESITO_LABEL).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+        <label>Livello<select name="livello"><option value="">Tutti</option>{Object.entries(LIVELLO_LABEL).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+        <label>Anno di avvio da<input type="number" name="da" min={min} max={max} value={min} /></label>
+        <label>Anno di avvio fino a<input type="number" name="a" min={min} max={max} value={max} /></label>
+        <button class="btn secondary" type="reset">Azzera i filtri</button>
+      </form>
+      <p class="small muted" id="count" aria-live="polite"></p>
+    </aside>
+    <GlobeView id="globe-full" />
+  </div>
+  <script>
+    const f = document.getElementById('f') as HTMLFormElement;
+    const cnt = document.getElementById('count')!;
+    const apply = () => {
+      const d = new FormData(f); const tema = d.get('tema') as string, esito = d.get('esito') as string, liv = d.get('livello') as string;
+      const da = +(d.get('da') as string) || 0, a = +(d.get('a') as string) || 9999;
+      document.dispatchEvent(new CustomEvent('globe-filter', { detail: (c: any) => (!tema || c.tm.includes(tema)) && (!esito || c.e === esito) && (!liv || c.l === liv) && (c.a === 0 || (c.a >= da && c.a <= a)) }));
+    };
+    f.addEventListener('input', apply); f.addEventListener('change', apply); f.addEventListener('reset', () => setTimeout(apply));
+    setTimeout(apply, 400);
+  </script>
+</Base>

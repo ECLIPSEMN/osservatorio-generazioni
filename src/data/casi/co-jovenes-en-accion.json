@@ -1,0 +1,33 @@
+{
+ "titolo": "Colombia: Jóvenes en Acción, formazione professionale con valutazione randomizzata",
+ "paese": "COL",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "formazione professionale",
+  "valutazione randomizzata",
+  "disuguaglianza di genere",
+  "lavoro formale"
+ ],
+ "problema": "I giovani disoccupati di 18-25 anni del quinto piu povero della popolazione faticavano ad accedere a lavori formali.",
+ "politica": "Nella fase 2002-2005 il programma offriva corsi gratuiti di tre mesi in aula e tre mesi di formazione in azienda, con un piccolo sussidio giornaliero, in sette grandi citta. I centri di formazione erano pagati in gran parte in base a completamento, tirocini e lavori formali ottenuti.",
+ "ente_responsabile": "Governo della Colombia (programma attuato tramite centri di formazione privati)",
+ "anno_avvio": 2002,
+ "risultati": "La valutazione randomizzata riportata da J-PAL (circa 80.000 giovani coinvolti) mostra per le donne un aumento dei redditi di circa 18 dollari al mese (+19,6%) subito dopo il corso. Fino a otto anni dopo, i redditi formali sono circa +12,2% per le donne e +12,4% per gli uomini, e l'iscrizione all'istruzione terziaria cresce di 3,2 e 3,7 punti percentuali. Per gli uomini non c'e effetto immediato sui redditi.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "La valutazione randomizzata di lungo periodo sintetizzata da J-PAL mostra effetti positivi su redditi formali e istruzione; si riferisce alla fase 2002-2005 del programma.",
+ "fonti": [
+  {
+   "titolo": "Vocational Training for Disadvantaged Youth in Colombia",
+   "editore": "J-PAL (Abdul Latif Jameel Poverty Action Lab)",
+   "url": "https://www.povertyactionlab.org/evaluation/vocational-training-disadvantaged-youth-colombia",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,27 @@
+---
+import { getIndicatori, nomePaese } from '../lib/data';
+const { ind: indId, paesi = ['ITA', 'DEU', 'FRA', 'ESP', 'POL', 'SWE'], from = 2005, title, type = 'line' } = Astro.props as { ind: string; paesi?: string[]; from?: number; title?: string; type?: 'line' | 'bar' };
+const all = await getIndicatori();
+const ind = all.find((i) => i.id === indId);
+const series = ind ? paesi.filter((p) => ind.serie[p]).map((p) => ({ name: nomePaese(p), data: Object.entries(ind.serie[p]).filter(([y]) => +y >= from).sort() })) : [];
+const anni = series.flatMap((s) => s.data.map((d) => +d[0]));
+const fmt = (d: string) => new Date(d).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+{ind && series.length > 0 && (
+<figure class="chart-card">
+  <h3 style="font-size:1rem;margin:0 0 .3rem">{title ?? ind.nome}</h3>
+  <div class="chart" data-chart role="img" aria-label={`Grafico: ${ind.nome}`} data-spec={JSON.stringify({ unit: ind.unita, series, type })}></div>
+  <figcaption>Fonte: <a href={ind.url_fonte}>{ind.fonte}</a> ({ind.codice_dataset}) · dati {Math.min(...anni)}–{Math.max(...anni)} · aggiornato al {fmt(ind.ultimo_aggiornamento)}</figcaption>
+</figure>
+)}
+<script>
+  const els = document.querySelectorAll<HTMLElement>('[data-chart]:not([data-ready])');
+  const io = new IntersectionObserver(async (en) => {
+    for (const e of en) if (e.isIntersecting) {
+      io.unobserve(e.target); const el = e.target as HTMLElement; el.dataset.ready = '1';
+      const { render } = await import('../lib/charts');
+      render(el, JSON.parse(el.dataset.spec!));
+    }
+  }, { rootMargin: '200px' });
+  els.forEach((e) => io.observe(e));
+</script>

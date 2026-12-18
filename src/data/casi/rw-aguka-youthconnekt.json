@@ -1,0 +1,33 @@
+{
+ "titolo": "AGUKA/YouthConnekt Rwanda: occupazione e imprese giovanili",
+ "paese": "RWA",
+ "livello": "nazionale",
+ "temi": [
+  "imprenditoria-giovanile",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "YouthConnekt",
+  "imprese giovanili",
+  "mentoring",
+  "accesso al credito"
+ ],
+ "problema": "Il Ruanda ha una popolazione molto giovane che entra nel mercato del lavoro e ha bisogno di occupazione e imprese vitali, ma l'accesso a finanza accessibile resta il vincolo principale, soprattutto per donne e rifugiati.",
+ "politica": "AGUKA, sostenuto dall'UNDP in collegamento con YouthConnekt, combina formazione, mentoring, sostegno all'avvio d'impresa e collegamento a finanziamenti per giovani e imprese in tutte le province. Si inserisce nella strategia nazionale di trasformazione e in Vision 2050.",
+ "ente_responsabile": "UNDP Rwanda con le istituzioni ruandesi (YouthConnekt)",
+ "anno_avvio": 2022,
+ "risultati": "Lo studio di tracciamento UNDP (circa 1.900 beneficiari, metà 2025) stima 128.485 posti generati tra il 2022 e maggio 2025, di cui 30.162 dignitosi. Solo il 5,5% dei posti è permanente oltre sei mesi e circa il 75% è lavoro occasionale. Il mentoring continuo risulta decisivo per la sopravvivenza delle imprese. Si tratta di uno studio commissionato dal programma stesso.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Il tracer study UNDP (2025) indica forte creazione di posti ma qualità disomogenea, con prevalenza di lavori occasionali; non è una valutazione controfattuale indipendente.",
+ "fonti": [
+  {
+   "titolo": "AGUKA Tracer Study 2022-2025 (Abridged Report)",
+   "editore": "UNDP Rwanda",
+   "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-03/aguka_tracer_survey_2022-2025.pdf",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,34 @@
+{
+ "titolo": "Tunisia: pilota di impiego per disoccupati senza laurea a Tataouine",
+ "paese": "TUN",
+ "livello": "locale",
+ "regione": "Tataouine",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "disoccupazione",
+  "formazione sul lavoro",
+  "trasferimenti monetari",
+  "datori di lavoro locali"
+ ],
+ "problema": "La maggior parte dei programmi pubblici per l'impiego in Tunisia si rivolge ai laureati, mentre circa il 70% dei disoccupati non ha una laurea. A Tataouine la disoccupazione era circa del 37%.",
+ "politica": "Un progetto sostenuto dalla Banca Mondiale ha abbinato trasferimenti monetari a disoccupati poco qualificati e formazione retribuita sul lavoro, progettata ed erogata da imprese locali e società civile.",
+ "ente_responsabile": "Governo della Tunisia con il sostegno della Banca Mondiale",
+ "anno_avvio": 2014,
+ "risultati": "Dai dati di monitoraggio del 2014 (4.260 beneficiari, per il 70% donne e per il 74% sotto i 35 anni): tra chi ha trovato lavoro entro sei mesi, il 65% è diventato dipendente di piccole imprese e il 35% autonomo. La formazione nella pesca ha raggiunto il 90% di collocamento. Sono dati descrittivi di progetto, non una valutazione d'impatto.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La fonte è un blog della Banca Mondiale basato su dati di monitoraggio, non una valutazione d'impatto con gruppo di controllo. L'anno di avvio è indicato per approssimazione dalla data dei dati.",
+ "fonti": [
+  {
+   "titolo": "Getting to work in Tunisia: is choice the answer?",
+   "editore": "World Bank (Arab Voices blog)",
+   "url": "https://blogs.worldbank.org/en/arabvoices/getting-to-work-in-tunisia",
+   "data_pubblicazione": "2015-04-06",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

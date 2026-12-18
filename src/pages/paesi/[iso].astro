@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import CaseCard from '../../components/CaseCard.astro';
+import ChartCard from '../../components/ChartCard.astro';
+import { getCasi, getIndicatori, nomePaese, temaById, ESITO_LABEL, esitoPrevalente, url } from '../../lib/data';
+export async function getStaticPaths() {
+  const casi = await getCasi();
+  return [...new Set(casi.map((c) => c.paese))].map((iso) => ({ params: { iso }, props: { casi: casi.filter((c) => c.paese === iso) } }));
+}
+const { iso } = Astro.params as { iso: string };
+const { casi } = Astro.props;
+const ind = await getIndicatori();
+const conDati = ind.filter((i) => i.serie[iso]);
+const temiCnt: Record<string, number> = {};
+casi.forEach((c) => c.temi.forEach((t: string) => (temiCnt[t] = (temiCnt[t] ?? 0) + 1)));
+const top = Object.entries(temiCnt).sort((a, b) => b[1] - a[1]);
+const esiti: Record<string, number> = {};
+casi.forEach((c) => (esiti[c.esito] = (esiti[c.esito] ?? 0) + 1));
+---
+<Base title={nomePaese(iso)} description={`Casi studio e indicatori sulle politiche generazionali: ${nomePaese(iso)}.`}>
+  <section class="block"><div class="wrap">
+    <p class="eyebrow">Scheda Paese</p>
+    <h1>{nomePaese(iso)}</h1>
+    <p class="muted">{casi.length} {casi.length === 1 ? 'caso studio' : 'casi studio'} · esito prevalente: <span class={`badge e-${esitoPrevalente(casi)}`}>{ESITO_LABEL[esitoPrevalente(casi)]}</span></p>
+    <h2>Sintesi dei problemi principali</h2>
+    <ul>{top.slice(0, 4).map(([t, n]) => <li><a href={url(`temi/${t}/`)}>{temaById(t).nome}</a> — {n} {n === 1 ? 'caso' : 'casi'}: {temaById(t).descrizione}</li>)}</ul>
+    {conDati.length > 0 && <><h2>Indicatori chiave</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(340px,1fr))">{conDati.map((i) => <ChartCard ind={i.id} paesi={[iso]} from={2000} />)}</div></>}
+    <h2>Tutti i casi</h2>
+    <div class="grid">{casi.map((c, i) => <CaseCard c={c} delay={i * 40} />)}</div>
+    {iso === 'ITA' && <p><a class="btn" href={url('italia/')}>Vai a Italia per Regioni →</a></p>}
+  </div></section>
+</Base>

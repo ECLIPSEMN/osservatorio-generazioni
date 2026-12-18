@@ -1,0 +1,42 @@
+{
+ "titolo": "Trentino: Piani giovani di zona e nuovo atto di indirizzo sulle politiche giovanili",
+ "paese": "ITA",
+ "regione": "Trentino-Alto Adige",
+ "livello": "regionale",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "Piani giovani di zona",
+  "partecipazione",
+  "Trentino",
+  "politiche giovanili",
+  "comunita'"
+ ],
+ "problema": "Promuovere la partecipazione dei giovani alla vita civile, la loro crescita personale e l'inserimento nella comunita' a livello locale.",
+ "politica": "La Provincia autonoma di Trento finanzia da circa vent'anni i Piani giovani di zona, progettati dai territori; nel 2016 erano 32, a copertura di quasi tutta la provincia, piu' tre piani d'ambito. Il 6 marzo 2026 la Giunta ha approvato un nuovo atto di indirizzo, che sostituisce quello del 2016, con cinque traiettorie operative adattabili ai territori e indicazioni per valutazione e monitoraggio; conferma anche lo sportello Civico 13.",
+ "ente_responsabile": "Provincia autonoma di Trento",
+ "anno_avvio": 2006,
+ "risultati": "Il comunicato del 2016 per i dieci anni dei Piani presenta una trentina di progetti ma nessun indicatore di risultato ne' numero di giovani coinvolti; quello del 2026 non indica risorse ne' partecipanti. Non ho trovato una valutazione degli effetti.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le fonti ufficiali lette descrivono strumenti e governance, ma non contengono dati di risultato o valutazioni.",
+ "fonti": [
+  {
+   "titolo": "Politiche giovanili, approvato il nuovo atto di indirizzo e coordinamento",
+   "editore": "Provincia autonoma di Trento - Ufficio stampa",
+   "url": "https://www.ufficiostampa.provincia.tn.it/Comunicati/Politiche-giovanili-approvato-il-nuovo-atto-di-indirizzo-e-coordinamento2",
+   "data_pubblicazione": "2026-03-06",
+   "lingua": "it"
+  },
+  {
+   "titolo": "10 anni di Piani giovani",
+   "editore": "Provincia autonoma di Trento - Ufficio stampa",
+   "url": "https://www.ufficiostampa.provincia.tn.it/Comunicati/10-anni-di-Piani-giovani",
+   "data_pubblicazione": "2016-06-24",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,40 @@
+{
+ "titolo": "Uruguay: Yo Estudio y Trabajo, prima esperienza lavorativa formale per studenti",
+ "paese": "URY",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "studio e lavoro",
+  "primo impiego",
+  "lotteria",
+  "valutazione d'impatto"
+ ],
+ "problema": "Gli studenti tra 16 e 20 anni con poca o nessuna esperienza formale rischiano di abbandonare gli studi e hanno un passaggio difficile dalla scuola al lavoro.",
+ "politica": "Dal 2012 il ministero del Lavoro offre contratti temporanei (9-12 mesi), con 20-30 ore settimanali compatibili con le lezioni, in prevalenza nel settore pubblico. I posti sono assegnati per lotteria e dal 2014 con quote per gruppi vulnerabili; l'edizione 2025 e la quattordicesima.",
+ "ente_responsabile": "Ministerio de Trabajo y Seguridad Social (MTSS)",
+ "anno_avvio": 2012,
+ "risultati": "La valutazione sfruttando la lotteria (J-PAL) mostra redditi piu alti dopo il programma (+4-8% nei primi due anni) e piu iscrizioni scolastiche (+12,6 punti alla fine dell'anno, +4 dopo due anni) senza variazioni dei voti. Secondo il governo uruguaiano, una nuova valutazione indica a sette anni un ingresso nel lavoro formale +11% e salari +6%. Solo il 2-3% dei candidati ottiene un posto.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "Le valutazioni d'impatto basate su lotteria (J-PAL e quella citata dall'MTSS/Presidenza nel 2025) mostrano effetti positivi su lavoro e istruzione; la copertura resta limitata.",
+ "fonti": [
+  {
+   "titolo": "The Effects of Working While in School in Uruguay",
+   "editore": "J-PAL (Abdul Latif Jameel Poverty Action Lab)",
+   "url": "https://www.povertyactionlab.org/evaluation/effects-working-while-school-uruguay",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Yo Estudio y Trabajo 2025",
+   "editore": "Presidencia de la Republica Oriental del Uruguay",
+   "url": "https://www.gub.uy/presidencia/comunicacion/noticias/yo-estudio-trabajo-2025",
+   "data_pubblicazione": null,
+   "lingua": "es"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

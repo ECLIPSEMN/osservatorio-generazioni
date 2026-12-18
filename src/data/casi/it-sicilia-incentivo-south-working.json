@@ -1,0 +1,40 @@
+{
+ "titolo": "Sicilia: incentivo di 30.000 euro per il south working dei lavoratori siciliani",
+ "paese": "ITA",
+ "regione": "Sicilia",
+ "livello": "regionale",
+ "temi": [
+  "fuga-talenti-rientro",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "south working",
+  "lavoro agile",
+  "rientro",
+  "incentivi alle imprese",
+  "Sicilia"
+ ],
+ "problema": "Molti giovani siciliani lasciano l'isola per lavorare per aziende fuori regione; la Regione vuole che possano restare a vivere in Sicilia mantenendo il lavoro.",
+ "politica": "Avviso rivolto alle imprese, anche con sede fuori dalla Sicilia, che assumono a tempo indeterminato (dopo il 9 gennaio 2026) lavoratori residenti in Sicilia che lavorano in modalita' prevalentemente agile sull'isola per almeno cinque anni (presenza in azienda al massimo il 20% dei giorni). Contributo di 30.000 euro per lavoratore, in cinque quote annuali da 6.000 euro; domande dal 30 giugno 2026 su piattaforma Irfis, fino a esaurimento fondi.",
+ "ente_responsabile": "Regione Siciliana, con Irfis-FinSicilia",
+ "anno_avvio": 2026,
+ "budget": {
+  "importo": 18000000,
+  "valuta": "EUR",
+  "nota": "18 milioni di euro all'anno fino al 2028."
+ },
+ "risultati": "Le fonti lette descrivono solo il bando; non risultano ancora dati su domande o lavoratori incentivati.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La misura e' stata aperta nel 2026 e non ci sono dati di attuazione o valutazioni.",
+ "fonti": [
+  {
+   "titolo": "South working, pubblicato l'avviso: giovani talenti siciliani potranno restare a casa",
+   "editore": "Regione Siciliana",
+   "url": "https://regione.sicilia.it/index.php/la-regione-informa/south-working-pubblicato-l-avviso-schifani-giovani-talenti-siciliani-potranno-restare-casa",
+   "data_pubblicazione": null,
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

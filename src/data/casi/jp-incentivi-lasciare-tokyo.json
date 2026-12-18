@@ -1,0 +1,48 @@
+{
+ "titolo": "Giappone: incentivi alle famiglie che lasciano l'area di Tokyo",
+ "paese": "JPN",
+ "livello": "nazionale",
+ "temi": [
+  "spopolamento-aree-interne",
+  "natalita-famiglie"
+ ],
+ "parole_chiave": [
+  "spopolamento",
+  "trasferimento",
+  "smart working",
+  "Tokyo",
+  "natalità"
+ ],
+ "problema": "L'area metropolitana di Tokyo concentra la popolazione mentre molte zone rurali giapponesi si spopolano e invecchiano. La natalità bassa e il carico sui servizi urbani aggravano lo squilibrio.",
+ "politica": "Dal 2019 il governo versa un contributo a chi lascia Tokyo e dintorni per le regioni. Dall'anno fiscale 2023 il sostegno per figlio under 18 è salito da 300.000 a un milione di yen. Serve lavorare in una piccola o media impresa locale, continuare il proprio lavoro da remoto o avviare un'attività, e restare cinque anni, altrimenti si restituisce il denaro.",
+ "ente_responsabile": "Governo del Giappone (Gabinetto)",
+ "anno_avvio": 2019,
+ "risultati": "Secondo Nikkei, citato da UPI, le famiglie sostenute sono passate da 71 (2019) a 290 (2020) e 1.184 (anno fiscale 2021). Il governo puntava a 10.000 persone che si trasferiscono dalla capitale entro il 2027. Le fonti consultate non riportano dati ufficiali sull'adesione dopo l'aumento a un milione di yen.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Le adesioni crescono (UPI/Nikkei) ma restano lontane dall'obiettivo di 10.000 persone al 2027; manca una valutazione ufficiale successiva al 2021.",
+ "fonti": [
+  {
+   "titolo": "Japanese families reportedly set to receive 1 million yen per child for moving out of Tokyo",
+   "editore": "CNBC",
+   "url": "https://www.cnbc.com/2023/01/03/japanese-families-reportedly-set-to-receive-1-million-yen-per-child-for-moving-out-of-tokyo.html",
+   "data_pubblicazione": "2023-01-03",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Japan offers Tokyo families 1M yen to leave the city",
+   "editore": "UPI",
+   "url": "https://www.upi.com/Top_News/World-News/2023/01/03/Japan-offers-Tokyo-families-1M-yen-to-leave-the-city/9451672753742/",
+   "data_pubblicazione": "2023-01-03",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Tokyo family relocation payment scheme",
+   "editore": "TIME (Bloomberg)",
+   "url": "https://time.com/6244015/tokyo-family-relocation-payment-scheme",
+   "data_pubblicazione": "2023-01-03",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

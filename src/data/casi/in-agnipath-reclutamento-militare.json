@@ -1,0 +1,41 @@
+{
+ "titolo": "India: Agnipath, reclutamento militare a quattro anni (contestato)",
+ "paese": "IND",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "Agnipath",
+  "Agniveer",
+  "reclutamento",
+  "occupazione giovanile",
+  "forze armate"
+ ],
+ "problema": "Il governo indiano voleva ridurre la spesa pensionistica e avere forze armate più giovani; molti giovani aspiranti soldati vedevano però il sistema come precario.",
+ "politica": "Lanciato nel giugno 2022, Agnipath recluta giovani (Agniveer) in Esercito, Marina e Aeronautica per quattro anni. Circa il 25% può proseguire per altri 15 anni; gli altri escono senza pensione. Il governo ha esaminato modifiche, tra cui un aumento della quota trattenuta al 60-70%.",
+ "ente_responsabile": "Ministero della Difesa (India)",
+ "anno_avvio": 2022,
+ "risultati": "Alla presentazione ci furono proteste in vari Stati e il tema è diventato centrale nelle elezioni 2024. A giugno 2024 un gruppo di segretari di almeno 10 ministeri è stato incaricato di rivedere lo schema, mentre l'Esercito svolgeva una valutazione interna. L'editoriale di The Tribune sottolinea il dubbio sulle prospettive lavorative del 75% che esce dopo quattro anni. Gli esiti della revisione non risultano nelle fonti consultate.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "TNM (13 giugno 2024) riporta proteste, richieste di revisione anche da alleati di governo e un esame interno del governo e dell'Esercito; non risultano valutazioni finali.",
+ "fonti": [
+  {
+   "titolo": "Agnipath scheme under review after NDA allies raise concerns",
+   "editore": "The News Minute (IANS)",
+   "url": "https://www.thenewsminute.com/news/agnipath-scheme-under-review-after-nda-allies-raise-concerns",
+   "data_pubblicazione": "2024-06-13",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Reviewing Agnipath",
+   "editore": "The Tribune (editoriale)",
+   "url": "https://www.tribuneindia.com/news/editorials/reviewing-agnipath-624198",
+   "data_pubblicazione": "2024-05-24",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

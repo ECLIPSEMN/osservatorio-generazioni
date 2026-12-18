@@ -1,0 +1,40 @@
+{
+ "titolo": "Sardegna: bonus fino a 30.000 euro per chi si trasferisce o rientra (under 40)",
+ "paese": "ITA",
+ "regione": "Sardegna",
+ "livello": "regionale",
+ "temi": [
+  "fuga-talenti-rientro",
+  "spopolamento-aree-interne"
+ ],
+ "parole_chiave": [
+  "rientro",
+  "under 40",
+  "residenza",
+  "contributo",
+  "Sardegna"
+ ],
+ "problema": "Nel 2025 la Sardegna aveva 0,85 figli per donna, il valore piu' basso tra le regioni italiane, e la popolazione calava di 5,1 per mille.",
+ "politica": "Contributo a fondo perduto di 20.000 euro per chi ha meno di 40 anni e si trasferisce in Sardegna per lavorare o avviare un'impresa, elevato a 30.000 euro per i comuni sotto i 5.000 abitanti. La residenza va trasferita entro sei mesi dall'ammissione e mantenuta per almeno cinque anni; hanno priorita' gli emigrati che rientrano.",
+ "ente_responsabile": "Regione Autonoma della Sardegna",
+ "anno_avvio": 2026,
+ "budget": {
+  "importo": 56000000,
+  "valuta": "EUR",
+  "nota": "Per il 2026-2028: 8 milioni il primo anno sperimentale e 24 milioni per ciascuno dei due anni successivi."
+ },
+ "risultati": "Secondo Avvenire i fondi 2026 coprirebbero in teoria circa 400 contributi da 20.000 euro o 266 da 30.000. Un consigliere regionale e una demografa dell'Universita' di Cagliari avvertono che il bonus da solo non garantisce una vita stabile senza servizi, lavoro tutto l'anno, sanita' e trasporti.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La misura e' stata appena varata: la fonte riporta solo criteri, risorse e critiche preventive.",
+ "fonti": [
+  {
+   "titolo": "Un bonus fino a 30mila euro: cosi' la Sardegna ha deciso di premiare chi torna a casa",
+   "editore": "Avvenire",
+   "url": "https://www.avvenire.it/attualita/la-sardegna-premia-chi-torna-bonus-sino-a-30mila-euro_114942",
+   "data_pubblicazione": null,
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

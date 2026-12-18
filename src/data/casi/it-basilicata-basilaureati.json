@@ -1,0 +1,40 @@
+{
+ "titolo": "#Basilaureati: bonus alle imprese che assumono laureati lucani disoccupati",
+ "paese": "ITA",
+ "regione": "Basilicata",
+ "livello": "regionale",
+ "temi": [
+  "fuga-talenti-rientro",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "laureati",
+  "bonus assunzioni",
+  "fuga di cervelli",
+  "Basilicata",
+  "FSE+"
+ ],
+ "problema": "L'avviso parla di una 'fuga di cervelli' dalla regione e di un'alta dotazione di capitale umano non impiegato: molti laureati lucani non trovano un lavoro qualificato in Basilicata.",
+ "politica": "Avviso del programma regionale FESR FSE+ 2021-2027: la Regione concede a imprese e professionisti con sede o unita' locale in Basilicata un bonus fino a 20.000 euro l'anno per massimo due anni per ogni assunzione a tempo indeterminato di un laureato lucano disoccupato. Una quota delle risorse e' riservata a chi ha completato master finanziati dalla Regione o percorsi del programma GOL.",
+ "ente_responsabile": "Regione Basilicata - Ufficio Politiche del lavoro e politiche giovanili",
+ "anno_avvio": 2025,
+ "budget": {
+  "importo": 6000000,
+  "valuta": "EUR",
+  "nota": "2 milioni per ciascuna annualita' 2025, 2026 e 2027, dal PO FSE+ Basilicata 2021-2027; per il 2026-2027 la Regione si riserva di fissare le finestre in base al monitoraggio."
+ },
+ "risultati": "Il testo dell'avviso non contiene dati di attuazione e non ho trovato rapporti sul numero di assunzioni incentivate.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Nessuna valutazione o dato di attuazione reperito: la fonte e' il solo avviso pubblico.",
+ "fonti": [
+  {
+   "titolo": "Avviso pubblico #Basilaureati - Allegato A",
+   "editore": "Regione Basilicata (Portale bandi)",
+   "url": "https://portalebandi.regione.basilicata.it/wp-content/uploads/2025/06/BASILAUREATI_AVVISO-PUBBLICO_DGR-94_2026.pdf",
+   "data_pubblicazione": null,
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

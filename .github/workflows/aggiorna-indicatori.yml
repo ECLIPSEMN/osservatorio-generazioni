@@ -1,0 +1,19 @@
+name: Aggiornamento indicatori (giornaliero)
+on:
+  schedule: [{ cron: '17 5 * * *' }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/update-indicators.mjs
+      - name: Commit solo se ci sono variazioni
+        run: |
+          if [ -n "$(git status --porcelain src/data/indicatori)" ]; then
+            git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add src/data/indicatori && git commit -m "dati: aggiornamento automatico indicatori $(date -u +%F)" && git push
+          else echo "Nessuna variazione"; fi

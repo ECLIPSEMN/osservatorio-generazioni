@@ -1,0 +1,37 @@
+{
+ "titolo": "Filippine: SPES, impiego temporaneo per studenti e giovani fuori dalla scuola",
+ "paese": "PHL",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "SPES",
+  "lavoro studentesco",
+  "giovani a basso reddito",
+  "DOLE"
+ ],
+ "problema": "Molti giovani filippini a basso reddito faticano a finanziare gli studi e ad avere una prima esperienza di lavoro.",
+ "politica": "Il Special Program for Employment of Students offre occupazione temporanea ai giovani a basso reddito durante le pause scolastiche o in condizione di giovani fuori dalla scuola. Il Ministero del Lavoro (DOLE) lo gestisce con enti locali e partner.",
+ "ente_responsabile": "Department of Labor and Employment (DOLE), Filippine",
+ "budget": {
+  "importo": 828900000,
+  "valuta": "PHP",
+  "nota": "Stanziamento proposto nel bilancio 2024 (NEP), rispetto a 584,8 milioni nel 2023"
+ },
+ "risultati": "Secondo il Dipartimento del Bilancio (11 settembre 2023) il programma ha accolto 72.109 beneficiari nel 2023 e puntava a 99.983 giovani nel 2024. Non risultano nelle fonti lette valutazioni sull'effetto occupazionale successivo.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La fonte ufficiale riporta solo bilancio e numero di beneficiari, non valutazioni d'impatto.",
+ "fonti": [
+  {
+   "titolo": "Filipinos' employability gets fortified as DOLE, TESDA programs boosted in proposed 2024 NEP",
+   "editore": "Department of Budget and Management (DBM)",
+   "url": "https://www.dbm.gov.ph/index.php/management-2/2196-pangandaman-filipinos-employability-gets-fortified-as-dole-tesda-programs-boosted-in-proposed-2024-nep",
+   "data_pubblicazione": "2023-09-11",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

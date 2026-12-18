@@ -1,0 +1,39 @@
+{
+ "titolo": "PNRR nelle aree interne: fondi ai comuni piu' periferici e cantieri in ritardo",
+ "paese": "ITA",
+ "livello": "nazionale",
+ "temi": [
+  "spopolamento-aree-interne",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "PNRR",
+  "aree interne",
+  "opere pubbliche",
+  "comuni periferici",
+  "ritardi"
+ ],
+ "problema": "I comuni piu' remoti, con poco personale tecnico, rischiano di non riuscire a trasformare i fondi del PNRR in servizi e opere, aggravando il divario che spinge i giovani ad andarsene.",
+ "politica": "Il PNRR destina risorse anche ai comuni delle aree interne e ultraperiferiche, in gran parte sotto forma di incentivi e contributi e in misura minore di opere pubbliche. La scadenza per concludere gli interventi era il 31 agosto 2026.",
+ "ente_responsabile": "Governo italiano (PNRR); monitoraggio Corte dei conti",
+ "anno_avvio": 2021,
+ "budget": {
+  "importo": 21900000000,
+  "valuta": "EUR",
+  "nota": "Fondi PNRR ai 3.834 comuni piu' remoti, secondo la relazione della Corte dei conti (maggio 2026) riportata da La Notizia."
+ },
+ "risultati": "Secondo La Notizia, che cita la relazione della Corte dei conti di maggio 2026, il 57% dei fondi risulta pagato, ma le opere pubbliche sono solo il 5,6% dei progetti e solo circa il 10% e' concluso, con oltre la meta' ancora in corso. L'articolo segnala il rischio di revoca o spostamento dei progetti non finiti entro la scadenza.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "I dati della Corte dei conti riportati da La Notizia mostrano che solo una piccola parte delle opere pubbliche nei comuni piu' remoti risulta conclusa; la relazione originale non e' stata letta direttamente.",
+ "fonti": [
+  {
+   "titolo": "Pnrr, il 31 agosto suona il gong: nelle aree interne i cantieri sono fermi proprio dove servivano di piu'",
+   "editore": "La Notizia",
+   "url": "https://www.lanotiziagiornale.it/pnrr-e-aree-interne-i-cantieri-fermi-dove-serviva-di-piu/",
+   "data_pubblicazione": "2026-08-25",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

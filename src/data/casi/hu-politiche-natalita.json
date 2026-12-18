@@ -1,0 +1,31 @@
+{
+ "titolo": "Politiche per la natalita' (Ungheria)",
+ "paese": "HUN",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie"
+ ],
+ "parole_chiave": [
+  "natalita",
+  "prestiti babavaro",
+  "esenzione IRPEF madri",
+  "congedi parentali"
+ ],
+ "problema": "L'Ungheria affronta un calo della popolazione (-3,4% tra i censimenti, a 9,6 milioni nel 2022) e una fecondita' molto sotto il livello di sostituzione.",
+ "politica": "Un pacchetto di sostegni alle famiglie: congedi retribuiti (GYED, GYES), prestiti agevolati 'babavaro' per le coppie che dichiarano di volere figli, sussidio casa CSOK, esenzione dall'imposta sul reddito per le madri di quattro o piu' figli, estesa ai tre figli da ottobre 2025 e ai due figli dal 2026.",
+ "ente_responsabile": "Governo dell'Ungheria",
+ "risultati": "Secondo l'analisi dell'OSW (aprile 2025) la fecondita' era salita da 1,23 nel 2011 a 1,61 nel 2021 ma e' scesa a 1,38 nel 2024, con 77.500 nascite (minimo storico); i matrimoni sono calati da oltre 72.000 (2021) a circa 50.000 (2024). L'autrice ritiene che il calo dipenda soprattutto da fattori economici e dalla fiducia, e che i benefici favoriscano le famiglie di ceto medio.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "L'OSW documenta il crollo della fecondita' al 2024 nonostante la spesa familiare e giudica il modello attuale esaurito.",
+ "fonti": [
+  {
+   "titolo": "Hungary's ongoing demographic decline: an increase in birth rates only?",
+   "editore": "OSW - Centre for Eastern Studies",
+   "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-04-14/hungarys-ongoing-demographic-decline-increase-birth-rates-only",
+   "data_pubblicazione": "2025-04-14",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

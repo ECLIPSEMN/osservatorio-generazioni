@@ -1,0 +1,33 @@
+{
+ "titolo": "Stati Uniti: Job Corps, formazione residenziale per giovani a basso reddito (sospensione contestata nel 2025)",
+ "paese": "USA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "Job Corps",
+  "formazione residenziale",
+  "giovani a basso reddito",
+  "contenzioso"
+ ],
+ "problema": "Adolescenti e giovani adulti a basso reddito che non hanno completato la scuola superiore tradizionale hanno bisogno di formazione, alloggio e sostegno per trovare lavoro.",
+ "politica": "Job Corps, nato nel 1964, offre gratuitamente alloggio, vitto, assistenza sanitaria e formazione professionale in 123 centri, in gran parte gestiti da operatori privati su contratto con il Dipartimento del Lavoro. A fine maggio 2025 il Dipartimento ha annunciato la sospensione delle attivita dei centri gestiti da appaltatori, citando costi elevati e bassi tassi di diploma.",
+ "ente_responsabile": "U.S. Department of Labor",
+ "anno_avvio": 1964,
+ "risultati": "Secondo l'agenzia AP, il 25 giugno 2025 un giudice federale (SDNY) ha emesso un'ingiunzione preliminare che impedisce al Dipartimento di chiudere il programma mentre prosegue la causa, ritenendo che si trattasse di fatto di una chiusura; secondo i ricorrenti i centri servono oltre 20.000 studenti. La fonte riporta le motivazioni di costo-efficacia del Dipartimento ma non una valutazione indipendente dei risultati.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "L'articolo AP del 25 giugno 2025 descrive la sospensione annunciata dal Dipartimento del Lavoro e il blocco giudiziario; l'esito e una valutazione sulla tenuta istituzionale del programma, non sull'efficacia formativa, e gli sviluppi successivi non sono stati verificati.",
+ "fonti": [
+  {
+   "titolo": "Federal judge orders US Labor Department to keep Job Corps running during lawsuit",
+   "editore": "Associated Press (via NY1)",
+   "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2025/06/25/federal-judge-orders-labor-department-to-keep-job-corps-running-during-lawsuit",
+   "data_pubblicazione": "2025-06-25",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

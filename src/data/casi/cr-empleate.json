@@ -1,0 +1,33 @@
+{
+ "titolo": "Costa Rica: Empléate, formazione per i giovani e passaggio al pagamento a risultati",
+ "paese": "CRI",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "formazione tecnica",
+  "pagamento a risultati",
+  "giovani disoccupati",
+  "PRONAE"
+ ],
+ "problema": "Il programma nazionale per l'occupazione cerca di ridurre la disoccupazione giovanile ma l'efficienza della formazione e stata messa in discussione.",
+ "politica": "Empléate fa parte del programma nazionale PRONAE del ministero del Lavoro. Nel 2023 il decreto di PRONAE e stato modificato per consentire per la prima volta il finanziamento a pagamento per risultati, e nel febbraio 2024 oltre 120 persone di 70 centri di formazione hanno seguito una formazione sul nuovo schema.",
+ "ente_responsabile": "Ministerio de Trabajo y Seguridad Social (MTSS)",
+ "anno_avvio": 2023,
+ "risultati": "Secondo il ministro Andres Romero (comunicato MTSS, febbraio 2024), una valutazione di Empléate ha indicato la necessita di renderlo piu efficiente ed efficace, da cui la riforma. Il comunicato non riporta i risultati della valutazione ne dati di inserimento lavorativo. L'anno 2023 indica la riforma, non la nascita del programma.",
+ "esito": "in_corso",
+ "motivazione_esito": "Il comunicato MTSS riferisce una valutazione che chiede maggiore efficienza e la riforma verso il pagamento a risultati; non sono stati letti dati di esito.",
+ "fonti": [
+  {
+   "titolo": "Comunicado de prensa CP-011-2024 (formacion en Financiamiento por Resultados, Empleate)",
+   "editore": "Ministerio de Trabajo y Seguridad Social de Costa Rica",
+   "url": "https://www.mtss.go.cr/prensa/comunicados/2024/febrero/cp_011_2024.html",
+   "data_pubblicazione": null,
+   "lingua": "es"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

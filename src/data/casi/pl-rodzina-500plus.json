@@ -1,0 +1,39 @@
+{
+ "titolo": "Rodzina 500+: assegno per i figli (Polonia)",
+ "paese": "POL",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie"
+ ],
+ "parole_chiave": [
+  "natalita",
+  "assegno per figli",
+  "partecipazione femminile",
+  "poverta' infantile"
+ ],
+ "problema": "La Polonia aveva uno dei tassi di fecondita' piu' bassi dell'UE e un'elevata poverta' infantile.",
+ "politica": "Dal 2016 un trasferimento mensile di 500 zloty per figlio sotto i 18 anni, non tassato: universale dal secondo figlio, con verifica del reddito per il primo; dal 2019 esteso a tutti i figli. Obiettivi: aumentare le nascite, ridurre la poverta' infantile e investire nel capitale umano.",
+ "ente_responsabile": "Governo della Polonia - Ministero della Famiglia e delle Politiche Sociali",
+ "anno_avvio": 2016,
+ "risultati": "Uno studio dell'Istituto di ricerche strutturali (IBS) stima che entro meta' 2017 la partecipazione al lavoro delle madri sia calata del 2,4% rispetto alle donne senza figli, soprattutto tra le meno istruite nei piccoli centri. Sulla natalita' lo studio di Bokun (2024) trova un aumento della probabilita' annua di nascita di 1,5 punti percentuali nel breve periodo, ma con effetti opposti per le donne 21-30 anni e per quelle con redditi alti: evidenza mista.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Gli studi citati mostrano effetti positivi su alcune nascite e un calo della partecipazione femminile al lavoro; l'autrice parla di evidenza mista.",
+ "fonti": [
+  {
+   "titolo": "Poland's child benefit Family 500+ decreases female labor force participation",
+   "editore": "IZA World of Labor",
+   "url": "https://wol.iza.org/news/polands-child-benefit-decreases-female-labor-force-participation",
+   "data_pubblicazione": "2018-04-10",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Cash transfers and fertility: Evidence from Poland's Family 500+ Policy",
+   "editore": "Demographic Research",
+   "url": "https://www.demographic-research.org/volumes/vol51/28/51-28.pdf",
+   "data_pubblicazione": "2024-10-16",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

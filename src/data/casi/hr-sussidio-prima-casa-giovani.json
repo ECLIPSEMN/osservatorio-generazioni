@@ -1,0 +1,39 @@
+{
+ "titolo": "Sussidio per la prima casa dei giovani (Croazia)",
+ "paese": "HRV",
+ "livello": "nazionale",
+ "temi": [
+  "casa-autonomia"
+ ],
+ "parole_chiave": [
+  "prima casa",
+  "rimborso IVA",
+  "imposta di registro",
+  "giovani sotto i 44 anni"
+ ],
+ "problema": "In Croazia il 77% degli under 34 vive ancora con i genitori e i prezzi delle case sono saliti del 12,3% nel 2023.",
+ "politica": "Dal 5 giugno 2025 l'Agenzia APN rimborsa l'IVA (nuova costruzione) o l'imposta sul trasferimento (immobili esistenti) a giovani e giovani famiglie che acquistano o costruiscono la prima casa; limite d'eta' 44 anni, limiti di prezzo e superficie.",
+ "ente_responsabile": "Ministero della Pianificazione Territoriale, Edilizia e Patrimonio Statale / APN",
+ "anno_avvio": 2025,
+ "risultati": "Al 24 ottobre 2025 erano arrivate 2.408 richieste: 1.350 approvate (531 nuove costruzioni, 819 case esistenti) per circa 10,65 milioni di euro, in media 7.892 euro a famiglia; 317 respinte. Sono dati di adesione: non esiste ancora una valutazione dell'effetto su emigrazione o autonomia abitativa.",
+ "esito": "in_corso",
+ "motivazione_esito": "Il Ministero riporta solo dati di utilizzo di una misura avviata da pochi mesi; nessuna valutazione di impatto.",
+ "fonti": [
+  {
+   "titolo": "APN received 2,408 subsidy requests for young people purchasing or constructing first residential real estate",
+   "editore": "Ministero croato dell'Edilizia (MPGI)",
+   "url": "https://mpgi.gov.hr/news/apn-received-2-408-subsidy-requests-for-young-people-purchasing-or-constructing-first-residential-real-estate/19084",
+   "data_pubblicazione": "2025-10-27",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Croatia's demographic crisis: how to address depopulation",
+   "editore": "OSW - Centre for Eastern Studies",
+   "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-06-11/croatias-demographic-crisis-how-to-address-depopulation",
+   "data_pubblicazione": "2025-06-11",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,32 @@
+{
+ "titolo": "Garanzia Giovani rafforzata a Cipro",
+ "paese": "CYP",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "NEET",
+  "Garanzia Giovani",
+  "sistema di allerta",
+  "PNRR"
+ ],
+ "problema": "Cipro deve ridurre la disoccupazione giovanile e raggiungere i NEET inattivi, in un mercato segnato da lavoro stagionale e scarso allineamento tra istruzione e occupazione.",
+ "politica": "Usa FSE+ e il Dispositivo per la ripresa; tra le novita' il modulo digitale 'Early Warning System' per individuare precocemente chi rischia l'abbandono scolastico.",
+ "ente_responsabile": "Governo nazionale e servizi pubblici per l'impiego (Garanzia Giovani rafforzata, Raccomandazione UE 2020)",
+ "anno_avvio": 2020,
+ "risultati": "La revisione EMCO 2026 parla di progressi, con margini su outreach, qualita' delle offerte, tempi di attesa e coerenza dei dati, che limita la valutazione delle politiche.",
+ "esito": "in_corso",
+ "motivazione_esito": "La revisione EMCO 2026 riconosce progressi ma elenca criticita' ancora aperte.",
+ "fonti": [
+  {
+   "titolo": "EMCO review of the implementation of the Youth Guarantee - Country-specific conclusions",
+   "editore": "Consiglio dell'UE (Comitato per l'occupazione)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-6184-2026-ADD-1/en/pdf",
+   "data_pubblicazione": "2026-02-20",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

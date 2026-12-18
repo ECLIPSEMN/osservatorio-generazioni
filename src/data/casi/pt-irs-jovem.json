@@ -1,0 +1,45 @@
+{
+ "titolo": "IRS Jovem: esenzione fiscale per i giovani lavoratori (Portogallo)",
+ "paese": "PRT",
+ "livello": "nazionale",
+ "temi": [
+  "fuga-talenti-rientro",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "IRS Jovem",
+  "esenzione fiscale",
+  "emigrazione giovanile",
+  "under 35"
+ ],
+ "problema": "Il Portogallo vuole frenare l'emigrazione dei giovani qualificati, attratti da salari piu' alti all'estero.",
+ "politica": "Regime di esenzione dell'imposta sul reddito per i lavoratori sotto i 35 anni, della durata di dieci anni: 100% del reddito esente il primo anno, 75% dal secondo al quarto, 50% dal quinto al settimo, 25% dall'ottavo al decimo. Il Governo lo ha ampliato proprio per limitare l'emigrazione giovanile.",
+ "ente_responsabile": "Governo del Portogallo - Ministero delle Finanze",
+ "anno_avvio": 2025,
+ "budget": {
+  "importo": 693000000,
+  "valuta": "EUR",
+  "nota": "Stima del Ministero delle Finanze del minor gettito fiscale nel 2026 (non e' una dotazione di spesa)."
+ },
+ "risultati": "Nella dichiarazione conclusiva della missione Article IV (6 maggio 2026) lo staff del FMI raccomanda di eliminare le esenzioni fiscali specifiche per i giovani: aumentano i costi per il bilancio, creano distorsioni e non c'e' evidenza chiara che frenino l'emigrazione. Il testo non cita il nome 'IRS Jovem'; ECO lo collega esplicitamente alla misura. Il Governo la difende come regime fiscale molto vantaggioso.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "Il FMI (dichiarazione di missione del 6 maggio 2026) chiede di invertire la misura per costi e assenza di evidenza di efficacia; il Governo la sostiene.",
+ "fonti": [
+  {
+   "titolo": "Portugal: Staff Concluding Statement of the 2026 Article IV Mission",
+   "editore": "Fondo Monetario Internazionale",
+   "url": "https://www.imf.org/en/news/articles/2026/05/06/mcs-05062026-portugal-staff-concluding-statement-of-the-2026-article-iv-mission",
+   "data_pubblicazione": "2026-05-06",
+   "lingua": "en"
+  },
+  {
+   "titolo": "FMI pede que Governo reverta IRS Jovem. Aumenta custos e cria distorcoes",
+   "editore": "ECO",
+   "url": "https://eco.sapo.pt/2026/05/06/fmi-pede-que-governo-reverta-irs-jovem-aumenta-custos-e-cria-distorcoes/",
+   "data_pubblicazione": "2026-05-06",
+   "lingua": "pt"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}
