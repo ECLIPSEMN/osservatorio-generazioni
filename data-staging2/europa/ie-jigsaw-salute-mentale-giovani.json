@@ -1,0 +1,36 @@
+{
+ "titolo": "Irlanda: Jigsaw, servizio nazionale di salute mentale per i giovani",
+ "paese": "IRL",
+ "livello": "nazionale",
+ "temi": [
+  "benessere-salute-mentale"
+ ],
+ "parole_chiave": [
+  "salute mentale",
+  "giovani",
+  "terapia breve",
+  "liste d'attesa"
+ ],
+ "problema": "La domanda di supporto psicologico tra i giovani è cresciuta e i tempi d'attesa possono ostacolare l'accesso.",
+ "politica": "Jigsaw è un ente benefico che offre servizi di salute mentale precoce a giovani, anche in collaborazione con le scuole, e ha introdotto la Single Session First Therapy per ridurre le attese.",
+ "ente_responsabile": "Jigsaw (National Centre for Youth Mental Health)",
+ "budget": {
+  "importo": 17300000,
+  "valuta": "EUR",
+  "nota": "Entrate 2025 dichiarate dal rapporto annuale."
+ },
+ "risultati": "Il rapporto annuale 2025 indica 11.064 invii (+23% sul 2024, il massimo storico), 62.235 contatti clinici e attese nazionali dimezzate da otto a quattro settimane. L'organizzazione ha lavorato con 623 scuole post-primarie (oltre l'80%). I dati sono auto-dichiarati.",
+ "esito": "in_corso",
+ "motivazione_esito": "I risultati vengono dal rapporto annuale dell'ente, non da una valutazione indipendente aggiornata.",
+ "fonti": [
+  {
+   "titolo": "Jigsaw Annual Report 2025 reveals record demand",
+   "editore": "Jigsaw",
+   "url": "https://jigsaw.ie/jigsaw-annual-report-2025-reveals-record-demand/",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

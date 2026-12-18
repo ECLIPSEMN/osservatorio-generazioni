@@ -1,39 +1,46 @@
 {
- "titolo": "PNRR nelle aree interne: fondi ai comuni piu' periferici e cantieri in ritardo",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "spopolamento-aree-interne",
-  "equita-intergenerazionale"
- ],
- "parole_chiave": [
-  "PNRR",
-  "aree interne",
-  "opere pubbliche",
-  "comuni periferici",
-  "ritardi"
- ],
- "problema": "I comuni piu' remoti, con poco personale tecnico, rischiano di non riuscire a trasformare i fondi del PNRR in servizi e opere, aggravando il divario che spinge i giovani ad andarsene.",
- "politica": "Il PNRR destina risorse anche ai comuni delle aree interne e ultraperiferiche, in gran parte sotto forma di incentivi e contributi e in misura minore di opere pubbliche. La scadenza per concludere gli interventi era il 31 agosto 2026.",
- "ente_responsabile": "Governo italiano (PNRR); monitoraggio Corte dei conti",
- "anno_avvio": 2021,
- "budget": {
-  "importo": 21900000000,
-  "valuta": "EUR",
-  "nota": "Fondi PNRR ai 3.834 comuni piu' remoti, secondo la relazione della Corte dei conti (maggio 2026) riportata da La Notizia."
- },
- "risultati": "Secondo La Notizia, che cita la relazione della Corte dei conti di maggio 2026, il 57% dei fondi risulta pagato, ma le opere pubbliche sono solo il 5,6% dei progetti e solo circa il 10% e' concluso, con oltre la meta' ancora in corso. L'articolo segnala il rischio di revoca o spostamento dei progetti non finiti entro la scadenza.",
- "esito": "in_difficolta",
- "motivazione_esito": "I dati della Corte dei conti riportati da La Notizia mostrano che solo una piccola parte delle opere pubbliche nei comuni piu' remoti risulta conclusa; la relazione originale non e' stata letta direttamente.",
- "fonti": [
-  {
-   "titolo": "Pnrr, il 31 agosto suona il gong: nelle aree interne i cantieri sono fermi proprio dove servivano di piu'",
-   "editore": "La Notizia",
-   "url": "https://www.lanotiziagiornale.it/pnrr-e-aree-interne-i-cantieri-fermi-dove-serviva-di-piu/",
-   "data_pubblicazione": "2026-08-25",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "PNRR nelle aree interne: avanzamento dei pagamenti ma opere pubbliche in ritardo",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "spopolamento-aree-interne",
+    "equita-intergenerazionale"
+  ],
+  "parole_chiave": [
+    "PNRR",
+    "aree interne",
+    "opere pubbliche",
+    "comuni periferici",
+    "ritardi"
+  ],
+  "problema": "I comuni delle aree interne hanno meno capacità tecnica e più fragilità socio-economica; se i fondi del PNRR non diventano servizi e opere, il divario che spinge i giovani ad andarsene può aggravarsi.",
+  "politica": "Il PNRR finanzia anche i 3.834 comuni classificati come Area Interna (classificazione Istat 2021-27), con poche misure dedicate e soprattutto con misure generali. La Corte dei conti ha analizzato i progetti localizzati in questi comuni; la chiusura formale del Piano era fissata al 31 agosto 2026.",
+  "ente_responsabile": "Governo italiano (PNRR); monitoraggio della Corte dei conti",
+  "anno_avvio": 2021,
+  "budget": {
+    "importo": 21900000000,
+    "valuta": "EUR",
+    "nota": "Fondi PNRR per i progetti univocamente localizzati in un comune Area Interna (31,4 miliardi di risorse complessive), secondo la Corte dei conti, relazione di maggio 2026."
+  },
+  "risultati": "Secondo la Corte dei conti (dati a inizio marzo 2026) i pagamenti nelle aree interne sono al 57%, contro il 46% del totale PNRR, ma il dato riflette la prevalenza di incentivi e contributi (64% dei progetti). I lavori pubblici, che assorbono il 44% dei fondi e sono il 5,6% dei progetti, hanno pagamenti al 37% e solo il 10% è concluso; asili nido, Case della Comunità e borghi sono in ritardo. Il 70% dei progetti è concluso in numero, il 46% in valore.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "La Corte dei conti giudica nel complesso positivo l'avanzamento ma segnala criticità rilevanti sui lavori pubblici e disparità territoriali; La Notizia ne dà una lettura più critica.",
+  "fonti": [
+    {
+      "titolo": "Relazione sullo stato di attuazione del PNRR (aggiornata al 31 marzo 2026), Doc. XIII-bis n. 7",
+      "editore": "Corte dei conti, Sezioni riunite in sede di controllo (Camera dei deputati)",
+      "url": "https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/013bis/007_RS/INTERO_COM.pdf",
+      "data_pubblicazione": "2026-05-29",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Pnrr, il 31 agosto suona il gong: nelle aree interne i cantieri sono fermi proprio dove servivano di più",
+      "editore": "La Notizia",
+      "url": "https://www.lanotiziagiornale.it/pnrr-e-aree-interne-i-cantieri-fermi-dove-serviva-di-piu/",
+      "data_pubblicazione": "2026-08-25",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

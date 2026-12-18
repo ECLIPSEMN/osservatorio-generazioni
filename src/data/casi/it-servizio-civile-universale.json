@@ -1,34 +1,48 @@
 {
- "titolo": "Servizio civile universale e potenziamento PNRR",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "partecipazione-rappresentanza",
-  "lavoro-neet"
- ],
- "parole_chiave": [
-  "servizio civile",
-  "volontariato",
-  "giovani",
-  "PNRR",
-  "riserva concorsi"
- ],
- "problema": "Offrire ai giovani un'esperienza di cittadinanza attiva che favorisca competenze e transizione verso il lavoro.",
- "politica": "Il servizio civile universale (d.lgs. 40/2017) permette ai giovani di svolgere un anno di servizio presso enti accreditati. E' stato rafforzato con la Missione 5 del PNRR e, dalla legge 74/2023, prevede una riserva del 15% dei posti nei concorsi pubblici per chi ha concluso il servizio.",
- "ente_responsabile": "Dipartimento per le politiche giovanili e il Servizio civile universale (Presidenza del Consiglio)",
- "anno_avvio": 2017,
- "risultati": "L'indagine del Dipartimento (dati al 15 ottobre 2025) ha raccolto 15.284 questionari, il 36,5% degli operatori volontari interpellati, anche se non e' un campione statisticamente rappresentativo. Il 96% consiglierebbe l'esperienza ad amici e circa il 55% dei rispondenti ha operato in quattro regioni del Sud. Circa il 40% chiede meno burocrazia.",
- "esito": "in_corso",
- "motivazione_esito": "Le fonti sono un'indagine di gradimento autosomministrata dal Dipartimento, non una valutazione degli effetti sull'occupazione.",
- "fonti": [
-  {
-   "titolo": "Il punto di vista degli operatori volontari: motivazioni, attivita', prospettive e gradimento dell'esperienza di servizio civile universale (Anno 2025)",
-   "editore": "Dipartimento per le politiche giovanili e il Servizio civile universale",
-   "url": "https://www.politichegiovanili.gov.it/media/f4kppedf/report-indagine-ov-fine-scu-2025_isbn9791298626317_def2.pdf",
-   "data_pubblicazione": "2025-10-15",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Servizio civile universale e potenziamento PNRR",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "partecipazione-rappresentanza",
+    "lavoro-neet"
+  ],
+  "parole_chiave": [
+    "servizio civile",
+    "volontariato",
+    "giovani",
+    "PNRR",
+    "riserva concorsi"
+  ],
+  "problema": "Offrire ai giovani un'esperienza di cittadinanza attiva che favorisca competenze e transizione verso il lavoro.",
+  "politica": "Il servizio civile universale (d.lgs. 40/2017) permette ai giovani tra 18 e 28 anni di svolgere un periodo di servizio presso enti iscritti all'albo. Dal 2022 è stato rafforzato con la Missione 5 del PNRR e, dalla legge 74/2023, prevede una riserva del 15% dei posti nei concorsi pubblici per chi ha concluso il servizio senza demerito.",
+  "ente_responsabile": "Dipartimento per le politiche giovanili e il Servizio civile universale (Presidenza del Consiglio)",
+  "anno_avvio": 2017,
+  "risultati": "L'indagine del Dipartimento (dati al 15 ottobre 2025) ha raccolto 15.284 questionari, circa il 36,5% degli operatori volontari interpellati, non statisticamente rappresentativi. Il 96% consiglierebbe l'esperienza (con diversi livelli di convinzione), circa il 55% dei rispondenti ha operato in quattro regioni del Sud e circa il 40% chiede meno burocrazia. Un'indagine di dicembre 2024 a 12 mesi dalla fine del servizio (4.286 risposte, 11%, anch'essa non rappresentativa) indica che il 12% ha usato la riserva del 15% nei concorsi.",
+  "esito": "in_corso",
+  "motivazione_esito": "Le fonti sono indagini di gradimento e di follow-up autosomministrate dal Dipartimento, su campioni non rappresentativi, e non una valutazione degli effetti sull'occupazione.",
+  "fonti": [
+    {
+      "titolo": "Il punto di vista degli operatori volontari: motivazioni, attività, prospettive e gradimento dell'esperienza di servizio civile universale (Anno 2025)",
+      "editore": "Dipartimento per le politiche giovanili e il Servizio civile universale",
+      "url": "https://www.politichegiovanili.gov.it/media/f4kppedf/report-indagine-ov-fine-scu-2025_isbn9791298626317_def2.pdf",
+      "data_pubblicazione": "2025",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Più competenze, occupazione e attivismo civico tra gli operatori volontari a 12 mesi dalla conclusione dell'esperienza di servizio civile",
+      "editore": "Dipartimento per le politiche giovanili e il Servizio civile universale",
+      "url": "https://www.politichegiovanili.gov.it/media/nodftyvo/indagine-post-scu_dic-2024_isbn_979-12-986263-3-1_rev.pdf",
+      "data_pubblicazione": "2024-12",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Cos'è il servizio civile universale e come funziona",
+      "editore": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/diritti-politiche-sociali/servizio-civile/cose-servizio-civile-universale-come-funziona",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

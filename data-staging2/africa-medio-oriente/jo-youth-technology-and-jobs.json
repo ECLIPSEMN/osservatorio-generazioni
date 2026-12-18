@@ -1,0 +1,37 @@
+{
+ "titolo": "Youth, Technology and Jobs Project (Giordania)",
+ "paese": "JOR",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "competenze digitali",
+  "freelancing",
+  "giovani",
+  "Giordania"
+ ],
+ "problema": "La Giordania vuole creare opportunità di reddito per i giovani, anche nelle comunità meno servite, attraverso il digitale.",
+ "politica": "Progetto da 200 milioni di dollari con formazione professionale per i giovani, un curriculum tecnologico nelle scuole pubbliche (classi 7-12), spazi di lavoro nelle comunità svantaggiate, supporto agli imprenditori e accesso ai servizi di freelancing.",
+ "ente_responsabile": "Governo della Giordania con Banca mondiale e GCFF",
+ "budget": {
+  "importo": 200000000,
+  "valuta": "USD",
+  "nota": "163,1 milioni prestito IBRD e 36,9 milioni sovvenzione GCFF"
+ },
+ "risultati": "Il comunicato della Banca mondiale (marzo 2020) indica gli obiettivi attesi in cinque anni: 30.000 giovani in programmi di formazione e 10.000 nuove opportunità di reddito, il 30% per donne e il 15% per rifugiati siriani. Non sono stati letti dati di risultato.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La fonte letta è un comunicato di approvazione con obiettivi, non risultati.",
+ "fonti": [
+  {
+   "titolo": "Jordan: US$200 million to improve digital services and access to jobs for youth and underserved communities",
+   "editore": "Banca mondiale",
+   "url": "https://www.worldbank.org/en/news/press-release/2020/03/20/jordan-us200-million-to-improve-digital-services-and-access-to-jobs-for-youth-and-underserved-communities",
+   "data_pubblicazione": "2020-03-20",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

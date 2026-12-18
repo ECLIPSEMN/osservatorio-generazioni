@@ -1,0 +1,39 @@
+{
+ "titolo": "Allocation chômage per i giovani in cerca di primo impiego (Algeria)",
+ "paese": "DZA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "sussidio di disoccupazione",
+  "primo impiego",
+  "ANEM",
+  "Algeria"
+ ],
+ "problema": "In Algeria molti giovani cercano il primo impiego senza alcuna tutela di reddito.",
+ "politica": "Un decreto esecutivo del febbraio 2022 ha istituito un'indennità mensile di 13.000 dinari per i disoccupati tra 19 e 40 anni iscritti da almeno sei mesi all'agenzia ANEM come primo-richiedenti, senza reddito proprio né del coniuge. Il primo versamento è del 28 marzo 2022.",
+ "ente_responsabile": "Ministero del Lavoro e ANEM (Algeria)",
+ "anno_avvio": 2022,
+ "risultati": "Alla vigilia del primo pagamento la prima lista contava 580.000 beneficiari e circa 1.080.000 iscritti alla piattaforma, secondo Radio Algérie (media pubblico). Non risultano valutazioni sugli effetti occupazionali nelle fonti lette.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le fonti lette descrivono solo il lancio e i numeri di adesione, senza valutazione degli effetti.",
+ "fonti": [
+  {
+   "titolo": "Allocation chômage : le décret exécutif fixant les modalités publié au Journal officiel",
+   "editore": "Radio Algérie",
+   "url": "https://news.radioalgerie.dz/fr/node/5000",
+   "data_pubblicazione": "2022-02-18",
+   "lingua": "fr"
+  },
+  {
+   "titolo": "Allocation chômage : 580 000 premiers bénéficiaires perçoivent lundi la première mensualité",
+   "editore": "Radio Algérie",
+   "url": "https://news.radioalgerie.dz/fr/node/6699",
+   "data_pubblicazione": "2022-03-23",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

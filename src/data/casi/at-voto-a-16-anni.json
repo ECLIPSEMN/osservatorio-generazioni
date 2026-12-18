@@ -1,0 +1,39 @@
+{
+ "titolo": "Austria: voto a 16 anni alle elezioni nazionali",
+ "paese": "AUT",
+ "livello": "nazionale",
+ "temi": [
+  "partecipazione-rappresentanza"
+ ],
+ "parole_chiave": [
+  "voto a 16 anni",
+  "affluenza",
+  "giovani elettori",
+  "democrazia"
+ ],
+ "problema": "L'affluenza giovanile è spesso bassa e i diciottenni votano per la prima volta in una fase di vita instabile (studio, lavoro, trasloco).",
+ "politica": "L'Austria ha abbassato a 16 anni l'età per votare alle elezioni nazionali nel 2007, primo Paese UE a farlo per il voto generale. I sedicenni e diciassettenni votano quando sono ancora in famiglia e a scuola, con possibilità di educazione civica.",
+ "ente_responsabile": "Parlamento e Governo federale austriaco",
+ "anno_avvio": 2007,
+ "risultati": "Uno studio su due elezioni locali (Vienna 2010, Krems 2012) trova affluenza dei 16-17enni del 64,2% e 56,3%, contro 56,3% e 46,3% dei 18-20enni. Una sintesi di Aichholzer e Kritzinger (2020) conferma affluenza più alta rispetto ai primi votanti più anziani. Gli autori avvertono che non si sa se l'effetto crei un'abitudine duratura.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "Gli studi accademici citati mostrano affluenza superiore dei 16-17enni rispetto ai 18-20enni, con limiti dichiarati (elezioni locali, effetto di lungo periodo non dimostrato).",
+ "fonti": [
+  {
+   "titolo": "Are People More Inclined to Vote at 16 than at 18? First-Time Voting Boost in Austria",
+   "editore": "Journal of Elections, Public Opinion and Parties (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4864896/",
+   "data_pubblicazione": "2014",
+   "lingua": "en"
+  },
+  {
+   "titolo": "What happens when the voting age is lowered to 16? A decade of evidence from Austria",
+   "editore": "LSE Research Online",
+   "url": "https://researchonline.lse.ac.uk/id/eprint/107833",
+   "data_pubblicazione": "2020",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

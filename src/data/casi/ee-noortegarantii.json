@@ -1,37 +1,44 @@
 {
- "titolo": "Estonia: Garanzia giovani (Noortegarantii), My First Job e Youth Tugila",
- "paese": "EST",
- "livello": "nazionale",
- "temi": [
-  "lavoro-neet"
- ],
- "parole_chiave": [
-  "garanzia giovani",
-  "NEET",
-  "primo lavoro",
-  "Fondo di assicurazione contro la disoccupazione"
- ],
- "problema": "Giovani senza qualifica, con poca esperienza lavorativa o fuori da scuola e lavoro faticano a entrare nel mercato del lavoro.",
- "politica": "Nel quadro della Garanzia giovani l'Estonia ha attivato due misure descritte dalla EU Youth Wiki: My First Job (16-29 anni, disoccupati registrati da almeno quattro mesi, senza qualifica e con poca esperienza) con budget di 18,9 milioni di euro nel 2015-2020, e Youth Tugila (15-26 anni NEET) con 818.771 euro nel 2016.",
- "ente_responsabile": "Fondo estone di assicurazione contro la disoccupazione (Töötukassa)",
- "anno_avvio": 2015,
- "budget": {
-  "importo": 18900000,
-  "valuta": "EUR",
-  "nota": "Budget della misura My First Job 2015-2020, finanziata all'85% dal FSE e al 15% dallo Stato."
- },
- "risultati": "La Youth Wiki elenca obiettivi più che risultati: 70% di occupati a sei mesi per My First Job e 55% di giovani non più NEET a sei mesi per Youth Tugila. Riferisce che una valutazione 2015-2016 di My First Job ha rilevato scarsa conoscenza della misura e riluttanza dei datori di lavoro, e raccomandato criteri di accesso meno stringenti. Per le attività specifiche per i giovani non risultavano valutazioni concluse entro la fine del 2016.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "La pagina EU Youth Wiki (aggiornata ad agosto 2025) riporta obiettivi e una sola valutazione iniziale parziale, senza esiti di impatto verificati.",
- "fonti": [
-  {
-   "titolo": "Integration of young people in the labour market - Estonia",
-   "editore": "EU Youth Wiki (EACEA)",
-   "url": "https://national-policies.eacea.ec.europa.eu/youthwiki/chapters/estonia/36-integration-of-young-people-in-the-labour-market",
-   "data_pubblicazione": "2025-08-11",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Estonia: Garanzia giovani (Noortegarantii), My First Job e Youth Tugila",
+  "paese": "EST",
+  "livello": "nazionale",
+  "temi": [
+    "lavoro-neet"
+  ],
+  "parole_chiave": [
+    "garanzia giovani",
+    "NEET",
+    "primo lavoro",
+    "Fondo di assicurazione contro la disoccupazione"
+  ],
+  "problema": "Giovani senza qualifica, con poca esperienza lavorativa o fuori da scuola e lavoro faticano a entrare nel mercato del lavoro.",
+  "politica": "Nel quadro della Garanzia giovani l'Estonia ha attivato due misure descritte dalla EU Youth Wiki: My First Job (16-29 anni, disoccupati registrati da almeno quattro mesi, senza qualifica e con poca esperienza) con budget di 18,9 milioni di euro nel 2015-2020, e Youth Tugila (15-26 anni NEET) con 818.771 euro nel 2016.",
+  "ente_responsabile": "Fondo estone di assicurazione contro la disoccupazione (Töötukassa)",
+  "anno_avvio": 2015,
+  "budget": {
+    "importo": 18900000,
+    "valuta": "EUR",
+    "nota": "Budget della misura My First Job 2015-2020, finanziata all'85% dal FSE e al 15% dallo Stato."
+  },
+  "risultati": "La Youth Wiki elenca obiettivi più che risultati: 70% di occupati a sei mesi per My First Job e 55% di giovani non più NEET a sei mesi per Youth Tugila. La valutazione d'impatto di Praxis (sintesi 2021) rileva che a sei mesi dalla fine della misura il 64% dei partecipanti di My First Job è ancora occupato, sotto l'obiettivo del 70%, e il 74% lo è a un anno dall'avvio. Dal 2015 ci sono state 3.468 assunzioni con la misura, che lo studio giudica sostenibile sui costi dopo le modifiche del 2017. Per Youth Tugila non risultavano valutazioni concluse entro la fine del 2016.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "La valutazione Praxis di My First Job (2021) mostra occupazione stabile e costi sostenibili ma sotto l'obiettivo del 70% a sei mesi; per Youth Tugila non ci sono valutazioni.",
+  "fonti": [
+    {
+      "titolo": "Integration of young people in the labour market - Estonia",
+      "editore": "EU Youth Wiki (EACEA)",
+      "url": "https://national-policies.eacea.ec.europa.eu/youthwiki/chapters/estonia/36-integration-of-young-people-in-the-labour-market",
+      "data_pubblicazione": "2025-08-11",
+      "lingua": "en"
+    },
+    {
+      "titolo": "Evaluation of impact and efficiency of labour market service 'My first job' - Summary",
+      "editore": "Ministero degli Affari sociali dell'Estonia (studio di Praxis Center for Policy Studies)",
+      "url": "https://www.sm.ee/sites/default/files/documents/2022-06/Minu%20esimene%20t%C3%B6%C3%B6koht%20english%20summary.pdf",
+      "data_pubblicazione": "2021",
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

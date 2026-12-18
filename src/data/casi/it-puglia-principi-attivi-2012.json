@@ -1,47 +1,47 @@
 {
- "titolo": "Puglia: Bollenti Spiriti - Principi Attivi (edizione 2012)",
- "paese": "ITA",
- "regione": "Puglia",
- "livello": "regionale",
- "temi": [
-  "partecipazione-rappresentanza",
-  "imprenditoria-giovanile"
- ],
- "parole_chiave": [
-  "Bollenti Spiriti",
-  "Principi Attivi",
-  "politiche giovanili",
-  "idee dei giovani",
-  "Puglia"
- ],
- "problema": "Dare ai giovani pugliesi spazio e risorse per realizzare progetti propri sul territorio.",
- "politica": "Principi Attivi e' la linea del programma regionale Bollenti Spiriti che finanzia le idee progettuali di giovani, anche in gruppi informali. Nell'edizione 2012 la graduatoria premiava i punteggi della commissione (da 0 a 200) e, a parita', i gruppi con eta' media piu' bassa.",
- "ente_responsabile": "Regione Puglia",
- "anno_avvio": 2012,
- "budget": {
-  "importo": 4306000,
-  "valuta": "EUR",
-  "nota": "Risorse dell'edizione 2012, di cui 4,1 milioni dal Fondo nazionale per le politiche giovanili."
- },
- "risultati": "Nell'edizione 2012 sono stati ammessi alla valutazione di merito 2.337 progetti e ne sono stati finanziati 173, con 25.000 euro ciascuno; la graduatoria definitiva e' di inizio marzo 2013. La Regione, che prepara la sua prima legge sulle politiche giovanili, dichiara che queste pratiche hanno avuto riconoscimenti nazionali ed europei, senza citare una valutazione.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Le fonti riportano numeri di candidature e finanziamenti, non una valutazione degli esiti dei progetti finanziati.",
- "fonti": [
-  {
-   "titolo": "Principi Attivi 2012",
-   "editore": "Affaritaliani.it (Puglia)",
-   "url": "https://www.affaritaliani.it/puglia/principi-attivi-2012.html",
-   "data_pubblicazione": "2013-03-07",
-   "lingua": "it"
+  "titolo": "Puglia: Bollenti Spiriti - Principi Attivi (edizione 2012)",
+  "paese": "ITA",
+  "regione": "Puglia",
+  "livello": "regionale",
+  "temi": [
+    "partecipazione-rappresentanza",
+    "imprenditoria-giovanile"
+  ],
+  "parole_chiave": [
+    "Bollenti Spiriti",
+    "Principi Attivi",
+    "politiche giovanili",
+    "idee dei giovani",
+    "Puglia"
+  ],
+  "problema": "Dare ai giovani pugliesi spazio e risorse per realizzare progetti propri sul territorio.",
+  "politica": "Principi Attivi è la linea del programma regionale Bollenti Spiriti che finanzia le idee progettuali di giovani, anche in gruppi informali. Nell'edizione 2012 la graduatoria premiava i punteggi della commissione (da 0 a 200) e, a parità, i gruppi con età media più bassa.",
+  "ente_responsabile": "Regione Puglia",
+  "anno_avvio": 2012,
+  "budget": {
+    "importo": 4306000,
+    "valuta": "EUR",
+    "nota": "Risorse dell'edizione 2012, di cui 4,1 milioni dal Fondo nazionale per le politiche giovanili."
   },
-  {
-   "titolo": "Verso la prima legge delle politiche giovanili in Puglia",
-   "editore": "Regione Puglia - Galattica",
-   "url": "https://galattica.regione.puglia.it/opportunita/misure-regionali/verso-la-prima-legge-delle-politiche-giovanili-in-puglia",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "risultati": "Nell'edizione 2012 sono stati ammessi alla valutazione di merito 2.337 progetti e ne sono stati finanziati 173, con 25.000 euro ciascuno; la graduatoria definitiva è di inizio marzo 2013. La Regione, che prepara la sua prima legge sulle politiche giovanili, dichiara che queste pratiche hanno avuto riconoscimenti nazionali ed europei, senza citare una valutazione.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "Le fonti riportano numeri di candidature e finanziamenti, non una valutazione degli esiti dei progetti finanziati.",
+  "fonti": [
+    {
+      "titolo": "Principi Attivi 2012",
+      "editore": "Affaritaliani.it (Puglia)",
+      "url": "https://www.affaritaliani.it/puglia/principi-attivi-2012.html",
+      "data_pubblicazione": "2013-03-07",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Verso la prima legge delle politiche giovanili in Puglia",
+      "editore": "Regione Puglia - Galattica",
+      "url": "https://galattica.regione.puglia.it/opportunita/misure-regionali/verso-la-prima-legge-delle-politiche-giovanili-in-puglia",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

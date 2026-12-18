@@ -10,8 +10,9 @@ const min = Math.min(...anni), max = Math.max(...anni);
 <Base title="Esplora la mappa" description="Globo interattivo con filtri per tema, esito, livello e anno di avvio.">
   <div class="full-map">
     <aside aria-label="Filtri">
-      <h1 style="font-size:1.4rem">Esplora</h1>
+      <h1 style="font-size:1.4rem;margin-bottom:.5rem">Esplora</h1>
       <SearchBox />
+      <details open id="fd"><summary>Filtri</summary>
       <form id="f" class="filters" style="flex-direction:column;align-items:stretch" onsubmit="return false">
         <label>Tema<select name="tema"><option value="">Tutti</option>{TEMI.map((t) => <option value={t.id}>{t.nome}</option>)}</select></label>
         <label>Esito<select name="esito"><option value="">Tutti</option>{Object.entries(ESITO_LABEL).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
@@ -20,9 +21,10 @@ const min = Math.min(...anni), max = Math.max(...anni);
         <label>Anno di avvio fino a<input type="number" name="a" min={min} max={max} value={max} /></label>
         <button class="btn secondary" type="reset">Azzera i filtri</button>
       </form>
+      </details>
       <p class="small muted" id="count" aria-live="polite"></p>
     </aside>
-    <GlobeView id="globe-full" />
+    <GlobeView id="globe-full" fill={true} />
   </div>
   <script>
     const f = document.getElementById('f') as HTMLFormElement;
@@ -34,5 +36,6 @@ const min = Math.min(...anni), max = Math.max(...anni);
     };
     f.addEventListener('input', apply); f.addEventListener('change', apply); f.addEventListener('reset', () => setTimeout(apply));
     setTimeout(apply, 400);
+    if (innerWidth <= 820) (document.getElementById('fd') as HTMLDetailsElement).open = false;
   </script>
 </Base>

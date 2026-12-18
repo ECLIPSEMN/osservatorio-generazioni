@@ -1,46 +1,46 @@
 {
- "titolo": "Strategia nazionale per le aree interne (SNAI)",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "spopolamento-aree-interne",
-  "equita-intergenerazionale"
- ],
- "parole_chiave": [
-  "aree interne",
-  "SNAI",
-  "spopolamento",
-  "servizi essenziali",
-  "coesione"
- ],
- "problema": "I comuni lontani dai servizi essenziali (sanita', scuola, trasporto ferroviario) perdono popolazione e giovani, in un circolo che riduce ulteriormente servizi e opportunita'.",
- "politica": "Avviata nel 2014 dall'Agenzia per la coesione territoriale, classifica i comuni in base alla distanza dai servizi e finanzia 'strategie d'area' con fondi nazionali ed europei su scuola, salute, mobilita' e sviluppo locale. Le aree pilota selezionate sono 72, con circa 1.060 comuni e 2 milioni di abitanti. Con il PNRR e il ciclo 2021-2027 e' stata estesa a nuove aree.",
- "ente_responsabile": "Agenzia per la coesione territoriale / Dipartimento per le politiche di coesione",
- "anno_avvio": 2014,
- "budget": {
-  "importo": 1142000000,
-  "valuta": "EUR",
-  "nota": "Valore delle strategie d'area approvate al 2020 (261 mln Stato, 693 mln fondi UE, 189 mln altre fonti), secondo Wikipedia."
- },
- "risultati": "Una valutazione della Banca d'Italia (dicembre 2025) non trova effetti significativi su popolazione, occupazione e prezzi delle case, mentre le unita' locali delle imprese crescono di circa il 2%. Gli effetti sono migliori nei comuni con amministrazioni piu' efficienti e nel Centro-Nord.",
- "esito": "risultati_misti",
- "motivazione_esito": "La valutazione d'impatto della Banca d'Italia (QEF n. 992) riporta un lieve effetto sulle imprese ma nessun effetto su popolazione e occupazione.",
- "fonti": [
-  {
-   "titolo": "Dieci anni dopo: la Strategia nazionale per le aree interne e' stata efficace? (QEF n. 992)",
-   "editore": "Banca d'Italia",
-   "url": "https://www.bancaditalia.it/pubblicazioni/qef/2025-0992/index.html",
-   "data_pubblicazione": "2025-12-22",
-   "lingua": "it"
+  "titolo": "Strategia nazionale per le aree interne (SNAI)",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "spopolamento-aree-interne",
+    "equita-intergenerazionale"
+  ],
+  "parole_chiave": [
+    "aree interne",
+    "SNAI",
+    "spopolamento",
+    "servizi essenziali",
+    "coesione"
+  ],
+  "problema": "I comuni lontani dai servizi essenziali (sanità, scuola, trasporto ferroviario) perdono popolazione e giovani, in un circolo che riduce ulteriormente servizi e opportunità.",
+  "politica": "Avviata nel 2014 dall'Agenzia per la coesione territoriale, classifica i comuni in base alla distanza dai servizi e finanzia 'strategie d'area' con fondi nazionali ed europei su scuola, salute, mobilità e sviluppo locale. Le aree pilota selezionate sono 72, con circa 1.060 comuni e 2 milioni di abitanti. Con il PNRR e il ciclo 2021-2027 è stata estesa a nuove aree.",
+  "ente_responsabile": "Agenzia per la coesione territoriale / Dipartimento per le politiche di coesione",
+  "anno_avvio": 2014,
+  "budget": {
+    "importo": 1142000000,
+    "valuta": "EUR",
+    "nota": "Valore delle strategie d'area approvate al 2020 (261 mln Stato, 693 mln fondi UE, 189 mln altre fonti), secondo Wikipedia."
   },
-  {
-   "titolo": "Strategia nazionale per le aree interne",
-   "editore": "Wikipedia",
-   "url": "https://it.wikipedia.org/wiki/Strategia_nazionale_per_le_aree_interne",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "risultati": "Una valutazione della Banca d'Italia (dicembre 2025) non trova effetti significativi su popolazione, occupazione e prezzi delle case, mentre le unità locali delle imprese crescono di circa il 2%. Gli effetti sono migliori nei comuni con amministrazioni più efficienti e nel Centro-Nord.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "La valutazione d'impatto della Banca d'Italia (QEF n. 992) riporta un lieve effetto sulle imprese ma nessun effetto su popolazione e occupazione.",
+  "fonti": [
+    {
+      "titolo": "Dieci anni dopo: la Strategia nazionale per le aree interne è stata efficace? (QEF n. 992)",
+      "editore": "Banca d'Italia",
+      "url": "https://www.bancaditalia.it/pubblicazioni/qef/2025-0992/index.html",
+      "data_pubblicazione": "2025-12-22",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Strategia nazionale per le aree interne",
+      "editore": "Wikipedia",
+      "url": "https://it.wikipedia.org/wiki/Strategia_nazionale_per_le_aree_interne",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

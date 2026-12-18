@@ -1,48 +1,48 @@
 {
- "titolo": "Resto al Sud 2.0 e Autoimpiego Centro-Nord per gli under 35",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "imprenditoria-giovanile",
-  "lavoro-neet"
- ],
- "parole_chiave": [
-  "autoimpiego",
-  "under 35",
-  "voucher",
-  "FSE+",
-  "Invitalia"
- ],
- "problema": "I giovani under 35 hanno difficolta' ad avviare un'attivita' autonoma o d'impresa; la misura prosegue e restringe la platea del precedente Resto al Sud, che arrivava fino ai 55 anni.",
- "politica": "Previsto dal DL 60/2024 e attuato con decreto ministeriale dell'11 luglio 2025, si rivolge ai giovani sotto i 35 anni ed e' finanziato dal Programma nazionale Giovani, donne e lavoro 2021-2027 (FSE+). Ha una struttura diversa dalla prima versione: un voucher di avvio e un contributo agli investimenti. Le domande si presentano a Invitalia dal 15 ottobre 2025, insieme alla misura gemella Autoimpiego Centro-Nord.",
- "ente_responsabile": "Invitalia / Ministero del Lavoro e delle Politiche Sociali",
- "anno_avvio": 2024,
- "risultati": "Il Sole 24 Ore (17 ottobre 2026) riferisce, per le misure di autoimpiego under 35 di Invitalia, oltre 3.200 progetti approvati, circa 3.500 giovani coinvolti, 215 milioni di euro di agevolazioni concesse e 260 milioni di investimenti attivati. Le domande presentate sono 5.946 (il 39% da donne) e hanno richiesto circa 363 milioni, pari al 63% dei fondi disponibili.",
- "esito": "in_corso",
- "motivazione_esito": "Lo sportello e' aperto e le fonti riportano solo dati di avanzamento (domande e progetti approvati), senza alcuna valutazione degli effetti.",
- "fonti": [
-  {
-   "titolo": "Self-employment scheme: over 3,200 businesses set up by young people under 35",
-   "editore": "Il Sole 24 Ore (edizione in inglese)",
-   "url": "https://en.ilsole24ore.com/art/self-employment-scheme-over-3200-businesses-set-up-by-young-people-under-35-AJodsylB",
-   "data_pubblicazione": "2026-10-17",
-   "lingua": "en"
-  },
-  {
-   "titolo": "Resto al Sud",
-   "editore": "Invitalia",
-   "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  },
-  {
-   "titolo": "Resto al Sud",
-   "editore": "Wikipedia",
-   "url": "https://it.wikipedia.org/wiki/Resto_al_Sud",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Resto al Sud 2.0 e Autoimpiego Centro-Nord per gli under 35",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "imprenditoria-giovanile",
+    "lavoro-neet"
+  ],
+  "parole_chiave": [
+    "autoimpiego",
+    "under 35",
+    "voucher",
+    "FSE+",
+    "Invitalia"
+  ],
+  "problema": "I giovani under 35 hanno difficoltà ad avviare un'attività autonoma o d'impresa; la misura prosegue e restringe la platea del precedente Resto al Sud, che arrivava fino ai 55 anni.",
+  "politica": "Previsto dal DL 60/2024 e attuato con decreto ministeriale dell'11 luglio 2025, si rivolge ai giovani sotto i 35 anni ed è finanziato dal Programma nazionale Giovani, donne e lavoro 2021-2027 (FSE+). Ha una struttura diversa dalla prima versione: un voucher di avvio e un contributo agli investimenti. Le domande si presentano a Invitalia dal 15 ottobre 2025, insieme alla misura gemella Autoimpiego Centro-Nord.",
+  "ente_responsabile": "Invitalia / Ministero del Lavoro e delle Politiche Sociali",
+  "anno_avvio": 2024,
+  "risultati": "Il Sole 24 Ore (17 ottobre 2026) riferisce, per le misure di autoimpiego under 35 di Invitalia, oltre 3.200 progetti approvati, circa 3.500 giovani coinvolti, 215 milioni di euro di agevolazioni concesse e 260 milioni di investimenti attivati. Le domande presentate sono 5.946 (il 39% da donne) e hanno richiesto circa 363 milioni, pari al 63% dei fondi disponibili.",
+  "esito": "in_corso",
+  "motivazione_esito": "Lo sportello è aperto e le fonti riportano solo dati di avanzamento (domande e progetti approvati), senza alcuna valutazione degli effetti.",
+  "fonti": [
+    {
+      "titolo": "Self-employment scheme: over 3,200 businesses set up by young people under 35",
+      "editore": "Il Sole 24 Ore (edizione in inglese)",
+      "url": "https://en.ilsole24ore.com/art/self-employment-scheme-over-3200-businesses-set-up-by-young-people-under-35-AJodsylB",
+      "data_pubblicazione": "2026-10-17",
+      "lingua": "en"
+    },
+    {
+      "titolo": "Resto al Sud",
+      "editore": "Invitalia",
+      "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    },
+    {
+      "titolo": "Autoimpiego, aperta la piattaforma per richiedere gli incentivi",
+      "editore": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/pn-giovani-donne-lavoro/comunicazione/notizie/autoimpiego-aperta-la-piattaforma-richiedere-gli-incentivi",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

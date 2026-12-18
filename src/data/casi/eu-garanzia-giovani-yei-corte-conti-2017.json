@@ -1,37 +1,44 @@
 {
- "titolo": "Garanzia Giovani e Iniziativa per l'occupazione giovanile: audit della Corte dei conti UE",
- "paese": "EUU",
- "livello": "ue",
- "temi": [
-  "lavoro-neet"
- ],
- "parole_chiave": [
-  "Garanzia Giovani",
-  "YEI",
-  "NEET",
-  "audit"
- ],
- "problema": "Dopo la crisi del 2008 la disoccupazione giovanile era altissima in molti Stati UE; a giugno 2016 oltre 4,2 milioni di under 25 erano senza lavoro.",
- "politica": "La Garanzia Giovani impegna gli Stati a offrire a ogni under 25 un lavoro, studio, apprendistato o tirocinio di qualita' entro quattro mesi. L'Iniziativa per l'occupazione giovanile (YEI) la sostiene con 6,4 miliardi di euro (3,2 dal bilancio UE piu' 3,2 dal FSE).",
- "ente_responsabile": "Commissione europea e Stati membri",
- "anno_avvio": 2013,
- "budget": {
-  "importo": 6400000000,
-  "valuta": "EUR",
-  "nota": "Budget dell'YEI (3,2 miliardi UE + 3,2 miliardi dal FSE)."
- },
- "risultati": "La Corte dei conti UE ha visitato sette Paesi (tra cui Spagna, Croazia, Portogallo, Slovacchia) e conclude che i progressi non hanno ancora soddisfatto le attese: nessuno aveva garantito a tutti i NEET un'offerta entro quattro mesi, e il contributo dell'YEI era molto limitato al momento dell'audit. La Commissione contesta il giudizio e cita impulso alle riforme e primi risultati positivi.",
- "esito": "risultati_misti",
- "motivazione_esito": "La Corte dei conti UE (2017) riconosce progressi ma sotto le attese; la Commissione ne ha una lettura piu' positiva.",
- "fonti": [
-  {
-   "titolo": "Youth unemployment - have EU policies made a difference? Special Report 5/2017",
-   "editore": "Corte dei conti europea",
-   "url": "https://www.eca.europa.eu/lists/ecadocuments/sr17_5/sr_youth_guarantee_en.pdf",
-   "data_pubblicazione": null,
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Garanzia Giovani e Iniziativa per l'occupazione giovanile: audit della Corte dei conti UE",
+  "paese": "EUU",
+  "livello": "ue",
+  "temi": [
+    "lavoro-neet"
+  ],
+  "parole_chiave": [
+    "Garanzia Giovani",
+    "YEI",
+    "NEET",
+    "audit"
+  ],
+  "problema": "Dopo la crisi del 2008 la disoccupazione giovanile era altissima in molti Stati UE; a giugno 2016 oltre 4,2 milioni di under 25 erano senza lavoro.",
+  "politica": "La Garanzia Giovani, lanciata ufficialmente nell'aprile 2013, impegna gli Stati a offrire a ogni under 25 un lavoro, studio, apprendistato o tirocinio di qualità entro quattro mesi. L'Iniziativa per l'occupazione giovanile (YEI) la sostiene con un bilancio iniziale di 6,4 miliardi di euro (3,2 dal bilancio UE più 3,2 dal FSE), poi portato a 8,9 miliardi per il 2014-2020.",
+  "ente_responsabile": "Commissione europea e Stati membri",
+  "anno_avvio": 2013,
+  "budget": {
+    "importo": 6400000000,
+    "valuta": "EUR",
+    "nota": "Bilancio iniziale dell'YEI (3,2 miliardi UE + 3,2 miliardi dal FSE); la Commissione indica un totale di 8,9 miliardi per il 2014-2020 dopo gli aumenti del 2017, 2019 e 2020."
+  },
+  "risultati": "La Corte dei conti UE ha visitato sette Paesi (Irlanda, Spagna, Francia, Croazia, Italia, Portogallo, Slovacchia) e conclude che la situazione è inferiore alle attese iniziali: nessuno aveva garantito a tutti i NEET un'offerta entro quattro mesi, e il contributo dell'YEI era molto limitato al momento dell'audit. La Commissione ha risposto con una lettura più positiva, riportata nell'allegato della relazione.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "La Corte dei conti UE (2017) riconosce progressi ma sotto le attese; la Commissione ne ha una lettura più positiva.",
+  "fonti": [
+    {
+      "titolo": "Youth unemployment - have EU policies made a difference? Special Report 5/2017",
+      "editore": "Corte dei conti europea",
+      "url": "https://www.eca.europa.eu/lists/ecadocuments/sr17_5/sr_youth_guarantee_en.pdf",
+      "data_pubblicazione": null,
+      "lingua": "en"
+    },
+    {
+      "titolo": "Youth Employment Initiative (YEI)",
+      "editore": "Commissione europea, DG Occupazione, affari sociali e inclusione",
+      "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/eu-employment-policies/youth-employment-support/youth-employment-initiative-yei_en",
+      "data_pubblicazione": null,
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

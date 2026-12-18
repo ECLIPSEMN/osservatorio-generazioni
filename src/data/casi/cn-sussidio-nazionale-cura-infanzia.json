@@ -1,32 +1,39 @@
 {
- "titolo": "Cina: primo sussidio nazionale universale per i figli sotto i tre anni",
- "paese": "CHN",
- "livello": "nazionale",
- "temi": [
-  "natalita-famiglie"
- ],
- "parole_chiave": [
-  "sussidio",
-  "natalità",
-  "cura dell'infanzia",
-  "trasferimenti diretti"
- ],
- "problema": "La Cina affronta natalità in calo e invecchiamento della popolazione; il costo di crescere i figli è considerato un freno alle nascite.",
- "politica": "Dal 2025 le famiglie ricevono 3.600 yuan all'anno per ogni figlio sotto i tre anni, a prescindere da residenza urbana o rurale, etnia, regione o ordine di nascita. Le regioni senza sussidi o con importi inferiori devono adeguarsi allo standard nazionale. La Commissione sanitaria nazionale lo definisce il primo programma di assistenza monetaria diretta, universale e su larga scala del Paese.",
- "ente_responsabile": "Commissione nazionale per la salute (Cina)",
- "anno_avvio": 2025,
- "risultati": "Le fonti consultate presentano la misura come appena avviata e non riportano ancora valutazioni degli effetti sulle nascite.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Il comunicato NHC del 31 luglio 2025 descrive solo l'impianto della misura; non esistono nella fonte letta valutazioni d'impatto.",
- "fonti": [
-  {
-   "titolo": "Childcare subsidy to benefit tens of millions of Chinese families: official",
-   "editore": "National Health Commission of the PRC",
-   "url": "https://en.nhc.gov.cn/2025-07/31/c_86502.htm",
-   "data_pubblicazione": "2025-07-31",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Cina: primo sussidio nazionale universale per i figli sotto i tre anni",
+  "paese": "CHN",
+  "livello": "nazionale",
+  "temi": [
+    "natalita-famiglie"
+  ],
+  "parole_chiave": [
+    "sussidio",
+    "natalità",
+    "cura dell'infanzia",
+    "trasferimenti diretti"
+  ],
+  "problema": "La Cina affronta natalità in calo e invecchiamento della popolazione; il costo di crescere i figli è considerato un freno alle nascite.",
+  "politica": "Dal 1° gennaio 2025 (con effetto retroattivo) le famiglie ricevono 3.600 yuan all'anno per ogni figlio legalmente nato sotto i tre anni, a prescindere da residenza urbana o rurale, etnia, regione o ordine di nascita; per i nati prima del 2025 l'importo è proporzionale ai mesi di diritto. Le regioni senza sussidi o con importi inferiori devono adeguarsi allo standard nazionale. La Commissione sanitaria nazionale lo definisce il primo programma di assistenza monetaria diretta, universale e su larga scala del Paese.",
+  "ente_responsabile": "Uffici generali del Comitato centrale del PCC e del Consiglio di Stato; Commissione nazionale per la salute (Cina)",
+  "anno_avvio": 2025,
+  "risultati": "Le fonti consultate presentano la misura come appena avviata e non riportano ancora valutazioni degli effetti sulle nascite.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "I comunicati NHC e China Daily del luglio 2025 descrivono solo l'impianto della misura; nelle fonti lette non esistono valutazioni d'impatto.",
+  "fonti": [
+    {
+      "titolo": "Childcare subsidy to benefit tens of millions of Chinese families: official",
+      "editore": "National Health Commission of the PRC",
+      "url": "https://en.nhc.gov.cn/2025-07/31/c_86502.htm",
+      "data_pubblicazione": "2025-07-31",
+      "lingua": "en"
+    },
+    {
+      "titolo": "China launches national child subsidy program: New policy offers 3,600 yuan annually for each child under 3 to boost birthrate",
+      "editore": "China Daily (ripubblicato dal governo provinciale dell'Henan)",
+      "url": "https://english.henan.gov.cn/2025/07-29/3185134.html",
+      "data_pubblicazione": "2025-07-29",
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

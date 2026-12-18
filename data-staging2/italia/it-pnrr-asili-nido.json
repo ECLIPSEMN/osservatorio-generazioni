@@ -1,0 +1,40 @@
+{
+ "titolo": "PNRR asili nido: l'obiettivo sui nuovi posti ridimensionato",
+ "paese": "ITA",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "PNRR",
+  "asili nido",
+  "copertura 0-2 anni",
+  "posti nido",
+  "revisione target"
+ ],
+ "problema": "La copertura dei nidi in Italia è inferiore agli obiettivi europei e molto diseguale tra territori, con effetti su natalità e lavoro delle madri.",
+ "politica": "Il PNRR finanzia nuovi asili nido e scuole dell'infanzia. Il target originale era di 264.480 posti, poi ridotto a 150.480 con scadenza giugno 2026 e, a novembre 2025, a 115.480 posti aggiuntivi perché fino a 35.000 possono derivare da ricostruzioni.",
+ "ente_responsabile": "Ministero dell'Istruzione e del Merito; Governo italiano",
+ "risultati": "L'Osservatorio sui conti pubblici italiani (Cattolica) stima circa 63.500 posti nido in più tra 2021 e 2026 e una copertura salita dal 28% del 2019 al 37%, in gran parte per il calo delle nascite. I progetti PNRR prevedono 89.773 posti per i nidi, al 13 giugno 2026. In Campania e Sicilia la copertura stimata arriva al 25%.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "L'analisi OCPI (settembre 2026) conclude che anche il target rivisto non risulta raggiunto nei numeri verificabili, pur con un aumento reale di posti.",
+ "fonti": [
+  {
+   "titolo": "Asili nido: quanti nuovi posti sono stati davvero creati?",
+   "editore": "Osservatorio sui conti pubblici italiani (Università Cattolica)",
+   "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/asili-nido-quanti-nuovi-posti-sono-stati-davvero-creati.html",
+   "data_pubblicazione": "2026-09-18",
+   "lingua": "it"
+  },
+  {
+   "titolo": "PNRR e posti negli asili nido: un obiettivo ridimensionato",
+   "editore": "Osservatorio sui conti pubblici italiani (Università Cattolica)",
+   "url": "https://osservatoriocpi.unicatt.it/editoriali/2026/pnrr-e-posti-negli-asili-nido-un-obiettivo-ridimensionato.html",
+   "data_pubblicazione": "2026",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

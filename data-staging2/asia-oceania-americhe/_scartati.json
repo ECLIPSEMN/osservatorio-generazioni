@@ -1,0 +1,42 @@
+[
+ {
+  "caso": "au-headspace",
+  "motivo": "Pagine della valutazione 2022 (health.gov.au) non accessibili (403/timeout); la pagina UNSW dà solo il perimetro, nessun risultato verificato."
+ },
+ {
+  "caso": "au-aged-care-act-2024",
+  "motivo": "Pagine ufficiali health.gov.au, servicesaustralia e agedcarequality non accessibili (403/timeout); solo sintesi di ricerca, non lette alla fonte."
+ },
+ {
+  "caso": "nz-wellbeing-budget-2019",
+  "motivo": "treasury.govt.nz e OECD restituiscono 403; nessuna fonte aperta e letta."
+ },
+ {
+  "caso": "mx-sembrando-vida",
+  "motivo": "Valutazione CONEVAL bloccata (WAF); fonte accademica letta solo come abstract (effetto negativo sulla copertura forestale in Chiapas) e rilevanza generazionale debole."
+ },
+ {
+  "caso": "kr-suicidio-giovanile",
+  "motivo": "Fonte letta (Korea Times 2026-05-22) riporta solo dati, nessuna politica descritta."
+ },
+ {
+  "caso": "cl-injuv-encuesta-juventudes",
+  "motivo": "Solo articolo di stampa regionale con numeri di incerta portata (nazionale o regionale)."
+ },
+ {
+  "caso": "kr-sostegno-affitto-giovani",
+  "motivo": "Solo misure locali da stampa; scheda nazionale MOLIT non verificata."
+ },
+ {
+  "caso": "us-988-effetto-su-suicidi-giovani",
+  "motivo": "Il dato (-11% suicidi 15-34 anni) compare solo in riassunto di ricerca di Pew, pagina 403: non incluso."
+ },
+ {
+  "caso": "in-pm-internship-scheme (nota)",
+  "motivo": "Incluso ma con sola fonte giornalistica (ThePrint); i PDF PIB non leggibili. Verificare con fonte PIB/MCA."
+ },
+ {
+  "caso": "cn-double-reduction (nota)",
+  "motivo": "Discrepanza: WilmerHale dice 'General Offices' del PCC e del Consiglio di Stato; mantenuta tale dicitura."
+ }
+]

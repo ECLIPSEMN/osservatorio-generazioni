@@ -1,33 +1,40 @@
 {
- "titolo": "Colombia: Jóvenes en Acción, formazione professionale con valutazione randomizzata",
- "paese": "COL",
- "livello": "nazionale",
- "temi": [
-  "lavoro-neet",
-  "istruzione-competenze"
- ],
- "parole_chiave": [
-  "formazione professionale",
-  "valutazione randomizzata",
-  "disuguaglianza di genere",
-  "lavoro formale"
- ],
- "problema": "I giovani disoccupati di 18-25 anni del quinto piu povero della popolazione faticavano ad accedere a lavori formali.",
- "politica": "Nella fase 2002-2005 il programma offriva corsi gratuiti di tre mesi in aula e tre mesi di formazione in azienda, con un piccolo sussidio giornaliero, in sette grandi citta. I centri di formazione erano pagati in gran parte in base a completamento, tirocini e lavori formali ottenuti.",
- "ente_responsabile": "Governo della Colombia (programma attuato tramite centri di formazione privati)",
- "anno_avvio": 2002,
- "risultati": "La valutazione randomizzata riportata da J-PAL (circa 80.000 giovani coinvolti) mostra per le donne un aumento dei redditi di circa 18 dollari al mese (+19,6%) subito dopo il corso. Fino a otto anni dopo, i redditi formali sono circa +12,2% per le donne e +12,4% per gli uomini, e l'iscrizione all'istruzione terziaria cresce di 3,2 e 3,7 punti percentuali. Per gli uomini non c'e effetto immediato sui redditi.",
- "esito": "risultati_positivi",
- "motivazione_esito": "La valutazione randomizzata di lungo periodo sintetizzata da J-PAL mostra effetti positivi su redditi formali e istruzione; si riferisce alla fase 2002-2005 del programma.",
- "fonti": [
-  {
-   "titolo": "Vocational Training for Disadvantaged Youth in Colombia",
-   "editore": "J-PAL (Abdul Latif Jameel Poverty Action Lab)",
-   "url": "https://www.povertyactionlab.org/evaluation/vocational-training-disadvantaged-youth-colombia",
-   "data_pubblicazione": null,
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Colombia: Jóvenes en Acción, formazione professionale con valutazione randomizzata",
+  "paese": "COL",
+  "livello": "nazionale",
+  "temi": [
+    "lavoro-neet",
+    "istruzione-competenze"
+  ],
+  "parole_chiave": [
+    "formazione professionale",
+    "valutazione randomizzata",
+    "disuguaglianza di genere",
+    "lavoro formale"
+  ],
+  "problema": "I giovani disoccupati di 18-25 anni del quinto più povero della popolazione faticavano ad accedere a lavori formali.",
+  "politica": "Nella fase 2002-2005 il programma offriva corsi gratuiti di tre mesi in aula e tre mesi di formazione in azienda, con un piccolo sussidio giornaliero, nelle sette maggiori città del Paese. I centri di formazione erano pagati in gran parte in base a completamento, tirocini e lavori formali ottenuti.",
+  "ente_responsabile": "Governo della Colombia (programma attuato tramite centri di formazione privati)",
+  "anno_avvio": 2002,
+  "risultati": "Il programma ha raggiunto circa 80.000 giovani nel 2002-2005. Secondo la valutazione randomizzata, per le donne i redditi salgono di circa 18 dollari al mese (+19,6%) subito dopo il corso, mentre per gli uomini non c'è effetto immediato. Nel lungo periodo i redditi formali risultano più alti di circa il 12% e l'iscrizione all'istruzione terziaria cresce di 3,7 punti percentuali per gli uomini e 3,2 per le donne.",
+  "esito": "risultati_positivi",
+  "motivazione_esito": "La valutazione randomizzata, sintetizzata da J-PAL e pubblicata nell'American Economic Journal: Applied Economics (2011), mostra effetti positivi su redditi e occupazione, soprattutto femminili; il follow-up di lungo periodo è riportato da J-PAL.",
+  "fonti": [
+    {
+      "titolo": "Vocational Training for Disadvantaged Youth in Colombia",
+      "editore": "J-PAL (Abdul Latif Jameel Poverty Action Lab)",
+      "url": "https://www.povertyactionlab.org/evaluation/vocational-training-disadvantaged-youth-colombia",
+      "data_pubblicazione": null,
+      "lingua": "en"
+    },
+    {
+      "titolo": "Subsidizing Vocational Training for Disadvantaged Youth in Colombia: Evidence from a Randomized Trial",
+      "editore": "American Economic Journal: Applied Economics (American Economic Association)",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/app.3.3.188",
+      "data_pubblicazione": "2011-07",
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

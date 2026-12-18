@@ -1,33 +1,40 @@
 {
- "titolo": "Lifetime ISA: conto di risparmio con bonus statale per prima casa e pensione",
- "paese": "GBR",
- "livello": "nazionale",
- "temi": [
-  "casa-autonomia",
-  "equita-intergenerazionale"
- ],
- "parole_chiave": [
-  "risparmio giovani",
-  "prima casa",
-  "bonus statale",
-  "penale di ritiro"
- ],
- "problema": "I giovani adulti hanno difficoltà a risparmiare sia per l'acquisto della prima casa sia per la pensione.",
- "politica": "Il Lifetime ISA, lanciato nel 2017, aggiunge un bonus statale del 25% ai risparmi destinati alla prima casa o alla vecchiaia. I prelievi non autorizzati comportano un addebito del 25% sul saldo, pari al 6,25% in più rispetto a quanto versato dal risparmiatore. Per l'acquisto di casa esiste un tetto di prezzo di 450.000 sterline, fermo dal lancio.",
- "ente_responsabile": "HM Treasury / HMRC",
- "anno_avvio": 2017,
- "risultati": "Secondo i dati HMRC citati dal rapporto della Treasury Committee (giugno 2025), in sei anni fiscali fino al 2023-24 sono stati incassati 213 milioni di sterline di addebiti da oltre 286.000 risparmiatori. La commissione ha detto che l'aumento dei prelievi non autorizzati 'may indicate that the LISA is not working as intended' e ha chiesto una revisione dello strumento. Le prove su chi lo usa sono giudicate miste e non conclusive.",
- "esito": "risultati_misti",
- "motivazione_esito": "Il rapporto della Treasury Committee (30 giugno 2025), riportato da MoneySavingExpert, solleva dubbi sull'efficacia e raccomanda una revisione, ma non conclude che lo strumento abbia fallito.",
- "fonti": [
-  {
-   "titolo": "Lifetime ISA: Treasury Committee report",
-   "editore": "MoneySavingExpert",
-   "url": "https://www.moneysavingexpert.com/news/2025/06/lifetime-isa-treasury-committee-report/",
-   "data_pubblicazione": "2025-06-30",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Lifetime ISA: conto di risparmio con bonus statale per prima casa e pensione",
+  "paese": "GBR",
+  "livello": "nazionale",
+  "temi": [
+    "casa-autonomia",
+    "equita-intergenerazionale"
+  ],
+  "parole_chiave": [
+    "risparmio giovani",
+    "prima casa",
+    "bonus statale",
+    "penale di ritiro"
+  ],
+  "problema": "I giovani adulti hanno difficoltà a risparmiare sia per l'acquisto della prima casa sia per la pensione.",
+  "politica": "Il Lifetime ISA, lanciato nel 2017, permette di versare fino a 4.000 sterline l'anno (entro i 50 anni, con primo versamento prima dei 40) e aggiunge un bonus statale del 25%, fino a 1.000 sterline l'anno, per la prima casa o la vecchiaia. I prelievi non autorizzati fanno perdere il bonus e costano al risparmiatore una perdita effettiva del 6,25% del versato. Per l'acquisto di casa esiste un tetto di prezzo di 450.000 sterline, fermo dal lancio.",
+  "ente_responsabile": "HM Treasury / HMRC",
+  "anno_avvio": 2017,
+  "risultati": "Secondo i dati HMRC citati dal rapporto della Treasury Committee (giugno 2025), in sei anni fiscali fino al 2023-24 sono stati incassati 213 milioni di sterline di addebiti da oltre 286.000 risparmiatori. La commissione ha detto che l'aumento dei prelievi non autorizzati 'may indicate that the LISA is not working as intended' e ha chiesto una revisione dello strumento. Le prove su chi lo usa sono giudicate miste e non conclusive.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "Il rapporto della Treasury Committee (30 giugno 2025), riportato da MoneySavingExpert, solleva dubbi sull'efficacia e raccomanda una revisione, ma non conclude che lo strumento abbia fallito.",
+  "fonti": [
+    {
+      "titolo": "Lifetime ISA: Treasury Committee report",
+      "editore": "MoneySavingExpert",
+      "url": "https://www.moneysavingexpert.com/news/2025/06/lifetime-isa-treasury-committee-report/",
+      "data_pubblicazione": "2025-06-30",
+      "lingua": "en"
+    },
+    {
+      "titolo": "Lifetime ISA",
+      "editore": "GOV.UK",
+      "url": "https://www.gov.uk/lifetime-isa",
+      "data_pubblicazione": null,
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

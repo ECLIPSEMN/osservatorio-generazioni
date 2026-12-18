@@ -13,10 +13,10 @@
   "accesso al credito"
  ],
  "problema": "Il Ruanda ha una popolazione molto giovane che entra nel mercato del lavoro e ha bisogno di occupazione e imprese vitali, ma l'accesso a finanza accessibile resta il vincolo principale, soprattutto per donne e rifugiati.",
- "politica": "AGUKA, sostenuto dall'UNDP in collegamento con YouthConnekt, combina formazione, mentoring, sostegno all'avvio d'impresa e collegamento a finanziamenti per giovani e imprese in tutte le province. Si inserisce nella strategia nazionale di trasformazione e in Vision 2050.",
+ "politica": "AGUKA, sostenuto dall'UNDP in collegamento con YouthConnekt, combina formazione, mentoring, sostegno all'avvio d'impresa e collegamento a finanziamenti per giovani e imprese in tutte le province. Si inserisce nella strategia nazionale di trasformazione e in Vision 2050. Nel maggio 2022 UE e UNDP hanno firmato un accordo da 8 milioni di euro per i giovani imprenditori ruandesi (la fonte UE non cita il nome AGUKA).",
  "ente_responsabile": "UNDP Rwanda con le istituzioni ruandesi (YouthConnekt)",
  "anno_avvio": 2022,
- "risultati": "Lo studio di tracciamento UNDP (circa 1.900 beneficiari, metà 2025) stima 128.485 posti generati tra il 2022 e maggio 2025, di cui 30.162 dignitosi. Solo il 5,5% dei posti è permanente oltre sei mesi e circa il 75% è lavoro occasionale. Il mentoring continuo risulta decisivo per la sopravvivenza delle imprese. Si tratta di uno studio commissionato dal programma stesso.",
+ "risultati": "Lo studio di tracciamento UNDP (1.903 beneficiari, metà 2025) stima 128.485 posti generati tra il 2022 e maggio 2025, di cui 30.162 dignitosi. Solo il 5,5% dei posti è permanente oltre sei mesi e circa il 75% è lavoro occasionale. Il mentoring continuo risulta decisivo per la sopravvivenza delle imprese. Si tratta di uno studio commissionato dal programma stesso.",
  "esito": "risultati_misti",
  "motivazione_esito": "Il tracer study UNDP (2025) indica forte creazione di posti ma qualità disomogenea, con prevalenza di lavori occasionali; non è una valutazione controfattuale indipendente.",
  "fonti": [
@@ -25,6 +25,13 @@
    "editore": "UNDP Rwanda",
    "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-03/aguka_tracer_survey_2022-2025.pdf",
    "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "8 million euro agreement to bring unprecedented resources to accelerate youth employability and entrepreneurship",
+   "editore": "Delegazione UE in Ruanda (EEAS)",
+   "url": "https://www.eeas.europa.eu/delegations/rwanda/8-million-euro-agreement-bring-unprecedented-resources-accelerate-youth-employability-and_en",
+   "data_pubblicazione": "2022-05-19",
    "lingua": "en"
   }
  ],

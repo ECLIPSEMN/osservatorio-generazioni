@@ -13,7 +13,7 @@
   "DOLE"
  ],
  "problema": "Molti giovani filippini a basso reddito faticano a finanziare gli studi e ad avere una prima esperienza di lavoro.",
- "politica": "Il Special Program for Employment of Students offre occupazione temporanea ai giovani a basso reddito durante le pause scolastiche o in condizione di giovani fuori dalla scuola. Il Ministero del Lavoro (DOLE) lo gestisce con enti locali e partner.",
+ "politica": "Lo Special Program for Employment of Students, regolato dalla Republic Act 10917 (2016), offre occupazione temporanea a studenti poveri, giovani fuori dalla scuola e persone a carico di lavoratori espulsi dal lavoro, da 15 a meno di 30 anni, per 20-78 giorni lavorativi; il datore di lavoro paga il 60% del salario e il governo il 40%. Il Ministero del Lavoro (DOLE) lo gestisce con enti locali e partner.",
  "ente_responsabile": "Department of Labor and Employment (DOLE), Filippine",
  "budget": {
   "importo": 828900000,
@@ -29,6 +29,13 @@
    "editore": "Department of Budget and Management (DBM)",
    "url": "https://www.dbm.gov.ph/index.php/management-2/2196-pangandaman-filipinos-employability-gets-fortified-as-dole-tesda-programs-boosted-in-proposed-2024-nep",
    "data_pubblicazione": "2023-09-11",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Republic Act No. 10917 (Special Program for Employment of Students)",
+   "editore": "LawPhil (Arellano Law Foundation)",
+   "url": "https://lawphil.net/statutes/repacts/ra2016/ra_10917_2016.html",
+   "data_pubblicazione": "2016-07-21",
    "lingua": "en"
   }
  ],

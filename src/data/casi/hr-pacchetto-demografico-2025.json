@@ -1,39 +1,46 @@
 {
- "titolo": "Pacchetto demografico e di rientro (Croazia)",
- "paese": "HRV",
- "livello": "nazionale",
- "temi": [
-  "natalita-famiglie",
-  "fuga-talenti-rientro"
- ],
- "parole_chiave": [
-  "emigrazione",
-  "natalita",
-  "congedo di paternita'",
-  "rientri",
-  "asili"
- ],
- "problema": "La Croazia ha perso quasi il 20% della popolazione dall'indipendenza (3,8 milioni nel censimento 2021); l'emigrazione e' accelerata dopo l'ingresso nell'UE e ha toccato il picco nel 2017 con oltre 47.000 partenze. I giovani citano anche nepotismo e scarsa influenza sulle decisioni.",
- "politica": "Un insieme di misure annunciate nel 2025: raddoppio del bonus nascita da 309 a 618 euro, congedo di paternita' da 10 a 20 giorni, tetto dell'indennita' di congedo parentale da 995 a 3.000 euro, 22.500 posti in piu' nei nidi e programmi per i discendenti di croati all'estero. Spesa prevista di 685 milioni nel 2025.",
- "ente_responsabile": "Governo della Croazia",
- "anno_avvio": 2025,
- "budget": {
-  "importo": 685000000,
-  "valuta": "EUR",
-  "nota": "Spesa prevista per il 2025 (769 milioni nel 2026, oltre 805 nel 2027), secondo l'OSW."
- },
- "risultati": "L'OSW (giugno 2025) ritiene prematuro giudicare le nuove misure e riporta il parere di demografi croati secondo cui arrivano troppo tardi e non toccano casa e centralizzazione. Il sussidio precedente 'Choose Croatia' ha attirato meno di 500 candidati contro 4.500 attesi.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "L'OSW afferma che e' troppo presto per valutare le nuove misure; l'unico dato di esito riguarda un programma precedente.",
- "fonti": [
-  {
-   "titolo": "Croatia's demographic crisis: how to address depopulation",
-   "editore": "OSW - Centre for Eastern Studies",
-   "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-06-11/croatias-demographic-crisis-how-to-address-depopulation",
-   "data_pubblicazione": "2025-06-11",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Pacchetto demografico e di rientro (Croazia)",
+  "paese": "HRV",
+  "livello": "nazionale",
+  "temi": [
+    "natalita-famiglie",
+    "fuga-talenti-rientro"
+  ],
+  "parole_chiave": [
+    "emigrazione",
+    "natalità",
+    "congedo di paternità",
+    "rientri",
+    "educazione prescolare"
+  ],
+  "problema": "La Croazia ha perso quasi il 20% della popolazione dall'indipendenza (3,8 milioni nel censimento 2021); l'emigrazione è accelerata dopo l'ingresso nell'UE e ha toccato il picco nel 2017 con oltre 47.000 partenze. I giovani citano anche nepotismo e scarsa influenza sulle decisioni.",
+  "politica": "Un insieme di misure presentato a fine 2024 per il 2025: raddoppio del bonus nascita da 309 a 618 euro, congedo di paternità da 10 a 20 giorni, tetto dell'indennità di congedo parentale da 995 a 3.000 euro, 22.500 posti in più nell'educazione prescolare e programmi per i discendenti di croati all'estero. Spesa prevista di 685 milioni nel 2025.",
+  "ente_responsabile": "Governo della Croazia",
+  "anno_avvio": 2025,
+  "budget": {
+    "importo": 685000000,
+    "valuta": "EUR",
+    "nota": "Spesa prevista per il 2025 (769 milioni nel 2026, oltre 805 nel 2027), secondo l'OSW; i 685 milioni sono confermati dal Parlamento croato."
+  },
+  "risultati": "L'OSW (giugno 2025) ritiene prematuro giudicare le nuove misure e riporta il parere di demografi croati secondo cui arrivano troppo tardi e non toccano casa e centralizzazione. Il sussidio precedente 'Choose Croatia' ha attirato meno di 500 candidati contro 4.500 attesi.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "L'OSW afferma che è troppo presto per valutare le nuove misure; l'unico dato di esito riguarda un programma precedente.",
+  "fonti": [
+    {
+      "titolo": "Croatia's demographic crisis: how to address depopulation",
+      "editore": "OSW - Centre for Eastern Studies",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-06-11/croatias-demographic-crisis-how-to-address-depopulation",
+      "data_pubblicazione": "2025-06-11",
+      "lingua": "en"
+    },
+    {
+      "titolo": "PM presents 2025 draft budget, promises higher social allowances, lower debt",
+      "editore": "Sabor (Parlamento croato)",
+      "url": "https://sabor.hr/en/press/news/pm-presents-2025-draft-budget-promises-higher-social-allowances-lower-debt",
+      "data_pubblicazione": "2024-11-20",
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

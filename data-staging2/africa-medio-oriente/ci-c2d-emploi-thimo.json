@@ -1,0 +1,36 @@
+{
+ "titolo": "C2D-Emploi: lavori pubblici ad alta intensità di manodopera per giovani (Costa d'Avorio)",
+ "paese": "CIV",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "cash for work",
+  "lavori pubblici",
+  "giovani non qualificati",
+  "Costa d'Avorio"
+ ],
+ "problema": "Dopo la crisi del 2011 è aumentata la quota di giovani in cerca di lavoro in Costa d'Avorio, soprattutto tra i meno qualificati.",
+ "politica": "Il progetto C2D-Emploi, cofinanziato dall'AFD, ha inserito giovani non qualificati di 18-35 anni in lavori di pubblica utilità (strade, bonifica, salubrità) con formazione e sostegno all'avvio di piccole attività.",
+ "ente_responsabile": "Ministero della Promozione della Gioventù e dell'Impiego Giovanile; AFD come finanziatore",
+ "budget": {
+  "importo": 15550000,
+  "valuta": "EUR",
+  "nota": "Sovvenzione AFD, desembolso al 100% secondo la scheda"
+ },
+ "risultati": "La valutazione esterna (giugno 2019) giudica il progetto molto efficace sui numeri di beneficiari ma poco efficiente e di sostenibilità media. L'inserimento stimato al 70% non è dimostrabile e l'accesso a un lavoro dignitoso e duraturo non sembra raggiunto.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "La sintesi di valutazione AFD rileva obiettivi quantitativi raggiunti ma impatto occupazionale non provato.",
+ "fonti": [
+  {
+   "titolo": "Résumé d'évaluation C2D Emploi Côte d'Ivoire: travaux d'utilité publique à haute intensité de main d'oeuvre (CCI1201)",
+   "editore": "Agence française de développement",
+   "url": "https://afd.fr/sites/default/files/2021-02-03-01-00/resume-evaluation-c2d-emploi-cote-ivoire-travaux-utilite-publique-haute-intensite-main-d-oeuvre-CCI1201.pdf",
+   "data_pubblicazione": "2019-06",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

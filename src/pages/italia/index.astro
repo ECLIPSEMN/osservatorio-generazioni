@@ -1,69 +1,110 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { getCasi, getIndicatori, ESITO_LABEL, ESITO_COLOR, norm, url } from '../../lib/data';
+import { getCasi, getIndicatori, ESITO_LABEL, norm, url } from '../../lib/data';
 const casi = (await getCasi()).filter((c) => c.paese === 'ITA');
-const ind = await getIndicatori();
-const neet = ind.find((i) => i.id === 'neet-15-29');
-const reg = neet?.serie_regioni ?? {};
-const anno = Object.values(reg).flatMap((s) => Object.keys(s)).sort().pop() ?? '';
+const ind = (await getIndicatori()).filter((i) => i.serie_regioni && Object.keys(i.serie_regioni).length);
+const ordine = ['istat-neet-regionale', 'neet-15-29', 'istat-fecondita-regionale', 'istat-indice-vecchiaia', 'istat-dipendenza-anziani', 'istat-popolazione-over65', 'istat-eta-media', 'istat-saldo-migratorio-interno'];
+ind.sort((a, b) => (ordine.indexOf(a.id) + 99) % 99 - (ordine.indexOf(b.id) + 99) % 99);
 const payload = {
-  base: url('').replace(/\/$/, ''), anno, neet: Object.fromEntries(Object.entries(reg).map(([k, s]) => [k, s[anno]])),
-  casi: casi.filter((c) => c.regione || c.livello !== 'nazionale').map((c) => ({ id: c.id, t: c.titolo, r: norm(c.regione ?? '').replace(/[^a-z]/g, ''), rn: c.regione ?? '', e: c.esito, l: c.livello })),
+  base: url('').replace(/\/$/, ''),
+  ind: ind.map((i) => ({ id: i.id, nome: i.nome, unita: i.unita, fonte: i.fonte, url: i.url_fonte, codice: i.codice_dataset, agg: i.ultimo_aggiornamento, def: i.definizione, reg: i.serie_regioni, ita: i.serie.ITA ?? null })),
+  casi: casi.filter((c) => c.regione || c.livello !== 'nazionale').map((c) => ({ id: c.id, t: c.titolo, r: norm(c.regione ?? '').replace(/[^a-z]/g, ''), e: c.esito })),
   nazionali: casi.filter((c) => !c.regione && c.livello === 'nazionale').map((c) => ({ id: c.id, t: c.titolo, e: c.esito })),
   esito: ESITO_LABEL,
 };
 ---
-<Base title="Italia per Regioni" description="Mappa delle regioni italiane con indicatori regionali e casi regionali e locali.">
+<Base title="Italia per Regioni" description="Mappa delle regioni italiane con indicatori ISTAT ed Eurostat e casi regionali e locali.">
   <section class="block"><div class="wrap">
     <h1>Italia per Regioni</h1>
-    <p class="muted">Colore: giovani NEET 15-29 anni ({anno}, Eurostat edat_lfse_22, livello NUTS 2). Seleziona una regione per vedere i casi regionali e locali. {casi.filter((c) => c.livello === 'nazionale' && !c.regione).length} casi nazionali sono elencati sotto la mappa.</p>
-    <div style="display:grid;grid-template-columns:minmax(260px,1fr) minmax(260px,1fr);gap:1.5rem" class="it-grid">
-      <div class="chart-card"><svg id="map" viewBox="0 0 400 480" role="img" aria-label="Mappa delle regioni italiane" style="width:100%;height:auto"></svg>
-        <p class="small muted" id="leg"></p></div>
-      <div id="panel" class="chart-card"><h2 style="font-size:1.3rem">Seleziona una regione</h2><p class="muted">Clic su una regione, oppure scegli dall’elenco:</p>
-        <label class="small">Regione <select id="sel"></select></label><div id="out"></div></div>
+    <p class="muted">Scegli un indicatore, poi clicca una regione per vedere l’andamento e i casi regionali e locali raccolti. Ogni dato rimanda alla fonte ufficiale.</p>
+    <div class="filters"><label>Indicatore<select id="sel-ind" style="min-width:min(100%,360px)">{ind.map((i) => <option value={i.id}>{i.nome}</option>)}</select></label></div>
+    <div class="it-wrap">
+      <div class="chart-card it-map-card">
+        <svg id="map" viewBox="0 0 420 500" role="group" aria-label="Mappa delle regioni italiane"></svg>
+        <div class="ramp"><span id="lo"></span><i id="ramp"></i><span id="hi"></span></div>
+        <p class="small muted" id="src" style="margin:.5rem 0 0"></p>
+      </div>
+      <div>
+        <div class="chart-card" id="panel" aria-live="polite"><h2 style="font-size:1.3rem">Seleziona una regione</h2><p class="muted">Clicca sulla mappa o scegli dall’elenco.</p>
+          <label class="small">Regione <select id="sel" style="width:100%"></select></label><div id="out"></div></div>
+        <div class="chart-card" style="margin-top:1rem"><div class="chart" id="trend" style="height:260px" role="img" aria-label="Andamento dell’indicatore nella regione selezionata"></div><p class="small muted" id="trend-src" style="margin:.3rem 0 0"></p></div>
+      </div>
     </div>
     <h2 style="margin-top:2rem">Casi nazionali</h2><ul id="naz"></ul>
-    <p class="small muted">Confini: openpolis/geojson-italy (dati ISTAT, semplificati). Per Trentino-Alto Adige il valore è la media delle due province autonome.</p>
+    <p class="small muted">Confini: openpolis/geojson-italy (su dati ISTAT, semplificati). Codici regionali NUTS 2 (2021): Trentino-Alto Adige è la media semplice delle due province autonome.</p>
   </div></section>
-  <style>@media(max-width:760px){.it-grid{grid-template-columns:1fr!important}} #map path{stroke:var(--bg);stroke-width:.8;cursor:pointer;transition:opacity .15s} #map path:hover,#map path:focus{opacity:.8;outline:none;stroke:var(--ink);stroke-width:1.6}</style>
   <script type="application/json" id="it-data" set:html={JSON.stringify(payload)}></script>
   <script>
-    import { geoMercator, geoPath } from 'd3-geo';
-    import { interpolateRgb } from 'd3-interpolate';
+        import { interpolateRgb } from 'd3-interpolate';
     const D = JSON.parse(document.getElementById('it-data')!.textContent!);
-    const svg = document.getElementById('map')!; const out = document.getElementById('out')!; const sel = document.getElementById('sel') as HTMLSelectElement;
-    const key = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '');
+    const $ = (id: string) => document.getElementById(id)!;
+    const svg = $('map'), out = $('out'), sel = $('sel') as HTMLSelectElement, selInd = $('sel-ind') as HTMLSelectElement;
     const NS = 'http://www.w3.org/2000/svg';
-    const naz = document.getElementById('naz')!;
-    D.nazionali.forEach((c: any) => { const li = document.createElement('li'); const a = document.createElement('a'); a.href = `${D.base}/casi/${c.id}/`; a.textContent = c.t; li.append(a, ' '); const b = document.createElement('span'); b.className = `badge e-${c.e}`; b.textContent = D.esito[c.e]; li.append(b); naz.append(li); });
-    const val = (p: any) => { const v = p.nuts.map((n: string) => D.neet[n]).filter((x: any) => x != null); return v.length ? v.reduce((a: number, b: number) => a + b, 0) / v.length : null; };
-    function show(name: string, nuts: string[], v: number | null) {
-      const k = key(name); out.textContent = '';
-      const h = document.createElement('h2'); h.style.fontSize = '1.3rem'; h.textContent = name; out.append(h);
-      const p = document.createElement('p'); p.textContent = v != null ? `NEET 15-29 anni (${D.anno}): ${v.toFixed(1)}%` : 'Dato NEET non disponibile'; out.append(p);
-      const list = D.casi.filter((c: any) => c.r && (k.startsWith(c.r) || c.r.startsWith(k) || k.includes(c.r.slice(0, 8)) || c.r.includes(k.slice(0, 8))));
-      if (!list.length) { const m = document.createElement('p'); m.className = 'muted'; m.textContent = 'Nessun caso regionale o locale ancora raccolto per questa regione.'; out.append(m); return; }
-      const ul = document.createElement('ul');
-      list.forEach((c: any) => { const li = document.createElement('li'); const a = document.createElement('a'); a.href = `${D.base}/casi/${c.id}/`; a.textContent = c.t; const s = document.createElement('span'); s.className = `badge e-${c.e}`; s.textContent = D.esito[c.e]; s.style.marginLeft = '.4rem'; li.append(a, document.createElement('br'), s); ul.append(li); });
-      out.append(ul);
+    const key = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '');
+    const fmt = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 1 });
+    D.nazionali.forEach((c: any) => { const li = document.createElement('li'); const a = document.createElement('a'); a.href = `${D.base}/casi/${c.id}/`; a.textContent = c.t; li.append(a, ' '); const b = document.createElement('span'); b.className = `badge e-${c.e}`; b.textContent = D.esito[c.e]; li.append(b); $('naz').append(li); });
+    let gj: any, cur = D.ind[0], curRegion: any = null;
+    const last = (s: Record<string, number>) => { const y = Object.keys(s).sort().pop()!; return [y, s[y]] as [string, number]; };
+    const val = (p: any, ind = cur) => { const v = p.nuts.map((n: string) => ind.reg[n] && last(ind.reg[n])[1]).filter((x: any) => x != null); return v.length ? v.reduce((a: number, b: number) => a + b, 0) / v.length : null; };
+    const yearOf = (ind = cur) => Object.values(ind.reg).map((s: any) => last(s)[0]).sort().pop();
+    const ramp = interpolateRgb('#e3eef6', '#1b3a63');
+    function paint() {
+      cur = D.ind.find((i: any) => i.id === selInd.value);
+      const vals = gj.features.map((f: any) => val(f.properties)).filter((x: any) => x != null);
+      const lo = Math.min(...vals), hi = Math.max(...vals);
+      svg.querySelectorAll('path').forEach((el, i) => { const f = gj.features[i]; const v = val(f.properties); el.setAttribute('fill', v != null ? ramp((v - lo) / (hi - lo || 1)) : '#cfd8e0'); el.setAttribute('aria-label', `${f.properties.nome}${v != null ? `: ${fmt.format(v)} ${cur.unita}` : ', dato non disponibile'}`); el.querySelector('title')!.textContent = `${f.properties.nome}${v != null ? ` · ${fmt.format(v)} ${cur.unita}` : ''}`; });
+      $('lo').textContent = fmt.format(lo); $('hi').textContent = `${fmt.format(hi)} ${cur.unita}`;
+      ($('ramp') as HTMLElement).style.background = 'linear-gradient(90deg,#e3eef6,#1b3a63)';
+      const src = $('src'); src.textContent = '';
+      const a = document.createElement('a'); a.href = cur.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = `${cur.fonte} · ${cur.codice}`;
+      src.append(`Anno ${yearOf()} · fonte: `, a, ` · aggiornato al ${new Date(cur.agg).toLocaleDateString('it-IT')}. ${cur.def}`);
+      if (curRegion) show(curRegion);
     }
-    fetch(`${D.base}/geo/it-regioni.json`).then((r) => r.json()).then((gj) => {
-      const proj = geoMercator().fitSize([400, 480], gj); const path = geoPath(proj);
-      const vals = gj.features.map((f: any) => val(f.properties)).filter((x: any) => x != null); const lo = Math.min(...vals), hi = Math.max(...vals);
-      const col = interpolateRgb('#f4e3c4', '#c4452f');
-      document.getElementById('leg')!.textContent = `Scala: da ${lo.toFixed(1)}% (chiaro) a ${hi.toFixed(1)}% (scuro)`;
+    function trend(f: any) {
+      import('../../lib/charts').then(({ render }) => {
+        const series: any[] = []; const years = new Set<string>();
+        const avg: Record<string, number[]> = {};
+        f.properties.nuts.forEach((n: string) => Object.entries(cur.reg[n] ?? {}).forEach(([y, v]: any) => (avg[y] ??= []).push(v)));
+        series.push({ name: f.properties.nome, data: Object.entries(avg).map(([y, v]) => [y, Math.round(v.reduce((a, b) => a + b, 0) / v.length * 100) / 100]).sort() });
+        if (cur.ita) series.push({ name: 'Italia', data: Object.entries(cur.ita).sort() });
+        $('trend').innerHTML = ''; render($('trend'), { unit: cur.unita, series });
+        $('trend-src').textContent = `${cur.nome} — ${cur.fonte}, ${cur.codice}`;
+      });
+    }
+    function show(f: any) {
+      curRegion = f; const name = f.properties.nome; const v = val(f.properties);
+      svg.querySelectorAll('path').forEach((p, i) => p.setAttribute('aria-pressed', String(gj.features[i] === f)));
+      sel.value = name; out.textContent = '';
+      const h = document.createElement('h2'); h.style.cssText = 'font-size:1.3rem;margin-top:1rem'; h.textContent = name; out.append(h);
+      const p = document.createElement('p'); p.textContent = v != null ? `${cur.nome}: ${fmt.format(v)} ${cur.unita} (${yearOf()})` : 'Dato non disponibile per questa regione.'; out.append(p);
+      const k = key(name);
+      const list = D.casi.filter((c: any) => c.r && (k.startsWith(c.r) || c.r.startsWith(k)));
+      const hd = document.createElement('h3'); hd.textContent = `Casi regionali e locali (${list.length})`; out.append(hd);
+      if (!list.length) { const m = document.createElement('p'); m.className = 'muted'; m.textContent = 'Nessun caso regionale o locale ancora raccolto per questa regione.'; out.append(m); }
+      else { const ul = document.createElement('ul'); list.forEach((c: any) => { const li = document.createElement('li'); const a = document.createElement('a'); a.href = `${D.base}/casi/${c.id}/`; a.textContent = c.t; const s = document.createElement('span'); s.className = `badge e-${c.e}`; s.textContent = D.esito[c.e]; s.style.marginLeft = '.4rem'; li.append(a, document.createElement('br'), s); ul.append(li); }); out.append(ul); }
+      trend(f);
+    }
+    fetch(`${D.base}/geo/it-regioni.json`).then((r) => r.json()).then((g) => {
+      gj = g;
+      // Proiezione di Mercatore calcolata a mano e disegno piano: non dipende dall'orientamento dei poligoni.
+      const mer = (c: number[]) => [c[0] * Math.PI / 180, Math.log(Math.tan(Math.PI / 4 + (c[1] * Math.PI / 180) / 2))];
+      const walk = (a: any, f: (c: number[]) => void) => (typeof a[0] === 'number' ? f(a) : a.forEach((x: any) => walk(x, f)));
+      let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+      gj.features.forEach((f: any) => walk(f.geometry.coordinates, (c) => { const [x, y] = mer(c); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }));
+      const k = Math.min(408 / (x1 - x0), 488 / (y1 - y0)); const ox = 6 + (408 - k * (x1 - x0)) / 2, oy = 6 + (488 - k * (y1 - y0)) / 2;
+      const pt = (c: number[]) => { const [x, y] = mer(c); return [ox + (x - x0) * k, oy + (y1 - y) * k]; };
+      const path = (f: any) => { const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates; return polys.map((p: any) => p.map((r: any) => 'M' + r.map((c: number[]) => pt(c).map((v) => v.toFixed(1)).join(',')).join('L') + 'Z').join('')).join(''); };
       gj.features.forEach((f: any) => {
-        const v = val(f.properties); const el = document.createElementNS(NS, 'path'); el.setAttribute('d', path(f)!); el.setAttribute('fill', v != null ? col((v - lo) / (hi - lo || 1)) : '#cfd8e0');
-        el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', `${f.properties.nome}${v != null ? `, NEET ${v.toFixed(1)}%` : ''}`);
-        const t = document.createElementNS(NS, 'title'); t.textContent = `${f.properties.nome}${v != null ? ` · NEET ${v.toFixed(1)}%` : ''}`; el.append(t);
-        const go = () => { sel.value = f.properties.nome; show(f.properties.nome, f.properties.nuts, v); };
-        el.addEventListener('click', go); el.addEventListener('keydown', (e) => { if ((e as KeyboardEvent).key === 'Enter' || (e as KeyboardEvent).key === ' ') { e.preventDefault(); go(); } });
+        const el = document.createElementNS(NS, 'path'); el.setAttribute('d', path(f)); el.setAttribute('fill-rule', 'evenodd'); el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button');
+        el.append(document.createElementNS(NS, 'title'));
+        const go = () => show(f);
+        el.addEventListener('click', go); el.addEventListener('keydown', (e) => { const k = (e as KeyboardEvent).key; if (k === 'Enter' || k === ' ') { e.preventDefault(); go(); } });
         svg.append(el);
       });
-      gj.features.map((f: any) => f.properties).sort((a: any, b: any) => a.nome.localeCompare(b.nome)).forEach((p: any) => sel.add(new Option(p.nome, p.nome)));
-      sel.addEventListener('change', () => { const f = gj.features.find((x: any) => x.properties.nome === sel.value); if (f) show(f.properties.nome, f.properties.nuts, val(f.properties)); });
-      const bas = gj.features.find((x: any) => x.properties.nome === 'Basilicata'); sel.value = 'Basilicata'; show('Basilicata', bas.properties.nuts, val(bas.properties));
+      gj.features.map((f: any) => f.properties.nome).sort((a: string, b: string) => a.localeCompare(b, 'it')).forEach((n: string) => sel.add(new Option(n, n)));
+      sel.addEventListener('change', () => show(gj.features.find((x: any) => x.properties.nome === sel.value)));
+      selInd.addEventListener('change', paint);
+      paint(); show(gj.features.find((x: any) => x.properties.nome === 'Basilicata'));
     });
   </script>
 </Base>

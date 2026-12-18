@@ -1,0 +1,32 @@
+{
+ "titolo": "Legge nazionale sulla gioventù n. 40/2009 (Indonesia)",
+ "paese": "IDN",
+ "livello": "nazionale",
+ "temi": [
+  "partecipazione-rappresentanza"
+ ],
+ "parole_chiave": [
+  "legge sulla gioventù",
+  "organizzazioni giovanili",
+  "definizione di giovane",
+  "partecipazione"
+ ],
+ "problema": "L'Indonesia non aveva una legge specifica che definisse i giovani e ne regolasse le organizzazioni.",
+ "politica": "La Legge 40/2009 definisce giovani le persone tra 16 e 30 anni e disciplina le organizzazioni giovanili (art. 40). Nella versione finale è stato eliminato l'obbligo di riunire tutte le organizzazioni sotto un unico comitato nazionale.",
+ "ente_responsabile": "Governo e Parlamento dell'Indonesia; Ministero della Gioventù e dello Sport",
+ "anno_avvio": 2009,
+ "risultati": "Una revisione del 2013 realizzata da Pamflet con fondi UNESCO giudica la legge poco rappresentativa dei bisogni giovanili, anche per un processo di redazione poco aperto, e osserva che i criteri per le organizzazioni giovanili escludono molte iniziative contemporanee. Riconosce però che la fascia d'età chiara aiuta organizzazioni e rivendicazioni.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "La revisione indipendente del 2013 elenca sia punti di forza sia limiti; è un'analisi di una ONG finanziata da UNESCO, non una valutazione ufficiale.",
+ "fonti": [
+  {
+   "titolo": "Youth Policies in Indonesia: Activating the Role of Youth",
+   "editore": "Pamflet / UNESCO (YouthPolicy.org archivio)",
+   "url": "https://archive.youthpolicy.org/national/Indonesia_2013_Youth_Policy_Review.pdf",
+   "data_pubblicazione": "2013-05",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

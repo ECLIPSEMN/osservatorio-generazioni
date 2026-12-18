@@ -1,0 +1,42 @@
+{
+ "titolo": "Galles: Well-being of Future Generations Act e Commissario per le generazioni future",
+ "paese": "GBR",
+ "regione": "Galles",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale",
+  "partecipazione-rappresentanza"
+ ],
+ "parole_chiave": [
+  "generazioni future",
+  "benessere",
+  "legge",
+  "commissario",
+  "lungo termine"
+ ],
+ "problema": "Le decisioni pubbliche tendono a privilegiare risultati di breve periodo, scaricando costi su chi vivrà dopo. Il Galles ha voluto rendere vincolante la prospettiva di lungo termine per tutta l'amministrazione.",
+ "politica": "La legge del 2015 obbliga enti pubblici, autorità locali e aziende sanitarie a perseguire sette obiettivi di benessere e a seguire cinque modi di lavorare (lungo termine, integrazione, coinvolgimento, collaborazione, prevenzione). Il governo gallese fissa traguardi per 50 indicatori nazionali. Un Commissario per le generazioni future, insieme al revisore generale, monitora i progressi.",
+ "ente_responsabile": "Governo gallese; Future Generations Commissioner for Wales",
+ "anno_avvio": 2015,
+ "risultati": "Nel rapporto 2025, a dieci anni dalla legge, il Commissario riconosce progressi (per esempio i pasti scolastici gratuiti alle primarie e il riciclo) ma segnala povertà elevata, tagli alla prevenzione, finanziamenti a breve termine e fiducia istituzionale in calo. Il rapporto contiene 50 raccomandazioni e una richiede una revisione post-legislativa della legge.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Il Future Generations Report 2025 del Commissario descrive sia progressi sia criticità serie nell'attuazione; non esiste ancora una valutazione indipendente conclusiva.",
+ "fonti": [
+  {
+   "titolo": "Future Generations Act",
+   "editore": "Future Generations Commissioner for Wales",
+   "url": "https://www.futuregenerations.wales/about-us/future-generations-act/",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Future Generations Report 2025 - Executive Summary",
+   "editore": "Future Generations Commissioner for Wales",
+   "url": "https://futuregenerations.wales/cym/wp-content/uploads/2025/05/Future-Generations-Report-2025-Exec-Summary.pdf",
+   "data_pubblicazione": "2025",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

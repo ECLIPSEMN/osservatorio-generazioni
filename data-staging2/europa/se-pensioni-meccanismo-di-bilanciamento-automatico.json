@@ -1,0 +1,31 @@
+{
+ "titolo": "Svezia: meccanismo di bilanciamento automatico delle pensioni",
+ "paese": "SWE",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "pensioni",
+  "bilanciamento automatico",
+  "sostenibilità",
+  "contributivo"
+ ],
+ "problema": "Un sistema pensionistico a ripartizione può diventare insostenibile e costringere le generazioni future a pagare il conto di promesse non finanziate.",
+ "politica": "Nel sistema svedese di pensione di reddito (inkomstpension) scatta un bilanciamento automatico quando il rapporto tra attività e passività scende sotto 1. In quel caso saldi e pensioni sono indicizzati a un indice di bilanciamento invece che all'indice dei redditi, con l'obiettivo di mantenere fissa l'aliquota contributiva.",
+ "ente_responsabile": "Pensionsmyndigheten (Agenzia svedese delle pensioni)",
+ "risultati": "La fonte descrive il funzionamento (esempio: rapporto 0,9900 e indice dei redditi +4% danno un'indicizzazione di circa 3,66%) ma nella pagina consultata non sono riportati anni di attivazione né una valutazione.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La fonte è la descrizione tecnica del rapporto annuale dell'ente e non include valutazioni dell'equità tra generazioni.",
+ "fonti": [
+  {
+   "titolo": "Orange Report 2020 - How the national pension system works",
+   "editore": "Pensionsmyndigheten",
+   "url": "https://www.pensionsmyndigheten.se/statistik/publikationer/orange-report-2020/4-how-the-national-pension-system-works.html",
+   "data_pubblicazione": "2020",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

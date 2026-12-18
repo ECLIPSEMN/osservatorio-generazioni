@@ -1,0 +1,31 @@
+{
+ "titolo": "Svezia: congedo parentale di 480 giorni con quote riservate ai padri",
+ "paese": "SWE",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie"
+ ],
+ "parole_chiave": [
+  "congedo parentale",
+  "padri",
+  "conciliazione",
+  "indennità"
+ ],
+ "problema": "Per sostenere le scelte di avere figli serve ridurre il costo del tempo di cura e distribuirlo più equamente tra i genitori.",
+ "politica": "L'Agenzia previdenziale svedese eroga 480 giorni di indennità parentale per figlio: 390 legati al reddito e 90 a importo minimo (180 corone al giorno). Ogni genitore ha 90 giorni riservati non trasferibili; i giorni si possono usare fino ai 12 anni del figlio. Si possono usare fino a 60 giorni doppi con entrambi i genitori a casa nei primi 15 mesi.",
+ "ente_responsabile": "Försäkringskassan (Agenzia svedese delle assicurazioni sociali)",
+ "risultati": "La fonte descrive le regole attuali ma non riporta valutazioni degli effetti su natalità, occupazione femminile o ripartizione tra genitori.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La fonte consultata è la pagina ufficiale del servizio, che non contiene valutazioni.",
+ "fonti": [
+  {
+   "titolo": "Parental benefit",
+   "editore": "Försäkringskassan",
+   "url": "https://forsakringskassan.se/english/parents/when-the-child-is-born/parental-benefit",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

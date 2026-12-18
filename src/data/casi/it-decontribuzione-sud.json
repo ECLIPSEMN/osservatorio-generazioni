@@ -1,41 +1,41 @@
 {
- "titolo": "Decontribuzione Sud: sgravio contributivo per le imprese del Mezzogiorno",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "lavoro-neet",
-  "equita-intergenerazionale"
- ],
- "parole_chiave": [
-  "decontribuzione",
-  "Mezzogiorno",
-  "costo del lavoro",
-  "occupazione",
-  "sgravi"
- ],
- "problema": "Il divario occupazionale tra Sud e Centro-Nord penalizza in particolare i giovani del Mezzogiorno, spesso spinti a emigrare.",
- "politica": "Introdotta nel 2020, riduce i contributi previdenziali a carico delle imprese del Sud per i lavoratori dipendenti. Non e' una misura riservata ai giovani: il suo effetto generazionale e' indiretto, attraverso l'occupazione nel Mezzogiorno.",
- "ente_responsabile": "Governo italiano / INPS",
- "anno_avvio": 2020,
- "risultati": "Lo studio della Banca d'Italia (giugno 2026) stima che lo sgravio abbia ridotto del 5,6% il costo del lavoro nel 2020-2024 senza effetti su occupazione, salari e investimenti, ma con migliore redditivita' e liquidita' delle imprese. Un working paper INPS (2026) trova invece un aumento dei dipendenti del 10%, concentrato nei contratti a termine, senza effetti sui salari e con minore sopravvivenza per le imprese piu' piccole.",
- "esito": "risultati_misti",
- "motivazione_esito": "Due valutazioni recenti, della Banca d'Italia e dell'INPS, arrivano a conclusioni diverse sull'effetto occupazionale.",
- "fonti": [
-  {
-   "titolo": "Gli effetti di un grande sgravio contributivo su base territoriale: il caso di Decontribuzione Sud (QEF n. 1011)",
-   "editore": "Banca d'Italia",
-   "url": "https://www.bancaditalia.it/pubblicazioni/qef/2026-1011/index.html",
-   "data_pubblicazione": "2026-06-03",
-   "lingua": "it"
-  },
-  {
-   "titolo": "Chiudendo il divario territoriale: l'impatto di Decontribuzione Sud su imprese e occupazione (abstract)",
-   "editore": "INPS - VisitINPS Scholars",
-   "url": "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/attivita-ricerca/visitinps-scholars/2026/WIP_Abstract_Scrutinio.pdf",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Decontribuzione Sud: sgravio contributivo per le imprese del Mezzogiorno",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "lavoro-neet",
+    "equita-intergenerazionale"
+  ],
+  "parole_chiave": [
+    "decontribuzione",
+    "Mezzogiorno",
+    "costo del lavoro",
+    "occupazione",
+    "sgravi"
+  ],
+  "problema": "Il divario occupazionale tra Sud e Centro-Nord penalizza in particolare i giovani del Mezzogiorno, spesso spinti a emigrare.",
+  "politica": "Introdotta nel 2020, riduce i contributi previdenziali a carico delle imprese del Sud per i lavoratori dipendenti. Non è una misura riservata ai giovani: il suo effetto generazionale è indiretto, attraverso l'occupazione nel Mezzogiorno.",
+  "ente_responsabile": "Governo italiano / INPS",
+  "anno_avvio": 2020,
+  "risultati": "Lo studio della Banca d'Italia (giugno 2026) stima che lo sgravio abbia ridotto del 5,6% il costo del lavoro nel 2020-2024 senza effetti su occupazione, salari e investimenti, ma con migliore redditività e liquidità delle imprese. Un working paper INPS (2026) trova invece un aumento dei dipendenti del 10%, concentrato nei contratti a termine, senza effetti sui salari e con minore sopravvivenza per le imprese più piccole.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "Due valutazioni recenti, della Banca d'Italia e dell'INPS, arrivano a conclusioni diverse sull'effetto occupazionale.",
+  "fonti": [
+    {
+      "titolo": "Gli effetti di un grande sgravio contributivo su base territoriale: il caso di Decontribuzione Sud (QEF n. 1011)",
+      "editore": "Banca d'Italia",
+      "url": "https://www.bancaditalia.it/pubblicazioni/qef/2026-1011/index.html",
+      "data_pubblicazione": "2026-06-03",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Chiudendo il divario territoriale: l'impatto di Decontribuzione Sud su imprese e occupazione (abstract)",
+      "editore": "INPS - VisitINPS Scholars",
+      "url": "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/attivita-ricerca/visitinps-scholars/2026/WIP_Abstract_Scrutinio.pdf",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

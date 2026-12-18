@@ -1,0 +1,44 @@
+{
+ "titolo": "Programma Forsa per l'imprenditorialità (Marocco)",
+ "paese": "MAR",
+ "livello": "nazionale",
+ "temi": [
+  "imprenditoria-giovanile"
+ ],
+ "parole_chiave": [
+  "Forsa",
+  "prestiti d'onore",
+  "start-up",
+  "Marocco"
+ ],
+ "problema": "In Marocco i giovani aspiranti imprenditori faticano ad avere credito e garanzie per avviare un'attività.",
+ "politica": "Lanciato nell'aprile 2022, Forsa finanzia progetti fino a 100.000 dirham, con una sovvenzione di 10.000 dirham e un prestito d'onore a tasso zero, più due anni di accompagnamento.",
+ "ente_responsabile": "Ministero del Turismo, dell'Artigianato e dell'Economia Sociale e Solidale",
+ "anno_avvio": 2022,
+ "budget": {
+  "importo": 2500000000,
+  "valuta": "MAD",
+  "nota": "Dotazione del programma secondo il governo"
+ },
+ "risultati": "Il governo dichiara 21.160 titolari di progetto sostenuti contro i 20.000 previsti, 16.600 progetti operativi con circa 21.000 posti e 1,6 miliardi di dirham di fatturato annuo; il 64% dei progetti è in aree rurali o piccoli centri. Ecoactu riporta che circa 12.000 beneficiari erano già in fase di rimborso. Il 29 ottobre 2025 è stata annunciata la possibilità di sospendere per un anno i rimborsi dei prestiti d'onore.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le cifre sono comunicate dal governo e non risulta una valutazione indipendente nelle fonti lette.",
+ "fonti": [
+  {
+   "titolo": "Programme Forsa : lancement d'une option de report d'un an sur les remboursements des prêts d'honneur",
+   "editore": "Portale del governo marocchino (maroc.ma)",
+   "url": "https://www.maroc.ma/fr/actualites/programme-forsa-lancement-dune-option-de-report-dun-sur-les-remboursements-des-prets-dhonneur",
+   "data_pubblicazione": "2025-10-29",
+   "lingua": "fr"
+  },
+  {
+   "titolo": "Forsa : report d'1 an sur les remboursements des prêts",
+   "editore": "Ecoactu",
+   "url": "https://ecoactu.ma/forsa-report-1-an-sur-les-remboursements-des-prets/",
+   "data_pubblicazione": "2025-10-29",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

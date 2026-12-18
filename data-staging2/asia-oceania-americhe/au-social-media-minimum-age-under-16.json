@@ -1,0 +1,33 @@
+{
+ "titolo": "Età minima di 16 anni per i social media (Australia)",
+ "paese": "AUS",
+ "livello": "nazionale",
+ "temi": [
+  "benessere-salute-mentale"
+ ],
+ "parole_chiave": [
+  "social media",
+  "minori",
+  "età minima",
+  "eSafety",
+  "tutela online"
+ ],
+ "problema": "In Australia cresce la preoccupazione per gli effetti dei social media sul benessere dei minori. Fino al 2025 non esisteva un obbligo per le piattaforme di impedire l'accesso agli under 16.",
+ "politica": "Dal 10 dicembre 2025 le piattaforme coperte dalla legge devono adottare misure ragionevoli per impedire ai minori di 16 anni di avere un account. Il rispetto delle regole è monitorato dall'eSafety Commissioner.",
+ "ente_responsabile": "Governo australiano; eSafety Commissioner",
+ "anno_avvio": 2025,
+ "risultati": "Secondo i dati preliminari dell'eSafety Commissioner, diffusi dal governo il 16 gennaio 2026, le piattaforme hanno disattivato, rimosso o limitato oltre 4,7 milioni di account di under 16. Sono numeri iniziali e non dicono quanti minori abbiano davvero smesso di usare i social.",
+ "esito": "in_corso",
+ "motivazione_esito": "La fonte governativa riporta solo dati preliminari sugli account; nessuna valutazione degli effetti sul benessere dei giovani.",
+ "fonti": [
+  {
+   "titolo": "4.7 million accounts deactivated, removed or restricted",
+   "editore": "Prime Minister of Australia",
+   "url": "https://www.pm.gov.au/media/4-7-million-accounts-deactivated-removed-or-restricted",
+   "data_pubblicazione": "2026-01-16",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

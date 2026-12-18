@@ -1,0 +1,33 @@
+{
+ "titolo": "Innalzamento graduale dell'età pensionabile (Cina)",
+ "paese": "CHN",
+ "livello": "nazionale",
+ "temi": [
+  "invecchiamento-solidarieta",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "età pensionabile",
+  "pensioni",
+  "invecchiamento",
+  "lavoratori anziani"
+ ],
+ "problema": "La Cina sta invecchiando rapidamente, mentre l'età legale di pensionamento era rimasta molto bassa: 60 anni per gli uomini, 55 per le impiegate e 50 per le operaie.",
+ "politica": "Una decisione del Comitato permanente dell'Assemblea nazionale del popolo ha stabilito un aumento graduale in 15 anni a partire dal 2025: gli uomini da 60 a 63 anni, le donne impiegate da 55 a 58, le operaie da 50 a 55. Dal 2030 i contributi minimi per la pensione mensile salgono da 15 a 20 anni. È prevista anche la possibilità di anticipare o posticipare il pensionamento fino a tre anni.",
+ "ente_responsabile": "Comitato permanente dell'Assemblea nazionale del popolo (Cina)",
+ "anno_avvio": 2025,
+ "risultati": "La fonte descrive il calendario e le misure di accompagnamento (incentivi pensionistici, strategia di occupazione prioritaria, servizi di cura per anziani e bambini). Non sono disponibili valutazioni degli effetti, anche sull'occupazione giovanile.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Riforma appena avviata; la fonte descrive solo le norme, senza dati di impatto.",
+ "fonti": [
+  {
+   "titolo": "China to gradually raise retirement age",
+   "editore": "China Daily",
+   "url": "https://subsites.chinadaily.com.cn/npc/2024-09/14/c_1021899.htm",
+   "data_pubblicazione": "2024-09-14",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

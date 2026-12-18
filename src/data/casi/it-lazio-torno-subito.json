@@ -1,0 +1,36 @@
+{
+ "titolo": "Torno Subito: esperienze fuori regione per i giovani del Lazio",
+ "paese": "ITA",
+ "regione": "Lazio",
+ "livello": "regionale",
+ "temi": [
+  "istruzione-competenze",
+  "fuga-talenti-rientro",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "Torno Subito",
+  "mobilità",
+  "work experience",
+  "FSE",
+  "Lazio"
+ ],
+ "problema": "Molti giovani laziali hanno poche occasioni di formazione e lavoro qualificanti, e chi parte rischia di non rientrare.",
+ "politica": "Torno Subito finanzia, con il POR FSE Lazio 2014-2020, un percorso in due fasi: studio o lavoro fuori regione (in Italia o all'estero) e poi un tirocinio o work experience nel Lazio.",
+ "ente_responsabile": "Regione Lazio",
+ "anno_avvio": 2015,
+ "risultati": "Il rapporto di valutazione sulle edizioni 2015 e 2016 indica tassi lordi di inserimento occupazionale del 24,3% a 6 mesi e 31,0% a 18 mesi per il 2015, e 24,9% e 30,5% per il 2016. Il confronto con i non ammessi mostra per il 2016 un vantaggio di circa 11-12 punti nell'inserimento. Per il 2015 il gruppo di controllo è poco affidabile e il vantaggio svanisce a 18 mesi.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "L'abstract del valutatore (Exprin, 2022) segnala effetto positivo ma solidità diversa tra le due edizioni e vantaggio che si riduce nel tempo.",
+ "fonti": [
+  {
+   "titolo": "Valutazione dell'Avviso pubblico Torno Subito, edizioni 2015 e 2016 - Abstract",
+   "editore": "Lazio Europa (Regione Lazio)",
+   "url": "https://www.lazioeuropa.it/archivio1420/app/uploads/2022/11/Valutazione-TS-2015-2016_Abstract_ITA.pdf",
+   "data_pubblicazione": "2022-09-30",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

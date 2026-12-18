@@ -1,38 +1,45 @@
 {
- "titolo": "Cile: Gratuidad, istruzione superiore gratuita per le famiglie piu vulnerabili",
- "paese": "CHL",
- "livello": "nazionale",
- "temi": [
-  "istruzione-competenze",
-  "equita-intergenerazionale"
- ],
- "parole_chiave": [
-  "universita gratuita",
-  "tasse universitarie",
-  "famiglie vulnerabili",
-  "accesso all'istruzione"
- ],
- "problema": "Il costo dell'istruzione superiore escludeva o indebitava molti giovani delle famiglie piu povere.",
- "politica": "Dal 2016 lo Stato paga direttamente alle istituzioni aderenti la retta degli studenti idonei provenienti dalle famiglie piu vulnerabili, in modo permanente e senza debito per lo studente.",
- "ente_responsabile": "Subsecretaria de Educacion Superior, Ministerio de Educacion",
- "anno_avvio": 2016,
- "budget": {
-  "importo": 1000579000000,
-  "valuta": "CLP",
-  "nota": "Spesa eseguita nel 2019 secondo la scheda DIPRES (1.000.579 milioni di pesos)."
- },
- "risultati": "La scheda di monitoraggio DIPRES 2019 giudica adeguati criteri di targeting e selezione e bassi i costi amministrativi (0,32% della spesa), ma segnala sotto-esecuzione rispetto al bilancio finale (sotto il 90%) e indicatori che non permettono di valutare pienamente l'efficacia. Non ci sono valutazioni esterne indicate.",
- "esito": "in_corso",
- "motivazione_esito": "La scheda DIPRES (2019) rileva che l'efficacia non e pienamente valutabile; la politica e permanente e attiva.",
- "fonti": [
-  {
-   "titolo": "Ficha de seguimiento de programas sociales: Gratuidad Educacion Superior",
-   "editore": "DIPRES, Gobierno de Chile",
-   "url": "https://www.dipres.gob.cl/597/articles-206589_doc_pdf.pdf",
-   "data_pubblicazione": null,
-   "lingua": "es"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Cile: Gratuidad, istruzione superiore gratuita per le famiglie più vulnerabili",
+  "paese": "CHL",
+  "livello": "nazionale",
+  "temi": [
+    "istruzione-competenze",
+    "equita-intergenerazionale"
+  ],
+  "parole_chiave": [
+    "università gratuita",
+    "tasse universitarie",
+    "famiglie vulnerabili",
+    "accesso all'istruzione"
+  ],
+  "problema": "Il costo dell'istruzione superiore escludeva o indebitava molti giovani delle famiglie più povere.",
+  "politica": "Dal 2016 lo Stato paga direttamente alle istituzioni aderenti la retta degli studenti idonei provenienti dalle famiglie più vulnerabili, in modo permanente e senza debito per lo studente. Secondo la scheda DIPRES 2021 il beneficio spetta agli studenti dei sei deciles di reddito più bassi; le istituzioni idonee sono quelle che rispettano i requisiti della Ley 21.091 e aderiscono alla politica.",
+  "ente_responsabile": "Subsecretaría de Educación Superior, Ministerio de Educación",
+  "anno_avvio": 2016,
+  "budget": {
+    "importo": 1000579000000,
+    "valuta": "CLP",
+    "nota": "Spesa eseguita nel 2019 secondo la scheda DIPRES (1.000.579 milioni di pesos correnti). La scheda 2021 indica 1.263.515 milioni di pesos 2022 eseguiti nel 2021."
+  },
+  "risultati": "La scheda di monitoraggio DIPRES 2019 giudica adeguati criteri di targeting e selezione e bassi i costi amministrativi (0,32% della spesa), ma segnala sotto-esecuzione rispetto al bilancio finale (sotto il 90%) e indicatori che non permettono di valutare pienamente l'efficacia. Nella scheda 2021 l'esecuzione di bilancio rientra negli intervalli e gli indicatori risultano ben formulati, con 439.156 studenti beneficiari nel 2021 (403.218 nel 2020). Non ci sono valutazioni esterne indicate.",
+  "esito": "in_corso",
+  "motivazione_esito": "Le schede DIPRES (2019 e 2021) sono monitoraggi interni di performance e non valutazioni d'impatto; la politica è permanente e attiva.",
+  "fonti": [
+    {
+      "titolo": "Ficha de seguimiento de programas sociales: Gratuidad Educación Superior (2019)",
+      "editore": "DIPRES, Gobierno de Chile",
+      "url": "https://www.dipres.gob.cl/597/articles-206589_doc_pdf.pdf",
+      "data_pubblicazione": null,
+      "lingua": "es"
+    },
+    {
+      "titolo": "Monitoreo y seguimiento oferta pública 2021: Gratuidad Educación Superior",
+      "editore": "DIPRES, Gobierno de Chile",
+      "url": "https://www.dipres.gob.cl/597/articles-275807_doc_pdf.pdf",
+      "data_pubblicazione": null,
+      "lingua": "es"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

@@ -1,0 +1,31 @@
+{
+ "titolo": "Germania: Elterngeld e partecipazione dei padri",
+ "paese": "DEU",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie"
+ ],
+ "parole_chiave": [
+  "Elterngeld",
+  "congedo",
+  "padri",
+  "conciliazione"
+ ],
+ "problema": "Dopo la nascita di un figlio il reddito familiare cala e la cura ricade soprattutto sulle madri.",
+ "politica": "L'Elterngeld è una prestazione sostitutiva del reddito per i genitori che riducono il lavoro dopo la nascita, con l'opzione Elterngeld Plus per chi lavora part-time.",
+ "ente_responsabile": "Governo federale tedesco; Destatis registra i dati",
+ "risultati": "Nel 2021 hanno ricevuto Elterngeld circa 1,9 milioni di persone (472.000 uomini); la quota di uomini tra i beneficiari è passata dal 20,9% (2015) al 25,3% (2021). I padri hanno pianificato in media 3,7 mesi, le madri 14,6. Il 15,4% dei padri e il 36,9% delle madri prevedeva l'Elterngeld Plus.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La fonte è una statistica ufficiale (Destatis), non una valutazione degli effetti su natalità o parità.",
+ "fonti": [
+  {
+   "titolo": "Elterngeld 2021: Anstieg des Väteranteils setzt sich fort",
+   "editore": "Statistisches Bundesamt (Destatis)",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2022/03/PD22_141_22922.html",
+   "data_pubblicazione": "2022-03-31",
+   "lingua": "de"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

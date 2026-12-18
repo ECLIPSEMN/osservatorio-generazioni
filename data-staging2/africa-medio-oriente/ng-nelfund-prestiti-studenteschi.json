@@ -1,0 +1,33 @@
+{
+ "titolo": "NELFUND: fondo nazionale per i prestiti agli studenti (Nigeria)",
+ "paese": "NGA",
+ "livello": "nazionale",
+ "temi": [
+  "istruzione-competenze",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "prestiti agli studenti",
+  "NELFUND",
+  "università",
+  "Nigeria"
+ ],
+ "problema": "Molti studenti nigeriani faticano a pagare rette e mantenimento nell'istruzione superiore.",
+ "politica": "Il portale NELFUND per i prestiti è stato aperto il 24 maggio 2024. Il fondo paga le rette direttamente agli istituti e versa un'indennità di mantenimento agli studenti.",
+ "ente_responsabile": "Nigerian Education Loan Fund (NELFUND)",
+ "anno_avvio": 2024,
+ "risultati": "Al 23 maggio 2025 risultavano erogati circa 56,85 miliardi di naira (30,17 alle istituzioni, 26,67 agli studenti) a 298.124 studenti in 198 istituti; 607.326 studenti registrati e 562.556 richieste. Sono dati dichiarati dal fondo e riportati dalla stampa.",
+ "esito": "in_corso",
+ "motivazione_esito": "L'unica fonte letta riporta dati di erogazione del primo anno, senza valutazione d'impatto.",
+ "fonti": [
+  {
+   "titolo": "NELFUND disburses N56.85 billion loans to 298,124 students in one year",
+   "editore": "Nairametrics",
+   "url": "https://nairametrics.com/2025/05/30/nelfund-disburses-n56-85-billion-loans-to-298124-students-in-one-year",
+   "data_pubblicazione": "2025-05-30",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

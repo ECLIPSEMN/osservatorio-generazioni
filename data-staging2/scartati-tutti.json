@@ -1,0 +1,152 @@
+[
+ {
+  "area": "data-staging2/africa-medio-oriente",
+  "caso": "Kazi Mtaani (Kenya)",
+  "motivo": "Nessuna valutazione d'impatto trovata; solo programmi affini."
+ },
+ {
+  "area": "data-staging2/africa-medio-oriente",
+  "caso": "Tanzania PSSN/Sawa",
+  "motivo": "Nessuna valutazione specifica trovata."
+ },
+ {
+  "area": "data-staging2/africa-medio-oriente",
+  "caso": "Mauritius, Botswana, Namibia, Zambia, Malawi, Mozambico, Camerun, Mali, Libano, Tunisia Amal, Girinka, Agenda 2063/Youth Charter UA",
+  "motivo": "Non ricercati o fonti non verificate nel tempo disponibile; UA continentale senza ISO3 scartata."
+ },
+ {
+  "area": "data-staging2/africa-medio-oriente",
+  "caso": "Etiopia UPSNJP (ICR)",
+  "motivo": "Nessun rapporto di completamento: progetto ancora attivo; incluso solo il precedente UPSNP con scheda risultati."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "au-headspace",
+  "motivo": "Pagine della valutazione 2022 (health.gov.au) non accessibili (403/timeout); la pagina UNSW dà solo il perimetro, nessun risultato verificato."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "au-aged-care-act-2024",
+  "motivo": "Pagine ufficiali health.gov.au, servicesaustralia e agedcarequality non accessibili (403/timeout); solo sintesi di ricerca, non lette alla fonte."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "nz-wellbeing-budget-2019",
+  "motivo": "treasury.govt.nz e OECD restituiscono 403; nessuna fonte aperta e letta."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "mx-sembrando-vida",
+  "motivo": "Valutazione CONEVAL bloccata (WAF); fonte accademica letta solo come abstract (effetto negativo sulla copertura forestale in Chiapas) e rilevanza generazionale debole."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "kr-suicidio-giovanile",
+  "motivo": "Fonte letta (Korea Times 2026-05-22) riporta solo dati, nessuna politica descritta."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "cl-injuv-encuesta-juventudes",
+  "motivo": "Solo articolo di stampa regionale con numeri di incerta portata (nazionale o regionale)."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "kr-sostegno-affitto-giovani",
+  "motivo": "Solo misure locali da stampa; scheda nazionale MOLIT non verificata."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "us-988-effetto-su-suicidi-giovani",
+  "motivo": "Il dato (-11% suicidi 15-34 anni) compare solo in riassunto di ricerca di Pew, pagina 403: non incluso."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "in-pm-internship-scheme (nota)",
+  "motivo": "Incluso ma con sola fonte giornalistica (ThePrint); i PDF PIB non leggibili. Verificare con fonte PIB/MCA."
+ },
+ {
+  "area": "data-staging2/asia-oceania-americhe",
+  "caso": "cn-double-reduction (nota)",
+  "motivo": "Discrepanza: WilmerHale dice 'General Offices' del PCC e del Consiglio di Stato; mantenuta tale dicitura."
+ },
+ {
+  "area": "data-staging2/europa",
+  "caso": "EE parental benefit",
+  "motivo": "Eurofound e riigiteataja non apribili (429/pagina vuota); solo riassunti di ricerca, non verificato."
+ },
+ {
+  "area": "data-staging2/europa",
+  "caso": "HU Commissioner for Future Generations",
+  "motivo": "UN Chronicle 403, AJBH bot-check, rivista Tubinga timeout: nessuna fonte aperta."
+ },
+ {
+  "area": "data-staging2/europa",
+  "caso": "DE Wohnen für Hilfe - dettaglio 1 ora per m2",
+  "motivo": "Pagina Studierendenwerke 403; formula non verificata e non inserita."
+ },
+ {
+  "area": "data-staging2/europa",
+  "caso": "Vienna ombudsman/Humanitas WEF",
+  "motivo": "WEF 403; usata solo PBS."
+ },
+ {
+  "area": "data-staging2/europa",
+  "caso": "FR riforma pensioni - vie-publique, economie.gouv",
+  "motivo": "503/403; usata la fonte La finance pour tous."
+ },
+ {
+  "area": "data-staging2/europa",
+  "caso": "Svezia / Finlandia / Danimarca temi altri (Lukiolaisten, Pueblos Vivos, ESPOIR, Gen Gerechtigkeit)",
+  "motivo": "Non ricercati/verificati in questa tornata."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Molise - Reddito di residenza attiva (700 euro/mese)",
+  "motivo": "Solo fonti giornalistiche con dati discordanti (budget 977.000 vs 1 milione, comuni 100-107); nessuna fonte ufficiale Regione Molise letta, né esiti. 'Molise Rinasce' non trovato."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Umbria - Bando prima casa under 40 (2,5 milioni)",
+  "motivo": "Unica fonte (La Nazione) in conflitto con edilizia.com, che lo descrive come stanziamento ancora in iter; testo ufficiale Ater Umbria non reperito."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Liguria - Bonus affitto entroterra (L.R. 6/2025)",
+  "motivo": "Fonti secondarie (ticonsiglio, camera di commercio con 403); riguarda imprese, non giovani; base normativa non verificata."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Valle d'Aosta - Mutui agevolati prima casa under 35 (Finaosta)",
+  "motivo": "Solo QuiFinanza; tasso 0,5% e soglie non confermati da fonte ufficiale."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Veneto - contributi prima casa/montagna per giovani",
+  "motivo": "Nessuna misura regionale per giovani trovata (FAQ regionale: nessun contributo; Fondo montagna L.R. 3/2026 non descrive aiuti individuali)."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Ollolai (Sardegna) - case a 1 euro",
+  "motivo": "Fonti solo giornalistiche con numeri incoerenti su vendite; scheda accademica senza risultati."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Marche - proposta di legge prima casa aree interne (pdl 104/11)",
+  "motivo": "Solo proposta del 2022, non verificato se approvata."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Campania - Resto al Sud / Garanzia Giovani Campania",
+  "motivo": "Resto al Sud già presente; non trovata fonte specifica regionale con valutazione."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "UPB focus asili nido 2025",
+  "motivo": "URL restituisce 403; usate solo le analisi OCPI."
+ },
+ {
+  "area": "data-staging2/italia",
+  "caso": "Abruzzo - esiti L.R. 32/2021 (numero beneficiari)",
+  "motivo": "Nessun dato di esito trovato; inserito il caso senza risultati."
+ }
+]

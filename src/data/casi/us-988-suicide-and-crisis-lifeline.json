@@ -1,0 +1,32 @@
+{
+ "titolo": "988 Suicide and Crisis Lifeline (USA)",
+ "paese": "USA",
+ "livello": "nazionale",
+ "temi": [
+  "benessere-salute-mentale"
+ ],
+ "parole_chiave": [
+  "linea di crisi",
+  "suicidio",
+  "salute mentale",
+  "numero unico 988"
+ ],
+ "problema": "Negli Stati Uniti chi vive una crisi di salute mentale o pensa al suicidio aveva a disposizione un numero lungo, difficile da ricordare.",
+ "politica": "Da luglio 2022 il numero a tre cifre 988 collega chiamate, messaggi e chat a una rete di centri di crisi locali, con centri di appoggio nazionali se il centro locale non risponde in tempo. Il programma è guidato dalla SAMHSA.",
+ "ente_responsabile": "SAMHSA (Dipartimento della Salute e dei Servizi Umani, USA)",
+ "anno_avvio": 2022,
+ "risultati": "Il rapporto GAO di luglio 2026 conta circa 19,1 milioni di contatti tra luglio 2022 e settembre 2025, con volumi quasi raddoppiati (+90%) e una quota di chiamate con risposta salita da circa 83% a circa 90%. Gli Stati intervistati segnalano difficoltà di reclutamento e di finanziamento. Il rapporto non analizza esiti specifici per i giovani.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Il GAO documenta crescita dell'uso e miglioramento dei tassi di risposta, ma anche problemi di personale e finanziamenti.",
+ "fonti": [
+  {
+   "titolo": "988 Lifeline (GAO-26-108114)",
+   "editore": "U.S. Government Accountability Office",
+   "url": "https://files.gao.gov/reports/GAO-26-108114/index.html",
+   "data_pubblicazione": "2026-07",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

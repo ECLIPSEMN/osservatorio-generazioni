@@ -1,0 +1,33 @@
+{
+ "titolo": "Assicurazione sociale per la non autosufficienza, Long-Term Care Insurance (Giappone)",
+ "paese": "JPN",
+ "livello": "nazionale",
+ "temi": [
+  "invecchiamento-solidarieta",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "assistenza agli anziani",
+  "assicurazione sociale",
+  "non autosufficienza",
+  "contributi 40-64 anni"
+ ],
+ "problema": "In Giappone la cura degli anziani ricadeva sempre più sulle famiglie, mentre diminuiva il numero di nuclei multigenerazionali e cresceva quello di anziani che vivono soli.",
+ "politica": "La legge approvata nel 1997 è entrata in vigore nell'aprile 2000. L'assicurazione è obbligatoria per chi ha almeno 65 anni e per chi ha 40-64 anni (questi ultimi accedono ai servizi solo per disabilità legate all'età). È gestita dai comuni. Il costo è coperto per metà dai premi e per metà dalle imposte generali; l'utente paga il 10% di ogni servizio. Chi ha meno di 40 anni non paga premi.",
+ "ente_responsabile": "Governo giapponese e comuni (assicuratori)",
+ "anno_avvio": 2000,
+ "risultati": "Secondo lo studio RIETI, i costi, compresi i ticket, sono passati da 4,0 trilioni di yen nell'anno fiscale 2000 a 8,4 trilioni nel 2011 e le proiezioni ufficiali indicano un forte aumento fino al 2025. Lo studio mette in discussione le ipotesi di quelle proiezioni e discute possibili riforme.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Lo studio RIETI documenta l'ampia diffusione dei servizi ma anche la pressione crescente sui costi.",
+ "fonti": [
+  {
+   "titolo": "The Future of Long-term Care in Japan (RIETI Discussion Paper 13-E-064)",
+   "editore": "Research Institute of Economy, Trade and Industry (RIETI)",
+   "url": "https://www.rieti.go.jp/jp/publications/dp/13e064.pdf",
+   "data_pubblicazione": "2013-07",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

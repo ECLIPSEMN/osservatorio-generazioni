@@ -1,0 +1,39 @@
+{
+ "titolo": "Isolamento sociale giovanile (hikikomori): indagini e centri di sostegno (Giappone)",
+ "paese": "JPN",
+ "livello": "nazionale",
+ "temi": [
+  "benessere-salute-mentale"
+ ],
+ "parole_chiave": [
+  "hikikomori",
+  "isolamento sociale",
+  "salute mentale",
+  "centri di sostegno"
+ ],
+ "problema": "In Giappone molte persone si ritirano dalla vita sociale per mesi o anni. Fino a pochi anni fa le stime riguardavano soprattutto i giovani, poi l'attenzione si è estesa agli adulti.",
+ "politica": "Il Ministero della Salute ha lanciato nel 2018 un progetto di sostegno con 85 centri regionali e iniziative di sostegno tra pari, e nel gennaio 2022 il sito Hikikomori VOICE STATION. L'Ufficio di gabinetto conduce indagini nazionali per misurare il fenomeno.",
+ "ente_responsabile": "Ministero della Salute, del Lavoro e del Welfare; Cabinet Office (Giappone)",
+ "anno_avvio": 2018,
+ "risultati": "L'indagine del Cabinet Office diffusa il 31 marzo 2023 stima circa 1,46 milioni di persone tra 15 e 64 anni in condizione di hikikomori, circa il 2% di quella fascia. Il governo avverte che i dati non sono confrontabili con le stime precedenti (514.000 tra 15 e 39 anni nel 2016 e 613.000 tra 40 e 64 nel 2019), per via di criteri diversi. Le fonti non riportano valutazioni dell'efficacia dei centri di sostegno.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le fonti misurano il fenomeno ma non valutano l'efficacia delle politiche di sostegno.",
+ "fonti": [
+  {
+   "titolo": "2% of Japanese Labour Force Could be 'Modern-day Recluses': Government Survey",
+   "editore": "Asia Pacific Foundation of Canada",
+   "url": "https://www.asiapacific.ca/publication/2-percent-japanese-labour-force-modern-day-recluses",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Survey Findings Suggest Japan Has More Than 1 Million Hikikomori",
+   "editore": "Nippon.com",
+   "url": "https://www.nippon.com/en/japan-data/h00463/survey-findings-suggest-japan-has-more-than-1-million-hikikomori.html",
+   "data_pubblicazione": "2019-06",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

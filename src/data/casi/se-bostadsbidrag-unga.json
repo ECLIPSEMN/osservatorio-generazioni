@@ -13,14 +13,14 @@
   "sovraffollamento"
  ],
  "problema": "I giovani con redditi bassi hanno difficoltà a pagare l'affitto; il sussidio serve anche a sostenere nuclei con figli, e i due obiettivi possono entrare in conflitto.",
- "politica": "Il bostadsbidrag è una prestazione assicurativa soggetta a verifica dei redditi a cui hanno accesso nuclei con figli e persone di 18-28 anni senza figli (fino ai 29 anni nel 2017). Ha un duplice scopo, politica familiare e politica abitativa.",
+ "politica": "Il bostadsbidrag è una prestazione soggetta a verifica dei redditi a cui hanno accesso nuclei con figli e persone di 18-28 anni senza figli. Ha un duplice scopo, politica familiare e politica abitativa.",
  "ente_responsabile": "Governo svedese",
  "budget": {
   "importo": 4700000000,
   "valuta": "SEK",
   "nota": "Erogazioni a oltre 190.000 nuclei nel 2022, per la prestazione nel suo complesso e non solo per i giovani."
  },
- "risultati": "L'audit del 2024 (Riksrevisionen) rileva che il sovraffollamento è aumentato tra i beneficiari e che l'efficacia sull'obiettivo abitativo è in calo, mentre l'obiettivo di politica familiare è migliorato; raccomanda di rivedere il disegno della misura. L'audit del 2017 sui giovani senza figli ha rilevato che chi perde il sussidio a 29 anni aumenta in media il reddito da lavoro, suggerendo un modesto effetto negativo sull'offerta di lavoro; circa un terzo riceve il sussidio per un solo anno.",
+ "risultati": "L'audit del 2024 (Riksrevisionen) rileva che il sovraffollamento è aumentato tra i beneficiari e che l'efficacia sull'obiettivo abitativo è in calo, mentre l'obiettivo di politica familiare è migliorato; raccomanda di rivedere il disegno della misura. L'audit del 2017 sui giovani senza figli ha rilevato che chi perde il sussidio a 29 anni aumenta il reddito da lavoro più dei nuclei con figli che lo mantengono, il che indica un modesto effetto negativo sull'offerta di lavoro; circa un terzo riceve il sussidio per un solo anno.",
  "esito": "risultati_misti",
  "motivazione_esito": "Gli audit della Corte dei conti svedese (2017 e 2024) trovano effetti contrastanti: ottimi sul versante familiare, in calo su quello abitativo; i risultati del 2024 non sono specifici per i giovani.",
  "fonti": [

@@ -6,7 +6,7 @@ export interface Slim { id: string; t: string; p: string; e: string; l: string; 
 export interface Ind { id: string; nome: string; unita: string; anno: string; valori: Record<string, number> }
 export interface GlobeOpts {
   el: HTMLElement; casi: Slim[]; names: Record<string, string>; num2iso: Record<string, string>;
-  indicators: Ind[]; base: string; wheelNeedsCtrl?: boolean; initialMode?: string;
+  indicators: Ind[]; base: string; wheelNeedsCtrl?: boolean; fill?: boolean; initialMode?: string;
   esitoLabel: Record<string, string>; esitoColor: Record<string, string>;
 }
 type Mode = 'casi' | 'esito' | string; // string = id indicatore
@@ -127,9 +127,10 @@ export function createGlobe(o: GlobeOpts) {
 
   // ---- disegno
   function size() {
-    W = Math.min(wrap.clientWidth || 600, 900);
     const dpr = Math.min(devicePixelRatio || 1, 2);
-    const H = Math.round(Math.min(W, (innerHeight || 800) * 0.9));
+    let H: number;
+    if (o.fill && wrap.clientHeight > 200) { W = wrap.clientWidth || 600; H = wrap.clientHeight; }
+    else { W = Math.min(wrap.clientWidth || 600, 900); H = Math.round(Math.min(W, (innerHeight || 800) * 0.9)); }
     canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
     canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);

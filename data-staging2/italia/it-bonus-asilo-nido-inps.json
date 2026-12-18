@@ -1,0 +1,33 @@
+{
+ "titolo": "Bonus asilo nido INPS: contributo alle rette per i bambini fino a 3 anni",
+ "paese": "ITA",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "bonus nido",
+  "rette",
+  "conciliazione",
+  "ISEE",
+  "INPS"
+ ],
+ "problema": "Le rette dei nidi pesano sulle famiglie giovani e frenano la conciliazione tra lavoro e cura dei figli.",
+ "politica": "L'INPS rimborsa in parte o in tutto la retta del nido. Per i nati dal 2024 il contributo arriva a 3.600 euro l'anno con ISEE fino a 40.000 euro e a 1.500 euro negli altri casi. Per i nati fino al 2023 gli importi variano per fascia ISEE da 1.500 a 3.000 euro.",
+ "ente_responsabile": "INPS",
+ "risultati": "Nel 2025 hanno ricevuto il bonus 530.197 minori, con un importo medio mensile di 217 euro e circa 6,7 mensilità. I dati INPS di luglio 2026 sono provvisori e descrivono l'erogazione, non gli effetti su natalità o occupazione delle madri.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Il focus INPS fornisce statistiche sui beneficiari; non contiene una valutazione d'impatto.",
+ "fonti": [
+  {
+   "titolo": "Sostegni alla genitorialità nel 2025: focus su bonus asilo nido, bonus nuovi nati e bonus mamma",
+   "editore": "INPS",
+   "url": "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Focus_genitorialit%C3%A0_2025.pdf",
+   "data_pubblicazione": "2026-07",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

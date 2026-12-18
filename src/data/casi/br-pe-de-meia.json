@@ -1,38 +1,45 @@
 {
- "titolo": "Brasile: Pé-de-Meia, incentivo finanziario per restare a scuola",
- "paese": "BRA",
- "livello": "nazionale",
- "temi": [
-  "istruzione-competenze",
-  "equita-intergenerazionale"
- ],
- "parole_chiave": [
-  "abbandono scolastico",
-  "incentivo finanziario",
-  "scuola secondaria",
-  "Bolsa Familia"
- ],
- "problema": "Molti studenti di famiglie povere abbandonano la scuola secondaria prima del diploma, con effetti duraturi su opportunita e mobilita sociale.",
- "politica": "Istituito dalla Legge 14.818/2024, e un risparmio incentivato per gli studenti delle scuole secondarie pubbliche: bonus per iscrizione, frequenza minima dell'80%, partecipazione all'Enem e conclusione di ogni anno, con un totale possibile fino a 9.200 reais per studente. I pagamenti dipendono dalle risorse del fondo Fipem.",
- "ente_responsabile": "Ministerio da Educacao (MEC)",
- "anno_avvio": 2024,
- "budget": {
-  "importo": 12000000000,
-  "valuta": "BRL",
-  "nota": "Apporto della Federazione al fondo Fipem: 6 miliardi nel 2023 e 6 miliardi nel 2024."
- },
- "risultati": "Secondo Agência Gov (ottobre 2024) il programma raggiungeva 3,9 milioni di studenti. Le fonti lette descrivono struttura e finanziamento ma non riportano una valutazione d'impatto sull'abbandono scolastico.",
- "esito": "in_corso",
- "motivazione_esito": "Politica attiva e su larga scala secondo Agência Gov; nelle fonti consultate non esiste ancora una valutazione degli effetti sulla permanenza scolastica.",
- "fonti": [
-  {
-   "titolo": "Saiba como o Pe-de-Meia e financiado",
-   "editore": "Agencia Gov (EBC)",
-   "url": "https://agenciagov.ebc.com.br/noticias/202410/saiba-como-o-pe-de-meia-e-financiado",
-   "data_pubblicazione": null,
-   "lingua": "pt"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Brasile: Pé-de-Meia, incentivo finanziario per restare a scuola",
+  "paese": "BRA",
+  "livello": "nazionale",
+  "temi": [
+    "istruzione-competenze",
+    "equita-intergenerazionale"
+  ],
+  "parole_chiave": [
+    "abbandono scolastico",
+    "incentivo finanziario",
+    "scuola secondaria",
+    "Bolsa Familia"
+  ],
+  "problema": "Molti studenti di famiglie povere abbandonano la scuola secondaria prima del diploma, con effetti duraturi su opportunità e mobilità sociale.",
+  "politica": "Istituito dalla Legge 14.818/2024, è un risparmio incentivato per gli studenti delle scuole secondarie pubbliche: bonus per iscrizione, frequenza minima dell'80%, partecipazione all'Enem e conclusione di ogni anno, con un totale possibile fino a 9.200 reais per studente. I pagamenti dipendono dalle risorse del fondo Fipem.",
+  "ente_responsabile": "Ministério da Educação (MEC)",
+  "anno_avvio": 2024,
+  "budget": {
+    "importo": 12000000000,
+    "valuta": "BRL",
+    "nota": "Apporto della Federazione al fondo Fipem: 6 miliardi nel 2023 e 6 miliardi nel 2024."
+  },
+  "risultati": "Secondo Agência Gov (ottobre 2024) il programma raggiungeva 3,9 milioni di studenti. Un articolo di aprile 2026 che riporta dati del MEC parla di 5,6 milioni di beneficiari dall'avvio e di un abbandono nelle scuole secondarie sceso dal 6,4% (2022) al 3,6% (2024); la fonte non indica metodologia né gruppo di confronto, quindi il calo non è dimostrato come effetto causale del programma.",
+  "esito": "in_corso",
+  "motivazione_esito": "Programma attivo e su larga scala; i soli dati sull'abbandono sono comunicati dallo stesso MEC senza metodologia, quindi non costituiscono una valutazione d'impatto indipendente.",
+  "fonti": [
+    {
+      "titolo": "Saiba como o Pé-de-Meia é financiado",
+      "editore": "Agência Gov (EBC), via MEC",
+      "url": "https://agenciagov.ebc.com.br/noticias/202410/saiba-como-o-pe-de-meia-e-financiado",
+      "data_pubblicazione": "2024-10-18",
+      "lingua": "pt"
+    },
+    {
+      "titolo": "Dois anos de Pé-de-Meia: abandono escolar cai",
+      "editore": "Agência Gov (EBC), via MEC",
+      "url": "https://agenciagov.ebc.com.br/noticias/202604/dois-anos-de-pe-de-meia-abandono-escolar-cai",
+      "data_pubblicazione": "2026-04-01",
+      "lingua": "pt"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

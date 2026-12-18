@@ -1,0 +1,80 @@
+# Revisione casi a-i (2026-12-18)
+Accenti corretti in tutti i file (e' -> è, piu' -> più, ecc.). Dettagli per caso:
+
+- ae-national-youth-agenda-2031: verificato, nessuna modifica.
+- at-ausbildung-bis-18: verificato, nessuna modifica.
+- au-deposito-5-per-cento-prima-casa: tolto "rinominato 5% Deposit Scheme" (non sostenuto); tetto 1,5 mln riferito a NSW come da fonte.
+- au-intergenerational-report-2023: tolte affermazioni non sostenute (cadenza quinquennale, finalità).
+- au-taglio-debito-studentesco-help: tolto "tema centrale della campagna 2025" (non in fonte).
+- be-service-citoyen-wallonie: verificato, nessuna modifica.
+- bg-garanzia-giovani-rafforzata: tolto "accordo quadro 2023" non presente in fonte.
+- br-lei-da-aprendizagem-jovem-aprendiz: aggiunta Lei 10.097/2000; attribuzioni 14-24 anni e sette addetti al MTE (la legge 2000 dice 14-18).
+- br-pe-de-meia: aggiunta fonte Agência Gov (dati MEC); esito resta in_corso.
+- ca-canada-summer-jobs: testo allineato al rapporto tecnico ESDC; riformulata motivazione.
+- ca-first-home-savings-account: tolti "1 aprile 2023", "71 anni" e anno_avvio (non confermati).
+- ca-youth-employment-and-skills-strategy: tolta "approvata a dicembre 2024"; aggiunte 2 fonti ESDC.
+- ch-apprendistato-duale: aggiunta guida SERI/SEFRI; politica riscritta sul riparto di compiti.
+- cl-gratuidad-educacion-superior: aggiunta scheda DIPRES 2021; precisato che sono monitoraggi, non valutazioni d'impatto.
+- cn-disoccupazione-giovanile: aggiunta fonte JILPT; politica corretta su Jamestown.
+- cn-sussidio-nazionale-cura-infanzia: aggiunto China Daily (Henan gov); ente e politica aggiornati.
+- co-jovenes-en-accion: aggiunto paper AEJ 2011; corretti numeri iscrizione univ. e effetti di lungo periodo ("circa +12%"). Dubbio su anno_avvio (2002 vs 2005).
+- cr-empleate: aggiunto comunicato MTSS maggio 2025; politica e risultati integrati.
+- cy-garanzia-giovani-rafforzata: aggiunta fonte Commissione sull'Early Warning System (conferma parziale).
+- de-mehrgenerationenhaeuser: verificato, nessuna modifica.
+- ee-noortegarantii: aggiunta valutazione Praxis; esito da non_ancora_valutato a risultati_misti.
+- eg-eye-forsa: verificato, nessuna modifica.
+- es-bono-alquiler-joven: riformulata la richiesta del CJE.
+- es-plan-130-medidas-reto-demografico: tolto "circa il 10% del Piano di ripresa".
+- eu-child-guarantee: aggiunta pagina DG EMPL; PDF riletto, numeri confermati.
+- eu-corpo-europeo-solidarieta: nessuna seconda fonte indipendente trovata; dati riverificati.
+- eu-discovereu: aggiunta nota Commissione al Consiglio 2019; dati sondaggi indicati come auto-dichiarati.
+- eu-fondi-coesione-occupazione-giovanile-corte-conti-2026: aggiunta nota Consiglio UE; dettagli sui contratti sussidiati precisati.
+- eu-garanzia-giovani-yei-corte-conti-2017: aggiunta pagina YEI della Commissione; elencati i 7 Paesi; budget iniziale precisato.
+- eu-harnessing-talent-platform: rimosso anno_avvio 2023 (non sostenuto).
+- fi-ohjaamo: verificato, nessuna modifica.
+- fr-contrat-engagement-jeune: corretta durata (fino a 12 mesi, non sei); aggiunta scheda DREES 2025.
+- fr-service-national-universel: aggiunta Cour des comptes 2024; corretto il 46% (genitori impegnati in attività associative), 850.000, costo 2022.
+- gb-help-to-buy: corretto il 54% e il +2% prezzi; aggiunte statistiche GOV.UK.
+- gb-kickstart: verificato, nessuna modifica.
+- gb-lifetime-isa: riformulato "25% di addebito" in perdita effettiva 6,25%; aggiunta pagina GOV.UK.
+- gb-triple-lock: verificato, nessuna modifica.
+- gh-youth-employment-agency: aggiunto studio PEP; risultati integrati.
+- gr-garanzia-giovani-rafforzata: verificato, nessuna modifica.
+- gr-rebrain-greece-incentivo-fiscale: corretta attribuzione del 33% e 84% (fonti diverse).
+- hk-youth-development-blueprint: problema ammorbidito, temi e parole chiave ridotti a quanto sostenuto.
+- hr-garanzia-giovani-rafforzata: verificato, nessuna modifica.
+- hr-pacchetto-demografico-2025: aggiunta fonte Sabor; corretti "2025" e "22.500 posti nell'educazione prescolare".
+- hr-sussidio-prima-casa-giovani: verificato, nessuna modifica.
+- hu-garanzia-giovani-rafforzata: aggiunta Youthwiki; frase sul piano Youth Guarantee Plus 2023.
+- hu-politiche-natalita: aggiunto KSH (77.511 nati 2024).
+- id-kartu-prakerja: verificato, nessuna modifica.
+- ie-connected-hubs: aggiunta pagina WDC (oltre 400 hub); indentazione sistemata.
+- in-agnipath-reclutamento-militare: rimosso "senza pensione" (non in fonti).
+- in-startup-india: aggiunto anno_avvio 2016 (Drishti IAS).
+- is-planet-youth: dati corretti 1998-2007; aggiunto Sigfusdottir 2010 (indipendenza parziale).
+- it-basilicata-basilaureati: aggiunti comunicato Regione e AGR Basilicata; seconda finestra 2026.
+- it-basilicata-basilstep: aggiunta pagina Eni Basilicata (fonte non ufficiale); avviso completo non reperito.
+- it-basilicata-montagna-materana-snai: verificato, nessuna modifica.
+- it-carta-giovani-nazionale: rimosso "gratuito" (non in fonte).
+- it-decontribuzione-sud: verificato, nessuna modifica.
+- it-emilia-romagna-cooperative-di-comunita: verificato, nessuna modifica.
+- it-fondo-garanzia-prima-casa: aggiunta pagina Consap; categorie ampliate; proroga 2029 non inserita (ddl non approvato).
+- it-fvg-talenti-fvg: verificato, nessuna modifica.
+- it-garanzia-giovani: verificato (PDF ANPAL riletto), nessuna modifica.
+- it-lombardia-zeroneet: tolto dato Polis non verificato; aggiunta fonte Intesa Sanpaolo; motivazione riscritta.
+- it-matera-2019-capitale-cultura: corretto "Samà".
+- it-piano-borghi-pnrr: verificato, nessuna modifica.
+- it-pnrr-aree-interne: fonte primaria ora la relazione Corte dei conti; riscritti titolo, problema, budget, risultati; esito da in_difficolta a risultati_misti.
+- it-puglia-principi-attivi-2012: verificato, nessuna modifica.
+- it-regime-impatriati: verificato, nessuna modifica.
+- it-resto-al-sud-2-0: sostituita Wikipedia con lavoro.gov.it.
+- it-resto-al-sud: anno_avvio 2017 -> 2018; politica sfoltita; tolta Wikipedia.
+- it-sardegna-assegno-natalita-piccoli-comuni: aggiunti atti regionali (det. 1197/2025, DGR 30/52); budget 7.098.600 euro.
+- it-sardegna-bonus-rientro-under-40: aggiunte fonti Open e Unione Sarda; discrepanza sui criteri di priorità riportata; fonte ufficiale non trovata.
+- it-sardegna-contributi-prima-casa-imprese-piccoli-comuni: verificato, nessuna modifica.
+- it-sardegna-master-and-back-2022: aggiunto avviso ASPAL; precisazioni su fasce e dotazioni.
+- it-servizio-civile-universale: aggiunto report 2024 e Regione Piemonte; tolto "un anno" (8-12 mesi); data fonte 2025.
+- it-sicilia-contratti-ricerca-giovani: aggiunte schede ufficiali Avviso 31/2026 e DDG 1651; budget 8.346.374,72 euro per 76 contratti.
+- it-sicilia-incentivo-south-working: aggiunto avviso Irfis; budget 18 mln primo anno.
+- it-snai-aree-interne: verificato; dubbio: "2 milioni di abitanti" da Wikipedia (relazioni ufficiali: ~1,9 mln).
+- it-trentino-piani-giovani-di-zona: rimosso anno_avvio 2006 (dedotto).

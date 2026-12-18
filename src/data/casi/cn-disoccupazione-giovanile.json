@@ -1,34 +1,41 @@
 {
- "titolo": "Cina: disoccupazione giovanile, nuova statistica e piani di formazione",
- "paese": "CHN",
- "livello": "nazionale",
- "temi": [
-  "lavoro-neet",
-  "istruzione-competenze",
-  "benessere-salute-mentale"
- ],
- "parole_chiave": [
-  "disoccupazione giovanile",
-  "laureati",
-  "tang ping",
-  "formazione professionale"
- ],
- "problema": "Ogni anno circa 12,2 milioni di laureati (2025) entrano in un mercato con meno posti qualificati. Il tasso per i 16-24 anni, esclusi gli studenti, era al 16,9% a marzo 2026.",
- "politica": "Dopo il picco del 21,3% a giugno 2023 l'ufficio statistico ha sospeso i dati e li ha ripresi nel gennaio 2024 escludendo gli studenti. Il governo ha lanciato tirocini e formazione per i laureati 2026, l'iniziativa 'Million Youth Skills Training' (aprile 2026) e un'azione per le competenze nel piano occupazione del 15° piano quinquennale. Il Piano 2026-2030 non fissa un obiettivo specifico per i giovani.",
- "ente_responsabile": "Ministero delle Risorse umane e della Sicurezza sociale; Consiglio di Stato; Ufficio nazionale di statistica",
- "anno_avvio": 2024,
- "risultati": "Secondo l'analisi di Jamestown Foundation, le misure sull'offerta di formazione non hanno ridotto in modo misurabile la disoccupazione dei laureati; la formazione professionale sussidiata ha raggiunto oltre 11 milioni di persone nel 2025. Lo stesso articolo ricorda che nell'aprile 2026 un'autorità di sicurezza ha attribuito il fenomeno 'lying flat' a una campagna straniera, mentre l'autore ne indica cause strutturali interne.",
- "esito": "in_difficolta",
- "motivazione_esito": "L'analisi di Jamestown (giugno 2026) segnala tasso in risalita e assenza di effetto misurabile delle misure; è una valutazione di un think tank, non ufficiale.",
- "fonti": [
-  {
-   "titolo": "Youth Unemployment Resists Easy Fixes",
-   "editore": "The Jamestown Foundation (China Brief)",
-   "url": "https://jamestown.org/youth-unemployment-resists-easy-fixes/",
-   "data_pubblicazione": "2026-06-22",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Cina: disoccupazione giovanile, nuova statistica e piani di formazione",
+  "paese": "CHN",
+  "livello": "nazionale",
+  "temi": [
+    "lavoro-neet",
+    "istruzione-competenze",
+    "benessere-salute-mentale"
+  ],
+  "parole_chiave": [
+    "disoccupazione giovanile",
+    "laureati",
+    "tang ping",
+    "formazione professionale"
+  ],
+  "problema": "Ogni anno oltre 10 milioni di laureati (circa 12,2 milioni nel 2025, 12,7 milioni previsti nel 2026) entrano nel mercato del lavoro, e l'aspettativa dei giovani più istruiti non trova corrispondenza nell'offerta di posti. Il tasso per i 16-24 anni, esclusi gli studenti, era al 16,9% a marzo 2026 e nel 2025 ha avuto una media del 16,65%.",
+  "politica": "Dopo il picco del 21,3% a giugno 2023 l'ufficio statistico ha sospeso i dati e li ha ripresi nel gennaio 2024 escludendo gli studenti. Tra le misure: un avviso di febbraio 2026 per formazione e tirocini ai laureati 2026 disoccupati, l'iniziativa 'Million Youth Skills Training' del ministero delle Risorse umane (28 aprile 2026) e una 'Million Youth Employment Skills Improvement Action' prevista dal piano per l'occupazione del 15° piano quinquennale. Il piano 2026-2030 fissa un obiettivo di disoccupazione urbana sotto il 5,5% ma nessuno specifico per i giovani.",
+  "ente_responsabile": "Ministero delle Risorse umane e della Sicurezza sociale; Consiglio di Stato; Ufficio nazionale di statistica",
+  "anno_avvio": 2024,
+  "risultati": "Secondo l'analisi di Jamestown Foundation, le misure sull'offerta di formazione non hanno ridotto in modo dimostrabile la disoccupazione dei laureati; la formazione professionale sussidiata ha raggiunto oltre 11 milioni di persone nel 2025. Uno studio del JILPT conferma il dato 2025 (media del 16,65%, circa 3,2 volte il tasso urbano complessivo) e descrive i programmi di formazione per i laureati senza valutarne l'efficacia. Jamestown ricorda anche che nell'aprile 2026 il ministero della Sicurezza di Stato ha attribuito il fenomeno 'lying flat' a una campagna straniera, mentre l'autore ne indica cause strutturali interne.",
+  "esito": "in_difficolta",
+  "motivazione_esito": "L'analisi di Jamestown (giugno 2026) segnala tasso in risalita e assenza di effetto dimostrabile delle misure; è una valutazione di un think tank, non ufficiale, e lo studio JILPT non contraddice il quadro.",
+  "fonti": [
+    {
+      "titolo": "Youth Unemployment Resists Easy Fixes",
+      "editore": "The Jamestown Foundation (China Brief)",
+      "url": "https://jamestown.org/youth-unemployment-resists-easy-fixes/",
+      "data_pubblicazione": "2026-06-22",
+      "lingua": "en"
+    },
+    {
+      "titolo": "Youth Employment in China: Current Status, Policy System, and Optimization Paths",
+      "editore": "Japan Institute for Labour Policy and Training (Japan Labor Issues, vol. 10, n. 60)",
+      "url": "https://www.jil.go.jp/english/jli/documents/2026/060-03.pdf",
+      "data_pubblicazione": "2026",
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

@@ -1,0 +1,40 @@
+{
+ "titolo": "Credito d'imposta per figli ampliato (2021)",
+ "paese": "USA",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "credito d'imposta",
+  "povertà minorile",
+  "famiglie con figli",
+  "trasferimenti"
+ ],
+ "problema": "Negli Stati Uniti molte famiglie a basso reddito non ricevevano l'intero credito d'imposta per figli perché non abbastanza ricche da avere imposte da detrarre. La povertà minorile restava elevata rispetto ad altri Paesi ricchi.",
+ "politica": "L'American Rescue Plan Act ha reso il credito pienamente rimborsabile per il 2021 e ne ha alzato l'importo massimo da 2.000 a 3.600 dollari per i bambini sotto i 6 anni e a 3.000 dollari per quelli tra 6 e 17 anni.",
+ "ente_responsabile": "Governo federale USA (Congresso, Internal Revenue Service)",
+ "anno_avvio": 2021,
+ "risultati": "Il Census Bureau stima che nel 2021 il credito abbia portato fuori dalla povertà 5,3 milioni di persone, tra cui 2,9 milioni di bambini, e che l'ampliamento ne spieghi 2,1 milioni. La povertà minorile misurata con la SPM è scesa dal 9,7% al 5,2%, il minimo storico. Con la scadenza delle misure pandemiche nel 2022 il numero di bambini poveri secondo la SPM è cresciuto di oltre 5 milioni.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "Il Census Bureau attribuisce al credito ampliato il calo della povertà minorile nel 2021 e la risalita del 2022 alla fine delle misure; la misura però è stata temporanea.",
+ "fonti": [
+  {
+   "titolo": "Expansions to Child Tax Credit Contributed to 46% Decline in Child Poverty Since 2020",
+   "editore": "U.S. Census Bureau",
+   "url": "https://www.census.gov/library/stories/2022/09/record-drop-in-child-poverty.html",
+   "data_pubblicazione": "2022-09",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Poverty Measure That Includes Government Assistance Increased to 12.4% in 2022, When Pandemic Relief Ended",
+   "editore": "U.S. Census Bureau",
+   "url": "https://www.census.gov/library/stories/2023/09/supplemental-poverty-measure.html",
+   "data_pubblicazione": "2023-09",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

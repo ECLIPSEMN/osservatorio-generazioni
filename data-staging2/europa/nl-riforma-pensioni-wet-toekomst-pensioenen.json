@@ -1,0 +1,31 @@
+{
+ "titolo": "Paesi Bassi: nuovo sistema pensionistico (Wet toekomst pensioenen)",
+ "paese": "NLD",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "pensioni",
+  "riforma",
+  "contributo uguale",
+  "transizione"
+ ],
+ "problema": "Il vecchio sistema a prestazione definita redistribuiva in modo poco trasparente tra generazioni e le generazioni più giovani avevano scarsa garanzia di ricevere quanto versato.",
+ "politica": "La legge Wtp prevede un nuovo sistema in cui tutti i lavoratori pagheranno lo stesso contributo, con scelta tra schema flessibile o solidale. Fondi, assicuratori, datori di lavoro e sindacati devono adeguare le regole entro il 1° gennaio 2028, quando le vecchie pensioni saranno convertite; per assicuratori il piano di transizione va presentato entro il 1° ottobre 2027. Sono previste compensazioni per i lavoratori tra circa 40 e 55 anni.",
+ "ente_responsabile": "Governo olandese (Ministero degli Affari sociali e dell'Occupazione)",
+ "risultati": "La pagina ufficiale descrive scadenze e struttura ma non riporta valutazioni degli effetti.",
+ "esito": "in_corso",
+ "motivazione_esito": "La transizione è in corso con scadenza 1° gennaio 2028; non esistono ancora valutazioni nelle fonti consultate.",
+ "fonti": [
+  {
+   "titolo": "Overgang naar nieuwe pensioenstelsel",
+   "editore": "Rijksoverheid",
+   "url": "https://www.rijksoverheid.nl/onderwerpen/pensioen/overgang-naar-nieuwe-pensioenstelsel",
+   "data_pubblicazione": null,
+   "lingua": "nl"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

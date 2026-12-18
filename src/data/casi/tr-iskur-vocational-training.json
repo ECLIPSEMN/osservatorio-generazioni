@@ -16,7 +16,7 @@
  "politica": "İŞKUR eroga corsi di formazione professionale generali per disoccupati. La Banca Mondiale ha valutato un campione rappresentativo di corsi tenuti tra dicembre 2010 e giugno 2011, sfruttando il fatto che la domanda superava i posti per assegnare i candidati a caso a formazione o gruppo di controllo.",
  "ente_responsabile": "İŞKUR (agenzia turca per l'impiego)",
  "anno_avvio": 2010,
- "risultati": "La formazione ha avuto un effetto trascurabile sull'occupazione complessiva. Ha però migliorato la qualità del lavoro: fino a 3 punti percentuali in più di probabilità di impiego formale e fino al 13% in più di reddito formale. I corsi affidati a fornitori privati, soprattutto in contesti competitivi, hanno avuto un forte effetto positivo sull'occupazione.",
+ "risultati": "La formazione ha avuto un effetto trascurabile sull'occupazione complessiva. Ha però migliorato la qualità del lavoro: fino a 3 punti percentuali in più di probabilità di impiego formale e fino al 13% in più di reddito formale. I corsi affidati a fornitori privati, soprattutto in contesti competitivi, hanno avuto un forte effetto positivo sull'occupazione. Secondo l'articolo accademico (Economic Journal 2016), i dati amministrativi mostrano che gli effetti sulla qualità del lavoro svaniscono dopo tre anni.",
  "esito": "risultati_misti",
  "motivazione_esito": "La valutazione randomizzata della Banca Mondiale mostra effetto nullo sull'occupazione ma benefici sulla qualità del lavoro e sui corsi privati. I dati risalgono al 2010-2011.",
  "fonti": [
@@ -25,6 +25,13 @@
    "editore": "World Bank",
    "url": "https://www.worldbank.org/en/country/turkey/publication/turkey-evaluating-impact-of-iskur-vocational-training-programs",
    "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "The Impact of Vocational Training for the Unemployed: Experimental Evidence from Turkey (IZA DP 8059)",
+   "editore": "IZA - Institute of Labor Economics",
+   "url": "https://www.iza.org/publications/dp/8059",
+   "data_pubblicazione": "2014-03",
    "lingua": "en"
   }
  ],

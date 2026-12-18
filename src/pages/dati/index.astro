@@ -8,12 +8,12 @@ const names = Object.fromEntries(Object.entries(PAESI).map(([k, v]) => [k, v.nom
   <section class="block"><div class="wrap">
     <h1>Dati e grafici</h1>
     <p class="muted">Indicatori ufficiali di Eurostat e Banca Mondiale, aggiornati automaticamente ogni giorno. Seleziona gli indicatori, i Paesi e il periodo.</p>
-    <form id="f" class="filters" onsubmit="return false">
+    <form id="f" class="filters" style="align-items:flex-start" onsubmit="return false">
       <label>Indicatore<select name="ind">{ind.map((i) => <option value={i.id}>{i.nome}</option>)}</select></label>
       <label>Paesi (Ctrl/Cmd per più)<select name="paesi" multiple size="8" id="paesi"></select></label>
       <label>Dal<input type="number" name="da" value="2005" min="1990" max="2030" /></label>
       <label>Al<input type="number" name="a" value="2030" min="1990" max="2030" /></label>
-      <button class="btn secondary" type="button" id="csv">Scarica CSV</button>
+      <button class="btn secondary" type="button" id="csv" style="align-self:flex-end">Scarica CSV</button>
     </form>
     <figure class="chart-card"><div class="chart" id="chart" style="height:420px" role="img" aria-label="Grafico dell’indicatore selezionato"></div><figcaption id="cap"></figcaption></figure>
     <p class="small muted">Dati: Eurostat (CC BY 4.0) e Banca Mondiale (CC BY 4.0). I Paesi UE con dati Eurostat, gli altri dalla Banca Mondiale dove disponibile. I dati non disponibili restano vuoti.</p>

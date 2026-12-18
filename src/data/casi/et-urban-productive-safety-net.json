@@ -1,0 +1,37 @@
+{
+ "titolo": "Urban Productive Safety Net Project (Etiopia)",
+ "paese": "ETH",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "rete di sicurezza urbana",
+  "povertà urbana",
+  "sussidi per microimprese",
+  "Etiopia"
+ ],
+ "problema": "Prima del 2016 l'Etiopia non aveva sistemi di protezione sociale mirati ai poveri delle città, dove vive una quota crescente di giovani senza reddito stabile.",
+ "politica": "Il programma, finanziato dalla Banca mondiale e dal governo, offre trasferimenti in cambio di lavori pubblici di quartiere, conti bancari per i beneficiari, sovvenzioni per avviare piccole attività e collegamento a servizi sanitari, educativi e abitativi, in 11 città.",
+ "ente_responsabile": "Governo dell'Etiopia con IDA/Banca mondiale",
+ "budget": {
+  "importo": 450000000,
+  "valuta": "USD",
+  "nota": "Costo totale: 300 milioni IDA e 150 milioni governo etiopico"
+ },
+ "risultati": "A settembre 2020 il programma aveva raggiunto oltre 600.000 persone, per il 60% donne. Fino a 51.000 beneficiari hanno ricevuto sovvenzioni per avviare attività e risultavano risparmi per oltre 11,3 milioni di dollari. La Banca mondiale riporta miglioramenti di reddito, risparmio e benessere dichiarati dai beneficiari; non è una valutazione d'impatto con gruppo di controllo.",
+ "esito": "in_corso",
+ "motivazione_esito": "La scheda della Banca mondiale riporta risultati di copertura e miglioramenti dichiarati, senza una valutazione d'impatto indipendente.",
+ "fonti": [
+  {
+   "titolo": "Towards an inclusive and empowered Ethiopia: improving social safety nets to reduce urban poverty",
+   "editore": "Banca mondiale",
+   "url": "https://www.worldbank.org/en/results/2021/01/14/towards-an-inclusive-and-empowered-ethiopia-improving-social-safety-nets-to-reduce-urban-poverty",
+   "data_pubblicazione": "2021-01-14",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

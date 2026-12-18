@@ -1,48 +1,48 @@
 {
- "titolo": "Sardegna: contributi per prima casa e nuove imprese nei comuni sotto i 3.000 abitanti",
- "paese": "ITA",
- "regione": "Sardegna",
- "livello": "regionale",
- "temi": [
-  "spopolamento-aree-interne",
-  "casa-autonomia",
-  "imprenditoria-giovanile"
- ],
- "parole_chiave": [
-  "spopolamento",
-  "piccoli comuni",
-  "prima casa",
-  "contributo a fondo perduto",
-  "Sardegna"
- ],
- "problema": "I piccoli comuni sardi perdono abitanti e attivita' economiche da decenni; la Regione punta a rendere conveniente restare o trasferirsi.",
- "politica": "Dalla legge regionale 3/2022 la Regione offre un contributo a fondo perduto fino al 50% della spesa (massimo 15.000 euro a persona) per comprare o ristrutturare la prima casa nei comuni sotto i 3.000 abitanti, per chi vi risiede o vi trasferisce la residenza entro 18 mesi. Una seconda linea concede 15.000 euro (20.000 se cresce l'occupazione) a chi apre o sposta un'attivita' in questi comuni, piu' un credito d'imposta fino al 40% dal 2023.",
- "ente_responsabile": "Regione Autonoma della Sardegna e comuni",
- "anno_avvio": 2022,
- "budget": {
-  "importo": 165000000,
-  "valuta": "EUR",
-  "nota": "45 milioni per la prima casa e 120 milioni per le attivita' produttive (Unione Sarda, dicembre 2022); con la linea bebe' il totale citato e' 225 milioni."
- },
- "risultati": "Nelle fonti lette la Regione dichiara in dicembre 2022 piu' aperture di imprese del previsto, ma senza numeri di domande o contributi erogati. Non ho trovato valutazioni indipendenti dell'effetto sulla popolazione.",
- "esito": "in_corso",
- "motivazione_esito": "La misura e' attiva e rifinanziata; le uniche affermazioni sui risultati sono dichiarazioni dell'amministrazione regionale, senza dati.",
- "fonti": [
-  {
-   "titolo": "Casa: in Sardegna 45 mln per acquisto in piccoli Comuni",
-   "editore": "Sky TG24",
-   "url": "https://tg24.sky.it/cagliari/2022/07/01/casa-in-sardegna-45-mln-per-acquisto-in-piccoli-comuni",
-   "data_pubblicazione": "2022-07-01",
-   "lingua": "it"
+  "titolo": "Sardegna: contributi per prima casa e nuove imprese nei comuni sotto i 3.000 abitanti",
+  "paese": "ITA",
+  "regione": "Sardegna",
+  "livello": "regionale",
+  "temi": [
+    "spopolamento-aree-interne",
+    "casa-autonomia",
+    "imprenditoria-giovanile"
+  ],
+  "parole_chiave": [
+    "spopolamento",
+    "piccoli comuni",
+    "prima casa",
+    "contributo a fondo perduto",
+    "Sardegna"
+  ],
+  "problema": "I piccoli comuni sardi perdono abitanti e attività economiche da decenni; la Regione punta a rendere conveniente restare o trasferirsi.",
+  "politica": "Dalla legge regionale 3/2022 la Regione offre un contributo a fondo perduto fino al 50% della spesa (massimo 15.000 euro a persona) per comprare o ristrutturare la prima casa nei comuni sotto i 3.000 abitanti, per chi vi risiede o vi trasferisce la residenza entro 18 mesi. Una seconda linea concede 15.000 euro (20.000 se cresce l'occupazione) a chi apre o sposta un'attività in questi comuni, più un credito d'imposta fino al 40% dal 2023.",
+  "ente_responsabile": "Regione Autonoma della Sardegna e comuni",
+  "anno_avvio": 2022,
+  "budget": {
+    "importo": 165000000,
+    "valuta": "EUR",
+    "nota": "45 milioni per la prima casa e 120 milioni per le attività produttive (Unione Sarda, dicembre 2022); con la linea bebè il totale citato è 225 milioni."
   },
-  {
-   "titolo": "Lotta allo spopolamento, salgono a 225 milioni di euro le risorse stanziate dalla Regione Sardegna",
-   "editore": "L'Unione Sarda",
-   "url": "https://www.unionesarda.it/economia/lotta-allo-spopolamento-salgono-a-225-milioni-di-euro-le-risorse-stanziate-dalla-regione-sardegna-ohx0ldv3",
-   "data_pubblicazione": "2022-12-03",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "risultati": "Nelle fonti lette la Regione dichiara in dicembre 2022 più aperture di imprese del previsto, ma senza numeri di domande o contributi erogati. Non ho trovato valutazioni indipendenti dell'effetto sulla popolazione.",
+  "esito": "in_corso",
+  "motivazione_esito": "La misura è attiva e rifinanziata; le uniche affermazioni sui risultati sono dichiarazioni dell'amministrazione regionale, senza dati.",
+  "fonti": [
+    {
+      "titolo": "Casa: in Sardegna 45 mln per acquisto in piccoli Comuni",
+      "editore": "Sky TG24",
+      "url": "https://tg24.sky.it/cagliari/2022/07/01/casa-in-sardegna-45-mln-per-acquisto-in-piccoli-comuni",
+      "data_pubblicazione": "2022-07-01",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Lotta allo spopolamento, salgono a 225 milioni di euro le risorse stanziate dalla Regione Sardegna",
+      "editore": "L'Unione Sarda",
+      "url": "https://www.unionesarda.it/economia/lotta-allo-spopolamento-salgono-a-225-milioni-di-euro-le-risorse-stanziate-dalla-regione-sardegna-ohx0ldv3",
+      "data_pubblicazione": "2022-12-03",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

@@ -1,39 +1,46 @@
 {
- "titolo": "Fondo di garanzia mutui prima casa (Consap) con priorita' agli under 36",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "casa-autonomia",
-  "natalita-famiglie"
- ],
- "parole_chiave": [
-  "mutuo",
-  "prima casa",
-  "under 36",
-  "garanzia statale",
-  "Consap"
- ],
- "problema": "I giovani e le giovani coppie trovano difficile ottenere un mutuo per la prima casa senza un forte anticipo, e questo ritarda l'autonomia abitativa.",
- "politica": "Il Fondo, istituito dalla L. 147/2013 e gestito da Consap per il MEF, concede una garanzia statale su mutui prima casa fino a 250.000 euro (50% della quota capitale, fino all'80% per le categorie prioritarie). Dal 1 gennaio 2025 l'accesso e' riservato a giovani under 36, giovani coppie, famiglie monogenitoriali con figli minori e inquilini di case popolari. Le misure di favore sono prorogate al 31 dicembre 2027.",
- "ente_responsabile": "Ministero dell'Economia e delle Finanze, gestione Consap",
- "anno_avvio": 2013,
- "budget": {
-  "importo": 670000000,
-  "valuta": "EUR",
-  "nota": "Rifinanziamento 2025-2027 (130 mln nel 2025, 270 mln nel 2026 e 270 mln nel 2027), dalla memoria Consap; il d.l. 156/2025 ha aggiunto 75,6 mln per il 2025."
- },
- "risultati": "Secondo i dati Consap al 30 aprile 2026, dal 2022 sono pervenute 399.481 domande e sono stati garantiti ed erogati 341.487 mutui per circa 41,9 miliardi di euro; Consap stima che circa un mutuo prima casa su cinque benefici del Fondo. A fronte di 514.799 mutui in essere si contano circa 2.500 escussioni della garanzia.",
- "esito": "in_corso",
- "motivazione_esito": "I dati sono amministrativi e forniti dal gestore (Consap) in un'audizione parlamentare: mostrano ampio utilizzo e basso rischio di insolvenza, ma non c'e' una valutazione indipendente dell'effetto sull'autonomia abitativa dei giovani.",
- "fonti": [
-  {
-   "titolo": "Memoria Consap su Fondo Garanzia Prima Casa (audizione, commissione Camera)",
-   "editore": "Camera dei deputati - documentazione acquisita",
-   "url": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.90828.18-05-2026-19-40-30.488.pdf",
-   "data_pubblicazione": "2026-05-18",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Fondo di garanzia mutui prima casa (Consap) con priorità agli under 36",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "casa-autonomia",
+    "natalita-famiglie"
+  ],
+  "parole_chiave": [
+    "mutuo",
+    "prima casa",
+    "under 36",
+    "garanzia statale",
+    "Consap"
+  ],
+  "problema": "I giovani e le giovani coppie trovano difficile ottenere un mutuo per la prima casa senza un forte anticipo, e questo ritarda l'autonomia abitativa.",
+  "politica": "Il Fondo, istituito dalla L. 147/2013 e gestito da Consap per il MEF, concede una garanzia statale su mutui prima casa fino a 250.000 euro (50% della quota capitale, fino all'80% per le categorie prioritarie). Dal 1 gennaio 2025 l'accesso è riservato a giovani under 36, giovani coppie, famiglie monogenitoriali con figli minori e inquilini di case popolari; il sito Consap indica anche famiglie con almeno tre figli under 21 (con soglie ISEE) e, dal 3 agosto 2026, persone con disabilità. Le misure di favore sono prorogate al 31 dicembre 2027.",
+  "ente_responsabile": "Ministero dell'Economia e delle Finanze, gestione Consap",
+  "anno_avvio": 2013,
+  "budget": {
+    "importo": 670000000,
+    "valuta": "EUR",
+    "nota": "Rifinanziamento 2025-2027 (130 mln nel 2025, 270 mln nel 2026 e 270 mln nel 2027), dalla memoria Consap; il d.l. 156/2025 ha aggiunto 75,6 mln per il 2025."
+  },
+  "risultati": "Secondo i dati Consap al 30 aprile 2026, dal 2022 sono pervenute 399.481 domande e sono stati garantiti ed erogati 341.487 mutui per circa 41,9 miliardi di euro; Consap stima che circa un mutuo prima casa su cinque benefici del Fondo. A fronte di 514.799 mutui in essere si contano circa 2.500 escussioni della garanzia.",
+  "esito": "in_corso",
+  "motivazione_esito": "I dati sono amministrativi e forniti dal gestore (Consap) in un'audizione parlamentare: mostrano ampio utilizzo e basso rischio di insolvenza, ma non c'è una valutazione indipendente dell'effetto sull'autonomia abitativa dei giovani.",
+  "fonti": [
+    {
+      "titolo": "Memoria Consap su Fondo Garanzia Prima Casa (audizione, commissione Camera)",
+      "editore": "Camera dei deputati - documentazione acquisita",
+      "url": "https://documenti.camera.it/leg19/documentiAcquisiti/COM08/Audizioni/leg19.com08.Audizioni.Memoria.PUBBLICO.ideGes.90828.18-05-2026-19-40-30.488.pdf",
+      "data_pubblicazione": "2026-05-18",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Fondo di garanzia per la prima casa",
+      "editore": "Consap",
+      "url": "https://www.consap.it/fondo-prima-casa",
+      "data_pubblicazione": "2026-10-23",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

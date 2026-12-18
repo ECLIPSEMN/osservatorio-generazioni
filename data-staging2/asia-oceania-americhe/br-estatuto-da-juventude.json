@@ -1,0 +1,33 @@
+{
+ "titolo": "Estatuto da Juventude e Sistema Nazionale della Gioventù (Brasile)",
+ "paese": "BRA",
+ "livello": "nazionale",
+ "temi": [
+  "partecipazione-rappresentanza",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "statuto della gioventù",
+  "diritti dei giovani",
+  "consigli giovanili",
+  "SINAJUVE"
+ ],
+ "problema": "In Brasile mancava un quadro legislativo unico che riconoscesse i giovani adulti come titolari di diritti specifici, oltre alla tutela dei minori.",
+ "politica": "La Legge 12.852 del 5 agosto 2013 definisce giovani le persone tra 15 e 29 anni ed elenca i loro diritti: partecipazione, istruzione, lavoro, salute, cultura, mobilità, sicurezza e altri. Istituisce il Sistema Nazionale della Gioventù (SINAJUVE) e prevede consigli giovanili permanenti con almeno metà dei membri dalla società civile, e conferenze sulla gioventù almeno ogni quattro anni.",
+ "ente_responsabile": "Governo federale del Brasile",
+ "anno_avvio": 2013,
+ "risultati": "La fonte è il testo della legge e non contiene dati di attuazione o valutazioni.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Nessuna fonte aperta valuta l'attuazione dello Statuto.",
+ "fonti": [
+  {
+   "titolo": "Lei nº 12.852, de 5 de agosto de 2013 - Estatuto da Juventude",
+   "editore": "Presidência da República - Brasil",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm",
+   "data_pubblicazione": "2013-08-05",
+   "lingua": "pt"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

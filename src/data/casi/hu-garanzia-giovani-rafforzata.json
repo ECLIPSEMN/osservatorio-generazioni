@@ -1,32 +1,39 @@
 {
- "titolo": "Garanzia Giovani rafforzata in Ungheria",
- "paese": "HUN",
- "livello": "nazionale",
- "temi": [
-  "lavoro-neet"
- ],
- "parole_chiave": [
-  "NEET",
-  "Garanzia Giovani",
-  "copertura",
-  "progetti UE"
- ],
- "problema": "In Ungheria la disoccupazione giovanile non e' alta e i NEET sono sotto la media UE, ma oltre il 60% dei NEET e' inattivo.",
- "politica": "La Garanzia Giovani ungherese e' impostata su progetti finanziati dall'UE; il Comitato suggerisce di integrarla nella politica nazionale.",
- "ente_responsabile": "Governo nazionale e servizi pubblici per l'impiego (Garanzia Giovani rafforzata, Raccomandazione UE 2020)",
- "anno_avvio": 2020,
- "risultati": "La revisione EMCO 2026 rileva nuovi impegni, ma una copertura finora estremamente bassa (forse per ragioni tecniche), difficolta' a raggiungere donne, persone con disabilita' e alcune regioni, e dipendenza dai fondi UE.",
- "esito": "risultati_misti",
- "motivazione_esito": "La revisione EMCO 2026 evidenzia NEET sotto la media UE ma copertura estremamente bassa del programma.",
- "fonti": [
-  {
-   "titolo": "EMCO review of the implementation of the Youth Guarantee - Country-specific conclusions",
-   "editore": "Consiglio dell'UE (Comitato per l'occupazione)",
-   "url": "https://data.consilium.europa.eu/doc/document/ST-6184-2026-ADD-1/en/pdf",
-   "data_pubblicazione": "2026-02-20",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Garanzia Giovani rafforzata in Ungheria",
+  "paese": "HUN",
+  "livello": "nazionale",
+  "temi": [
+    "lavoro-neet"
+  ],
+  "parole_chiave": [
+    "NEET",
+    "Garanzia Giovani",
+    "copertura",
+    "progetti UE"
+  ],
+  "problema": "In Ungheria la disoccupazione giovanile non è alta e i NEET sono sotto la media UE, ma oltre il 60% dei NEET è inattivo.",
+  "politica": "La Garanzia Giovani ungherese è impostata su progetti finanziati dall'UE; il Comitato suggerisce di integrarla nella politica nazionale. Dal 2023 è stato definito anche il piano 'Youth Guarantee Plus' rivolto a gruppi come giovani poco istruiti, delle aree rurali, giovani genitori e rom.",
+  "ente_responsabile": "Governo nazionale e servizi pubblici per l'impiego (Garanzia Giovani rafforzata, Raccomandazione UE 2020)",
+  "anno_avvio": 2020,
+  "risultati": "La revisione EMCO 2026 rileva nuovi impegni, ma una copertura finora estremamente bassa (forse per ragioni tecniche), difficoltà a raggiungere donne, persone con disabilità e alcune regioni, e dipendenza dai fondi UE.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "La revisione EMCO 2026 evidenzia NEET sotto la media UE ma copertura estremamente bassa del programma.",
+  "fonti": [
+    {
+      "titolo": "EMCO review of the implementation of the Youth Guarantee - Country-specific conclusions",
+      "editore": "Consiglio dell'UE (Comitato per l'occupazione)",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-6184-2026-ADD-1/en/pdf",
+      "data_pubblicazione": "2026-02-20",
+      "lingua": "en"
+    },
+    {
+      "titolo": "Youthwiki - Hungary: Integration of young people in the labour market",
+      "editore": "Commissione europea (EACEA)",
+      "url": "https://national-policies.eacea.ec.europa.eu/youthwiki/chapters/hungary/36-integration-of-young-people-in-the-labour-market",
+      "data_pubblicazione": "2026-03-28",
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

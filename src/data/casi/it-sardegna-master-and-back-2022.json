@@ -1,40 +1,47 @@
 {
- "titolo": "Sardegna: Master and Back, borse per master fuori regione (avviso 2022)",
- "paese": "ITA",
- "regione": "Sardegna",
- "livello": "regionale",
- "temi": [
-  "istruzione-competenze",
-  "fuga-talenti-rientro"
- ],
- "parole_chiave": [
-  "Master and Back",
-  "borse di studio",
-  "laureati",
-  "fuga dei cervelli",
-  "STEM"
- ],
- "problema": "L'iniziativa punta a contrastare la fuga dei cervelli: sostenere la formazione post laurea dei giovani sardi, in vista del loro rientro e inserimento lavorativo nell'isola.",
- "politica": "Con l'avviso del 2022 la Regione finanzia borse per master post lauream da frequentare fuori dalla Sardegna, per residenti in Sardegna con laurea o iscritti all'ultimo anno di una magistrale (limite d'eta' alzato a 45 anni, ISEE fino a 72.000 euro). La borsa copre tasse fino a 18.000 euro, un forfait per vitto e alloggio fino a 18.000 euro e il viaggio. Meta' delle risorse e' riservata ai percorsi STEM.",
- "ente_responsabile": "Regione Autonoma della Sardegna (assessorato del Lavoro)",
- "anno_avvio": 2022,
- "budget": {
-  "importo": 3876366.51,
-  "valuta": "EUR",
-  "nota": "Dotazione dell'avviso 2022, divisa in due linee (STEM e non STEM)."
- },
- "risultati": "La fonte letta riguarda solo la pubblicazione dell'avviso 2022 e non riporta risultati delle edizioni.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Nessuna valutazione o dato sul rientro dei beneficiari nelle fonti lette.",
- "fonti": [
-  {
-   "titolo": "Master and Back, pubblicato l'avviso: ampliata la platea",
-   "editore": "L'Unione Sarda",
-   "url": "https://www.unionesarda.it/economia/master-and-back-pubblicato-lavviso-ampliata-la-platea-xc1wdwuy",
-   "data_pubblicazione": "2022-08-04",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Sardegna: Master and Back, borse per master fuori regione (avviso 2022)",
+  "paese": "ITA",
+  "regione": "Sardegna",
+  "livello": "regionale",
+  "temi": [
+    "istruzione-competenze",
+    "fuga-talenti-rientro"
+  ],
+  "parole_chiave": [
+    "Master and Back",
+    "borse di studio",
+    "laureati",
+    "fuga dei cervelli",
+    "STEM"
+  ],
+  "problema": "L'iniziativa punta a contrastare la fuga dei cervelli: sostenere la formazione post laurea dei giovani sardi, in vista del loro rientro e inserimento lavorativo nell'isola.",
+  "politica": "Con l'avviso Alta Formazione 2022 la Regione finanzia borse per master post lauream da frequentare fuori dalla Sardegna, per residenti in Sardegna con laurea o iscritti all'ultimo anno di una magistrale STEM (limite d'età 45 anni, ISEE fino a 72.000 euro). La borsa rimborsa le tasse fino a 18.000 euro e copre vitto e alloggio e il viaggio. Metà delle risorse è riservata ai percorsi STEM.",
+  "ente_responsabile": "Regione Autonoma della Sardegna (assessorato del Lavoro)",
+  "anno_avvio": 2022,
+  "budget": {
+    "importo": 3876366.51,
+    "valuta": "EUR",
+    "nota": "Dotazione dell'avviso 2022 (economie del POR FSE 2014-2020), divisa in due linee da circa 1,94 milioni: STEM e non STEM."
+  },
+  "risultati": "Gli atti dell'avviso fissano le regole e prevedono per i beneficiari una relazione finale sui risultati; le fonti lette non riportano numeri di borse assegnate né dati sul rientro in Sardegna.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "Nessuna valutazione o dato sul rientro dei beneficiari nelle fonti lette.",
+  "fonti": [
+    {
+      "titolo": "Master and Back, pubblicato l'avviso: ampliata la platea",
+      "editore": "L'Unione Sarda",
+      "url": "https://www.unionesarda.it/economia/master-and-back-pubblicato-lavviso-ampliata-la-platea-xc1wdwuy",
+      "data_pubblicazione": "2022-08-04",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Avviso pubblico Alta Formazione 2022 - Programma Master and Back",
+      "editore": "Regione Autonoma della Sardegna, Agenzia sarda per le politiche attive del lavoro (ASPAL)",
+      "url": "https://agenziaregionaleperillavoro.regione.sardegna.it/documenti/44_644_20230303100400.pdf",
+      "data_pubblicazione": "2022-08-04",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

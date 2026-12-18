@@ -1,0 +1,45 @@
+{
+ "titolo": "Hustler Fund: prestiti digitali a piccoli imprenditori (Kenya)",
+ "paese": "KEN",
+ "livello": "nazionale",
+ "temi": [
+  "imprenditoria-giovanile",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "microcredito",
+  "Hustler Fund",
+  "tassi di insolvenza",
+  "Kenya"
+ ],
+ "problema": "Molti kenioti, tra cui giovani lavoratori informali, non hanno accesso al credito formale per avviare o far crescere piccole attività.",
+ "politica": "Il fondo, lanciato a fine novembre 2022 con 50 miliardi di scellini, concede microprestiti via telefono; i nuovi mutuatari ricevono 500-1.000 scellini con 14 giorni per restituirli.",
+ "ente_responsabile": "Governo del Kenya",
+ "anno_avvio": 2022,
+ "budget": {
+  "importo": 50000000000,
+  "valuta": "KES",
+  "nota": "Capitale iniziale del fondo"
+ },
+ "risultati": "Il rapporto della Kenya Human Rights Commission (agosto 2025) stima un tasso di insolvenza del 68,3% a fine 2022 e non trova prove chiare di creazione di lavoro o imprese. Secondo lo stesso rapporto il revisore generale non ha potuto esprimere un giudizio per mancanza di documenti. Le fonti lette non danno dati specifici per età.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "Il rapporto KHRC (organizzazione per i diritti umani, non ente di valutazione governativo) documenta alte insolvenze e impatto non dimostrato.",
+ "fonti": [
+  {
+   "titolo": "KHRC report finds Hustler Fund failing, calls for shutdown",
+   "editore": "Kenya Human Rights Commission",
+   "url": "https://khrc.or.ke/news/khrc-report-finds-hustler-fund-failing-calls-for-shutdown/",
+   "data_pubblicazione": "2025-08-04",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Key findings from the Hustler Fund report",
+   "editore": "The Star (Kenya)",
+   "url": "https://www.the-star.co.ke/news/infographics/2025-08-04-key-findings-from-the-hustler-fund-report",
+   "data_pubblicazione": "2025-08-04",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

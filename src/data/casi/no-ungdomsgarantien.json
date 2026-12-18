@@ -14,7 +14,7 @@
   "sussidi di invalidità"
  ],
  "problema": "In Norvegia cresce il numero di giovani che ricevono prestazioni di invalidità o assegni di valutazione lavorativa; la Corte dei conti segnala che la quota è superiore a quella di altri Paesi OCSE.",
- "politica": "Da luglio 2023 la garanzia per i giovani impegna Nav ad assegnare ai giovani tra 16 e 30 anni che non studiano né lavorano una persona di riferimento fissa, orientamento e coordinamento dei sostegni, con una dotazione iniziale di 175 milioni di corone nel 2023.",
+ "politica": "Da luglio 2023 la garanzia per i giovani impegna Nav ad assegnare ai giovani tra 16 e 30 anni che non studiano né lavorano una persona di contatto fissa, con orientamento e coordinamento dei sostegni, con una dotazione iniziale di 175 milioni di corone nel 2023.",
  "ente_responsabile": "Nav (amministrazione norvegese per lavoro e welfare); Ministero del lavoro e dell'inclusione sociale",
  "anno_avvio": 2023,
  "budget": {
@@ -22,9 +22,9 @@
   "valuta": "NOK",
   "nota": "Stanziamento per il 2023 secondo EU Youth Wiki; non risultano cifre per gli anni successivi nella fonte."
  },
- "risultati": "L'audit della Corte dei conti (agosto 2024) su circa 344.000 giovani assistiti da Nav nel 2018-2022 conclude che l'assistenza non contribuisce abbastanza a portare i giovani verso lavoro, istruzione o formazione e che il coordinamento tra Nav e servizi sanitari per chi ha problemi di salute mentale è insufficiente. Raccomanda di garantire il rispetto dell'obbligo di follow-up individuale previsto dalla garanzia. La Youth Wiki non riporta risultati specifici della garanzia del 2023.",
- "esito": "in_difficolta",
- "motivazione_esito": "L'audit della Riksrevisjonen (26 agosto 2024) giudica insufficiente l'assistenza di Nav ai giovani fuori da lavoro e istruzione; non è stata trovata una valutazione specifica della garanzia 2023.",
+ "risultati": "L'audit della Corte dei conti (agosto 2024) su circa 344.000 giovani di 18-28 anni assistiti da Nav nel 2018-2022, quindi in gran parte prima della garanzia, conclude che l'assistenza non contribuisce abbastanza a portare i giovani verso lavoro, istruzione o formazione e che il coordinamento tra Nav e servizi sanitari per chi ha problemi di salute mentale è insufficiente. Raccomanda a Nav di rispettare i requisiti della garanzia sul follow-up individuale. La Youth Wiki non riporta risultati specifici della garanzia del 2023.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Non è stata trovata una valutazione della garanzia 2023: l'audit della Riksrevisjonen (26 agosto 2024) riguarda l'assistenza di Nav negli anni 2018-2022 e ne raccomanda solo il rispetto dei requisiti della garanzia.",
  "fonti": [
   {
    "titolo": "Vocational assistance from the authorities to young people not in employment (Document 3:17, 2023-2024)",

@@ -1,0 +1,32 @@
+{
+ "titolo": "PM Internship Scheme (India)",
+ "paese": "IND",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "tirocini",
+  "stipendio tirocinanti",
+  "aziende",
+  "occupazione giovanile"
+ ],
+ "problema": "In India molti giovani faticano a entrare nel mercato del lavoro per mancanza di esperienza in azienda.",
+ "politica": "Il programma, in fase pilota, offre tirocini presso grandi aziende con un compenso mensile pagato in parte dal governo e in parte dalle imprese tramite i fondi di responsabilità sociale. Secondo ThePrint la terza tornata ha alzato il compenso da 5.000 a 9.000 rupie, allargato l'età a 18-25 anni e introdotto durate di 6 o 9 mesi.",
+ "ente_responsabile": "Ministero degli Affari societari (India)",
+ "risultati": "Secondo ThePrint (dati senza attribuzione precisa) nelle prime due tornate sono state accettate 52.600 offerte, ma solo 16.060 giovani sono entrati in azienda e ci sono stati molti abbandoni. Una risposta parlamentare del ministro, citata dalla stessa fonte, attribuisce la scarsa adesione a distanza dalla sede, durata di 12 mesi e scarso interesse per alcuni ruoli. Il lancio completo è atteso nel 2027 secondo fonti governative anonime.",
+ "esito": "in_difficolta",
+ "motivazione_esito": "Dati sulle prime tornate riportati da ThePrint e ammissione ministeriale di bassa adesione; fonte giornalistica, non ufficiale.",
+ "fonti": [
+  {
+   "titolo": "PM Internship Scheme set for 2027 rollout after strong 3rd pilot, another stipend hike likely",
+   "editore": "ThePrint",
+   "url": "https://theprint.in/india/governance/pm-internship-scheme-set-for-2027-rollout-after-strong-3rd-pilot-another-stipend-hike-likely/3126129/",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

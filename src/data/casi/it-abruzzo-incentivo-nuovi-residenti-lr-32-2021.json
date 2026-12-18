@@ -1,0 +1,40 @@
+{
+ "titolo": "Abruzzo: incentivo ai nuovi residenti nei piccoli comuni di montagna (L.R. 32/2021)",
+ "paese": "ITA",
+ "regione": "Abruzzo",
+ "livello": "regionale",
+ "temi": [
+  "spopolamento-aree-interne",
+  "natalita-famiglie"
+ ],
+ "parole_chiave": [
+  "nuovi residenti",
+  "comuni montani",
+  "declino demografico",
+  "incentivo",
+  "Abruzzo"
+ ],
+ "problema": "Le zone montane più marginali dell'Abruzzo perdono popolazione, con un calo medio regionale del 2,9% tra il 2016 e il 2021 e valori peggiori in molti piccoli comuni.",
+ "politica": "La legge regionale 32/2021 prevede, oltre all'assegno di natalità, 2.500 euro l'anno per tre anni a ogni nucleo che sposta la residenza in un comune montano ammesso e la mantiene cinque anni. L'importo raddoppia se il nucleo avvia un'attività nel comune. Sono ammessi i comuni sotto i 3.000 abitanti con calo superiore alla media e tutti quelli fino a 200 abitanti.",
+ "ente_responsabile": "Regione Abruzzo",
+ "anno_avvio": 2021,
+ "budget": {
+  "importo": 750000,
+  "valuta": "EUR",
+  "nota": "Risorse disponibili per il 2022 sul capitolo regionale di contrasto allo spopolamento delle aree montane."
+ },
+ "risultati": "L'avviso 2022 prevede erogazione a sportello fino a esaurimento dei fondi e restituzione delle somme in caso di mancato mantenimento della residenza. Le fonti lette non riportano il numero di nuclei beneficiari né effetti sulla popolazione.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Non è stata trovata alcuna valutazione; la stessa Regione prevedeva un riesame dei criteri dal 2023.",
+ "fonti": [
+  {
+   "titolo": "Avviso per l'incentivo ai nuovi residenti (art. 3 L.R. 21 dicembre 2021, n. 32)",
+   "editore": "Regione Abruzzo",
+   "url": "https://trasparenza.regione.abruzzo.it/system/files/servizi-erogati/1099/avviso-incentivi-nuovi-residenti-2022.pdf",
+   "data_pubblicazione": "2022",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

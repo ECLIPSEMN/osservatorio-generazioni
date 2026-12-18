@@ -1,0 +1,41 @@
+{
+ "titolo": "Housing universitario PNRR: 60.000 nuovi posti letto per studenti",
+ "paese": "ITA",
+ "livello": "nazionale",
+ "temi": [
+  "casa-autonomia",
+  "istruzione-competenze",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "studentati",
+  "posti letto",
+  "PNRR",
+  "diritto allo studio",
+  "housing universitario"
+ ],
+ "problema": "L'offerta di alloggi per universitari è molto inferiore alla domanda e i prezzi di mercato escludono molti studenti fuori sede.",
+ "politica": "Il Piano housing del Ministero dell'Università cofinanzia residenze e alloggi per studenti. Almeno il 40% dei posti PNRR va al Sud, almeno il 30% dei nuovi posti è riservato a studenti capaci e meritevoli privi di mezzi, gli altri devono costare almeno il 15% meno del mercato.",
+ "ente_responsabile": "Ministero dell'Università e della Ricerca",
+ "risultati": "Il MUR annuncia a settembre 2026 oltre 63.200 posti letto attivati, con circa 33.000 già disponibili e circa 30.000 attesi nel 2027. Secondo Pagella Politica non tutti i posti sono realizzati e il target PNRR, che era di 60.000 posti, a ottobre 2025 è stato ridotto a 30.000 con un nuovo fondo CDP di quasi 600 milioni.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Il dato ufficiale di superamento del target è contestato dal fact-checking per i posti non ancora completati e per la revisione al ribasso dell'obiettivo.",
+ "fonti": [
+  {
+   "titolo": "Università, housing MUR: superato il target PNRR, oltre 63.200 nuovi posti letto",
+   "editore": "Ministero dell'Università e della Ricerca",
+   "url": "https://www.mur.gov.it/it/news/mercoledi-02092026/universita-housing-mur-superato-il-target-pnrr-oltre-63200-nuovi-posti",
+   "data_pubblicazione": "2026-09-02",
+   "lingua": "it"
+  },
+  {
+   "titolo": "No, il governo non ha già realizzato 60 mila posti letto per studenti",
+   "editore": "Pagella Politica",
+   "url": "https://pagellapolitica.it/articoli/governo-posti-letto-fact-checking-bernini",
+   "data_pubblicazione": null,
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

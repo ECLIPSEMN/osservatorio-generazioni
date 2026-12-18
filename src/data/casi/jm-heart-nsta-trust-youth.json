@@ -13,10 +13,10 @@
   "apprendistato"
  ],
  "problema": "La Giamaica ha bisogno di collegare formazione e occupazione dei giovani attraverso un sistema di offerta unificato.",
- "politica": "HEART/NSTA Trust ha assorbito il National Youth Service, la Jamaican Foundation for Lifelong Learning e l'Apprenticeship Board, per razionalizzare programmi, prodotti e servizi di formazione.",
+ "politica": "HEART/NSTA Trust ha assorbito il National Youth Service, la Jamaican Foundation for Lifelong Learning e l'Apprenticeship Board, per razionalizzare programmi, prodotti e servizi di formazione. La base giuridica è l'HEART (Amendment) Act del 2019.",
  "ente_responsabile": "HEART/NSTA Trust",
  "anno_avvio": 2019,
- "risultati": "Nell'anno fiscale 2023/24 il Trust riporta 137.411 persone iscritte alla formazione (previste 128.255), 55.627 certificate e 10.464 giovani collocati in lavori (obiettivo 8.030). Sono dati di performance dell'ente, senza valutazione indipendente. L'anno 2019 per la fusione non e stato verificato in una fonte aperta da me.",
+ "risultati": "Nell'anno fiscale 2023/24 il Trust riporta 137.411 persone iscritte alla formazione (previste 128.255), 55.627 certificate (obiettivo 53.969) e 10.464 giovani collocati in lavori (obiettivo 8.030). Sono dati di performance dell'ente, senza valutazione indipendente.",
  "esito": "in_corso",
  "motivazione_esito": "L'articolo JIS riporta risultati autodichiarati dall'ente rispetto agli obiettivi; non sono state lette valutazioni indipendenti.",
  "fonti": [
@@ -25,6 +25,13 @@
    "editore": "Jamaica Information Service (JIS)",
    "url": "https://jis.gov.jm/?p=353468",
    "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Prime Minister Andrew Holness - Statement in Parliament on the HEART Amendment Act",
+   "editore": "Office of the Prime Minister of Jamaica",
+   "url": "https://opm.gov.jm/prime-minister-andrew-holness-statement-in-parliament-on-the-heart-amendment-act/",
+   "data_pubblicazione": "2019-10-29",
    "lingua": "en"
   }
  ],

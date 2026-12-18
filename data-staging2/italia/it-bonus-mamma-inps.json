@@ -1,0 +1,34 @@
+{
+ "titolo": "Bonus mamma: sgravio contributivo e 40 euro mensili per lavoratrici con figli",
+ "paese": "ITA",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie",
+  "lavoro-neet"
+ ],
+ "parole_chiave": [
+  "bonus mamma",
+  "madri lavoratrici",
+  "esonero contributivo",
+  "natalità",
+  "INPS"
+ ],
+ "problema": "Avere figli penalizza l'occupazione e il reddito delle donne, e la natalità italiana è molto bassa.",
+ "politica": "Nel 2025 le lavoratrici (escluse le domestiche) con reddito fino a 40.000 euro hanno diritto a un esonero della quota contributiva a loro carico (fino a 3.000 euro l'anno) se hanno tre figli e un contratto a tempo indeterminato. Con due o tre figli e altri contratti, o autonome, ricevono 40 euro al mese fino ai 10 anni del figlio più piccolo.",
+ "ente_responsabile": "INPS; Governo italiano",
+ "anno_avvio": 2025,
+ "risultati": "Nel 2025 le beneficiarie dell'esonero contributivo sono state 179.169 e quelle dell'importo mensile di 40 euro 650.098, secondo dati INPS provvisori. Il focus non misura effetti su occupazione o natalità.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La fonte fornisce statistiche di erogazione, non una valutazione d'impatto.",
+ "fonti": [
+  {
+   "titolo": "Sostegni alla genitorialità nel 2025: focus su bonus asilo nido, bonus nuovi nati e bonus mamma",
+   "editore": "INPS",
+   "url": "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/Focus_genitorialit%C3%A0_2025.pdf",
+   "data_pubblicazione": "2026-07",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

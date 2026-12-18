@@ -1,42 +1,42 @@
 {
- "titolo": "Montagna Materana: strategia d'area della SNAI",
- "paese": "ITA",
- "regione": "Basilicata",
- "livello": "locale",
- "temi": [
-  "spopolamento-aree-interne",
-  "istruzione-competenze"
- ],
- "parole_chiave": [
-  "Montagna Materana",
-  "aree interne",
-  "spopolamento",
-  "invecchiamento",
-  "Basilicata"
- ],
- "problema": "Gli otto comuni della Montagna Materana sono tutti classificati come ultraperiferici: la popolazione e' scesa da 26.287 abitanti nel 1961 a 11.515, e l'indice di vecchiaia e' 285,6 contro 154,1 della Basilicata.",
- "politica": "La strategia d'area (documento del luglio 2017) punta a invertire lo spopolamento con interventi su scuola, servizi sociali e sanitari, mobilita' e sviluppo locale legato alla terra. Usa risorse della SNAI, del FESR (circa 9,9 milioni di euro solo per la viabilita' dell'area) e del FEASR. Il documento precisa che il successo non va misurato solo sull'anagrafe ma sul numero di 'abitanti' effettivi.",
- "ente_responsabile": "Regione Basilicata e comuni della Montagna Materana, con il Comitato nazionale aree interne",
- "anno_avvio": 2017,
- "risultati": "Nelle fonti lette non c'e' una valutazione di risultato specifica per quest'area. A livello nazionale la Banca d'Italia (dicembre 2025) non trova effetti della SNAI su popolazione e occupazione.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Il documento di strategia fissa obiettivi ma non riporta risultati; non ho trovato una valutazione di area.",
- "fonti": [
-  {
-   "titolo": "Strategia d'area Montagna Materana (Allegato 1, luglio 2017)",
-   "editore": "Dipartimento per le politiche di coesione - politichecoesione.governo.it",
-   "url": "https://politichecoesione.governo.it/media/2635/strategia_montagna_materana_e_schede_e_riepilogo_indicatori_all_dgr.pdf",
-   "data_pubblicazione": "2017-07-01",
-   "lingua": "it"
-  },
-  {
-   "titolo": "Dieci anni dopo: la Strategia nazionale per le aree interne e' stata efficace? (QEF n. 992)",
-   "editore": "Banca d'Italia",
-   "url": "https://www.bancaditalia.it/pubblicazioni/qef/2025-0992/index.html",
-   "data_pubblicazione": "2025-12-22",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Montagna Materana: strategia d'area della SNAI",
+  "paese": "ITA",
+  "regione": "Basilicata",
+  "livello": "locale",
+  "temi": [
+    "spopolamento-aree-interne",
+    "istruzione-competenze"
+  ],
+  "parole_chiave": [
+    "Montagna Materana",
+    "aree interne",
+    "spopolamento",
+    "invecchiamento",
+    "Basilicata"
+  ],
+  "problema": "Gli otto comuni della Montagna Materana sono tutti classificati come ultraperiferici: la popolazione è scesa da 26.287 abitanti nel 1961 a 11.515, e l'indice di vecchiaia è 285,6 contro 154,1 della Basilicata.",
+  "politica": "La strategia d'area (documento del luglio 2017) punta a invertire lo spopolamento con interventi su scuola, servizi sociali e sanitari, mobilità e sviluppo locale legato alla terra. Usa risorse della SNAI, del FESR (circa 9,9 milioni di euro solo per la viabilità dell'area) e del FEASR. Il documento precisa che il successo non va misurato solo sull'anagrafe ma sul numero di 'abitanti' effettivi.",
+  "ente_responsabile": "Regione Basilicata e comuni della Montagna Materana, con il Comitato nazionale aree interne",
+  "anno_avvio": 2017,
+  "risultati": "Nelle fonti lette non c'è una valutazione di risultato specifica per quest'area. A livello nazionale la Banca d'Italia (dicembre 2025) non trova effetti della SNAI su popolazione e occupazione.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "Il documento di strategia fissa obiettivi ma non riporta risultati; non ho trovato una valutazione di area.",
+  "fonti": [
+    {
+      "titolo": "Strategia d'area Montagna Materana (Allegato 1, luglio 2017)",
+      "editore": "Dipartimento per le politiche di coesione - politichecoesione.governo.it",
+      "url": "https://politichecoesione.governo.it/media/2635/strategia_montagna_materana_e_schede_e_riepilogo_indicatori_all_dgr.pdf",
+      "data_pubblicazione": "2017-07-01",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Dieci anni dopo: la Strategia nazionale per le aree interne è stata efficace? (QEF n. 992)",
+      "editore": "Banca d'Italia",
+      "url": "https://www.bancaditalia.it/pubblicazioni/qef/2025-0992/index.html",
+      "data_pubblicazione": "2025-12-22",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

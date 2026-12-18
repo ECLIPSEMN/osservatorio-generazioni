@@ -1,6 +1,6 @@
 ---
 import { globePayload } from '../lib/globeData';
-const { wheelNeedsCtrl = false, id = 'globe', filtersFrom } = Astro.props as { wheelNeedsCtrl?: boolean; id?: string; filtersFrom?: string };
+const { wheelNeedsCtrl = false, id = 'globe', fill = false } = Astro.props as { wheelNeedsCtrl?: boolean; id?: string; fill?: boolean };
 const payload = await globePayload();
 ---
 <div class="globe-block" data-globe-root={id}>
@@ -13,7 +13,7 @@ const payload = await globePayload();
       </select>
     </label>
   </div>
-  <div class="globe-wrap" id={id} data-wheel-ctrl={wheelNeedsCtrl ? '1' : '0'}></div>
+  <div class="globe-wrap" id={id} data-wheel-ctrl={wheelNeedsCtrl ? '1' : '0'} data-fill={fill ? '1' : '0'}></div>
   <p class="small muted">Trascina per ruotare{wheelNeedsCtrl ? ', Ctrl + rotella' : ', rotella'} o pizzico per zoomare. Tocca o clicca un Paese per i suoi casi. <a href={payload.base + '/casi/'}>Preferisci l’elenco? Vai ai casi studio →</a></p>
   <script type="application/json" data-globe-data set:html={JSON.stringify(payload)}></script>
 </div>
@@ -22,7 +22,7 @@ const payload = await globePayload();
   document.querySelectorAll<HTMLElement>('[data-globe-root]').forEach((root) => {
     const data = JSON.parse(root.querySelector('[data-globe-data]')!.textContent!);
     const el = root.querySelector<HTMLElement>('.globe-wrap')!;
-    const g = createGlobe({ el, ...data, wheelNeedsCtrl: el.dataset.wheelCtrl === '1' });
+    const g = createGlobe({ el, ...data, wheelNeedsCtrl: el.dataset.wheelCtrl === '1', fill: el.dataset.fill === '1' });
     (window as any).__globe = g;
     root.querySelector<HTMLSelectElement>('[data-globe-mode]')!.addEventListener('change', (e) => g.setMode((e.target as HTMLSelectElement).value));
     document.addEventListener('globe-filter', (e: any) => g.setFilter(e.detail));

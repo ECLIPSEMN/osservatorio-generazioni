@@ -1,0 +1,32 @@
+{
+ "titolo": "Undi18: voto a 18 anni e iscrizione automatica (Malesia)",
+ "paese": "MYS",
+ "livello": "nazionale",
+ "temi": [
+  "partecipazione-rappresentanza"
+ ],
+ "parole_chiave": [
+  "Undi18",
+  "diritto di voto",
+  "giovani elettori",
+  "registrazione automatica"
+ ],
+ "problema": "In Malesia si votava dai 21 anni e la registrazione elettorale era volontaria, per cui milioni di giovani adulti restavano fuori dalle liste.",
+ "politica": "Un emendamento costituzionale approvato dal Parlamento nel luglio 2019 e pubblicato il 10 settembre 2019 ha abbassato l'età di voto a 18 anni e introdotto la registrazione automatica degli elettori. Dopo rinvii e un ordine del tribunale è entrato in vigore il 16 gennaio 2022.",
+ "ente_responsabile": "Parlamento della Malesia; Commissione elettorale",
+ "anno_avvio": 2022,
+ "risultati": "Secondo lo studio ISEAS le liste elettorali sono passate da 15,22 a 21,02 milioni di persone (5,8 milioni in più, comprendendo anche l'effetto della registrazione automatica). Il primo voto con le nuove regole è stato quello dello Stato di Johor del 12 marzo 2022. L'autore segnala però che l'allargamento ha peggiorato la disparità di peso dei collegi: i giovani vivono soprattutto in circoscrizioni urbane molto grandi e sottorappresentate.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Lo studio ISEAS documenta l'allargamento dell'elettorato ma anche l'aumento della disparità di rappresentanza; è una valutazione dell'autore.",
+ "fonti": [
+  {
+   "titolo": "The Paradox of Malaysia's Lowering of Voting Age: Expanded Enfranchisement Devalued by More Unequal Representation",
+   "editore": "ISEAS - Yusof Ishak Institute",
+   "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2022-63-the-paradox-of-malaysias-lowering-of-voting-age-expanded-enfranchisement-devalued-by-more-unequal-representation-by-james-chai/",
+   "data_pubblicazione": "2022",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

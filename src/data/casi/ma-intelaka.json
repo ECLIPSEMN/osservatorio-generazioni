@@ -13,10 +13,10 @@
   "aree rurali"
  ],
  "problema": "A fine 2023 la disoccupazione marocchina era circa il 13% a livello nazionale e il 30% tra i giovani, con una forte perdita di posti nelle aree rurali e un'inattività femminile oltre il 70% (dati citati nella fonte).",
- "politica": "Lanciato nel 2020, Intelaka offre prestiti bancari garantiti dallo Stato a tassi agevolati, con accompagnamento, a giovani e piccoli imprenditori che non hanno garanzie proprie sufficienti.",
+ "politica": "Lanciato nel 2020, Intelaka è un programma integrato di sostegno ai promotori di progetti: prodotti di finanziamento bancario con un fondo di garanzia da 8 miliardi di dirham gestito dalla Cassa centrale di garanzia, per ripartire il rischio tra banche e promotori.",
  "ente_responsabile": "Governo del Marocco, con il sistema bancario",
  "anno_avvio": 2020,
- "risultati": "Secondo la stampa circa 35.000 imprenditori sono stati finanziati a maggio 2025. Il governatore della banca centrale ha ricordato che circa il 40% delle richieste è stato rifiutato e che il programma sarà rivisto. Un'indagine indipendente sugli effetti sull'occupazione, con il sostegno della Banca africana di sviluppo, era prevista tra luglio e settembre 2025; qui non risultano esiti pubblicati.",
+ "risultati": "A novembre 2020 il governatore della banca centrale riferiva 9.443 progetti finanziati e 1,9 miliardi di dirham di prestiti, con il 19% delle richieste rifiutate (Boursenews). Secondo Hespress, a maggio 2025 erano circa 35.000 i promotori finanziati e il governatore ricordava un rifiuto di circa il 40% delle richieste. Una indagine sugli effetti sull'occupazione era prevista tra luglio e settembre 2025; qui non risultano esiti pubblicati.",
  "esito": "non_ancora_valutato",
  "motivazione_esito": "Hespress (maggio 2025) riferisce che la valutazione d'impatto sull'occupazione era ancora da condurre; non sono stati verificati risultati pubblicati.",
  "fonti": [
@@ -26,8 +26,20 @@
    "url": "https://fr.hespress.com/425587-425587.html",
    "data_pubblicazione": "2025-05-23",
    "lingua": "fr"
+  },
+  {
+   "titolo": "Jouahri fait le point sur les réalisations du programme Intelaka",
+   "editore": "Boursenews",
+   "url": "https://www.boursenews.ma/article/maroc/jouahri-fait-le-point-sur-les-realisations-du-programme-intelaka",
+   "data_pubblicazione": "2020-11-24",
+   "lingua": "fr"
   }
  ],
  "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+ "aggiunto_il": "2026-12-18",
+ "budget": {
+  "importo": 8000000000,
+  "valuta": "MAD",
+  "nota": "Fondo di garanzia indicato da Boursenews (novembre 2020); non è la spesa effettiva del programma."
+ }
 }

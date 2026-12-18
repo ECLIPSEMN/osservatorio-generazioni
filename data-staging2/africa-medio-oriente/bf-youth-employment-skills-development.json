@@ -1,0 +1,37 @@
+{
+ "titolo": "Youth Employment and Skills Development Project (Burkina Faso)",
+ "paese": "BFA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "lavori pubblici",
+  "formazione professionale",
+  "giovani fuori dalla scuola",
+  "Burkina Faso"
+ ],
+ "problema": "In Burkina Faso molti giovani fuori dalla scuola non hanno accesso a occupazione temporanea né a competenze utili.",
+ "politica": "Il progetto IDA, approvato nel maggio 2013, offre lavoro temporaneo in opere pubbliche a forte intensità di manodopera e corsi di formazione, con un finanziamento iniziale di 50 milioni di dollari.",
+ "ente_responsabile": "Governo del Burkina Faso con IDA/Banca mondiale",
+ "budget": {
+  "importo": 48170000,
+  "valuta": "USD",
+  "nota": "Impegno rivisto; erogati 45,01 milioni"
+ },
+ "risultati": "Secondo il rapporto di completamento, 29.332 giovani hanno lavorato nei lavori pubblici (64% donne) e 15.061 si sono iscritti alla formazione, con il 60% occupato o autoimpiegato dopo un anno (obiettivo rivisto). I target sono stati abbassati nel 2017 per ritardi e obiettivi troppo ambiziosi; i partecipanti rurali hanno lavorato in media 12 giorni contro i 100 previsti.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Il rapporto, con la revisione IEG, assegna esito moderatamente soddisfacente con valutazione divisa tra target originali e rivisti.",
+ "fonti": [
+  {
+   "titolo": "Burkina Faso: Youth Employment and Skills Development Project, Implementation Completion Report",
+   "editore": "Banca mondiale",
+   "url": "http://documents1.worldbank.org/curated/en/276811622225970891/txt/Burkina-Faso-BF-Youth-Employment-Skills-Development.txt",
+   "data_pubblicazione": "2020-10-06",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

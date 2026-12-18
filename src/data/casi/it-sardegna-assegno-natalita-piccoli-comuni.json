@@ -1,40 +1,54 @@
 {
- "titolo": "Sardegna: assegno di natalita' (bonus 600 euro) nei piccoli comuni",
- "paese": "ITA",
- "regione": "Sardegna",
- "livello": "regionale",
- "temi": [
-  "natalita-famiglie",
-  "spopolamento-aree-interne"
- ],
- "parole_chiave": [
-  "assegno di natalita'",
-  "bonus bebe'",
-  "spopolamento",
-  "piccoli comuni",
-  "Sardegna"
- ],
- "problema": "Calo delle nascite e spopolamento dei piccoli comuni sardi.",
- "politica": "Per i nati, adottati o in preadozione dal 1 gennaio 2022, la Regione finanzia tramite i comuni sotto i 3.000 abitanti un assegno mensile di 600 euro per il primo figlio e 400 euro per i successivi, senza limiti di ISEE, fino ai 5 anni del bambino. Per averlo i genitori devono risiedere nel comune e mantenervi la residenza per almeno cinque anni. La domanda si presenta al comune.",
- "ente_responsabile": "Regione Autonoma della Sardegna e comuni",
- "anno_avvio": 2022,
- "budget": {
-  "importo": 7100000,
-  "valuta": "EUR",
-  "nota": "Stanziamento per il primo anno, per 275 comuni potenzialmente interessati, secondo L'Unione Sarda."
- },
- "risultati": "Nell'ottobre 2022 la sindaca di Guasila giudicava l'aiuto utile ma dubitava che fermasse lo spopolamento, perche' contano sanita', scuole e trasporti; la consigliera di parita' segnalava il rischio di discriminazione per le donne dei comuni piu' grandi. Non ho trovato dati sul numero di beneficiari ne' valutazioni.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Le fonti lette contengono solo il disegno della misura e commenti, senza dati di attuazione o valutazioni.",
- "fonti": [
-  {
-   "titolo": "In Sardegna ora c'e' il bonus bebe'",
-   "editore": "L'Unione Sarda",
-   "url": "https://www.unionesarda.it/3-minuti-con/in-sardegna-ora-ce-il-bonus-bebe-idw61yjb",
-   "data_pubblicazione": "2022-10-04",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Sardegna: assegno di natalità (bonus 600 euro) nei piccoli comuni",
+  "paese": "ITA",
+  "regione": "Sardegna",
+  "livello": "regionale",
+  "temi": [
+    "natalita-famiglie",
+    "spopolamento-aree-interne"
+  ],
+  "parole_chiave": [
+    "assegno di natalità",
+    "bonus bebè",
+    "spopolamento",
+    "piccoli comuni",
+    "Sardegna"
+  ],
+  "problema": "Calo delle nascite e spopolamento dei piccoli comuni sardi.",
+  "politica": "La legge regionale 3/2022 (art. 13) ha introdotto un assegno mensile di 600 euro per il primo figlio e 400 euro per i successivi, nati, adottati o in preadozione dal 2022, fino ai 5 anni del bambino e senza limiti di ISEE. Era rivolto ai nuclei residenti o trasferiti in comuni sotto i 3.000 abitanti; dal 2024 la legge regionale 1/2024 lo ha esteso ai comuni fino a 5.000. I comuni gestiscono le domande; nel 2022 era richiesto di mantenere la residenza almeno cinque anni.",
+  "ente_responsabile": "Regione Autonoma della Sardegna e comuni",
+  "anno_avvio": 2022,
+  "budget": {
+    "importo": 7098600,
+    "valuta": "EUR",
+    "nota": "Stanziamento 2022 per circa 275 comuni, secondo L'Unione Sarda."
+  },
+  "risultati": "Per l'anno 2024 la Regione ha liquidato ai comuni sotto i 5.000 abitanti una seconda tranche di 17.535.121,63 euro (determinazione del 26 settembre 2025). La delibera 30/52 del 2025 stima in 37.870.600 euro il fabbisogno cumulato al 31 dicembre 2024. Nel 2022 la sindaca di Guasila giudicava la misura utile ma dubitava che fermasse lo spopolamento. Non risultano valutazioni d'impatto sulle nascite o sulla residenza.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "Le fonti ufficiali documentano risorse e attuazione ma non valutano gli effetti sulla natalità o sullo spopolamento.",
+  "fonti": [
+    {
+      "titolo": "In Sardegna ora c'è il bonus bebe'",
+      "editore": "L'Unione Sarda",
+      "url": "https://www.unionesarda.it/3-minuti-con/in-sardegna-ora-ce-il-bonus-bebe-idw61yjb",
+      "data_pubblicazione": "2022-10-04",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Liquidazione e pagamento di euro 17.535.121,63 a sostegno dei Comuni con popolazione inferiore a 5000 abitanti (determinazione n. 1197)",
+      "editore": "Regione Autonoma della Sardegna, Assessorato dell'Igiene e Sanità e dell'Assistenza Sociale",
+      "url": "https://files.regione.sardegna.it/squidex/api/assets/redazionaleras/5a67aa6f-49eb-4c47-9fd7-16d11e8ae2f6/det-liq-pag-spop-2a-t-1197-29066-26.9.25.pdf",
+      "data_pubblicazione": "2025-09-26",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Deliberazione n. 30/52 del 5.06.2025 sulle linee guida del contributo per i nati nei comuni sotto 5.000 abitanti",
+      "editore": "Giunta regionale della Sardegna (copia sul sito del Comune di Narcao)",
+      "url": "https://narcao-api.municipiumapp.it/s3/4577/allegati/delibera-30-52-del-09-06-2025.pdf",
+      "data_pubblicazione": "2025-06-05",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

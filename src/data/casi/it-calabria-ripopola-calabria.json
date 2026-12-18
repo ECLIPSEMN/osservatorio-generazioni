@@ -1,0 +1,47 @@
+{
+ "titolo": "Ripopola Calabria: case dei borghi in comodato gratuito a chi si trasferisce",
+ "paese": "ITA",
+ "regione": "Calabria",
+ "livello": "regionale",
+ "temi": [
+  "spopolamento-aree-interne",
+  "casa-autonomia",
+  "fuga-talenti-rientro"
+ ],
+ "parole_chiave": [
+  "Ripopola Calabria",
+  "borghi",
+  "comodato d'uso",
+  "smart working",
+  "rientro"
+ ],
+ "problema": "Molti borghi calabresi si spopolano e hanno edifici comunali abbandonati o inutilizzati.",
+ "politica": "La Regione recupera immobili comunali esistenti e li concede in comodato gratuito per 10 anni a maggiorenni che non risiedono in Calabria e vi trasferiscono la residenza. Una graduatoria dà priorità a emigrati di ritorno, famiglie con figli, giovani coppie, lavoratori da remoto e professionisti. Il progetto pilota riguarda 50 abitazioni in 26 comuni.",
+ "ente_responsabile": "Regione Calabria",
+ "budget": {
+  "importo": 280000,
+  "valuta": "EUR",
+  "nota": "Tetto di spesa per ristrutturazione per singola unità abitativa (fino a 2.000 euro al metro quadro); non è un budget totale."
+ },
+ "risultati": "Al 18 dicembre 2026 la candidatura sulla piattaforma regionale è in scadenza (ore 17 del 18 dicembre). Non esistono ancora risultati o valutazioni.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Il programma è appena partito: le fonti descrivono bando e regole, non esiti.",
+ "fonti": [
+  {
+   "titolo": "Ripopola Calabria",
+   "editore": "Regione Calabria",
+   "url": "https://ripopola.regione.calabria.it/",
+   "data_pubblicazione": null,
+   "lingua": "it"
+  },
+  {
+   "titolo": "Ripopola Calabria, il piano di Occhiuto per le case gratis: come funziona",
+   "editore": "Open",
+   "url": "https://www.open.online/2026/11/04/ripopola-calabria-occhiuto-piano-case-gratis-come-funziona-video/",
+   "data_pubblicazione": "2026-11-04",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

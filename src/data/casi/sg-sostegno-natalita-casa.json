@@ -14,9 +14,9 @@
   "casa"
  ],
  "problema": "La fecondità di Singapore è scesa a 0,87 nel 2025, il minimo storico, da 0,97 nel 2024. Il governo cita costi, stress e conciliazione lavoro-famiglia, e definisce il calo una sfida esistenziale.",
- "politica": "Il pacchetto comprende Baby Bonus, MediSave per i neonati e Large Families Scheme, per un sostegno fino a 54.000 dollari singaporiani per figlio. Si aggiungono crediti per i bambini, sussidi scolastici e un nuovo congedo parentale condiviso di 10 settimane. Sul fronte casa, più appartamenti Build-To-Order e più alloggi con tempi di attesa ridotti per coppie e giovani famiglie.",
+ "politica": "Il pacchetto comprende Baby Bonus, MediSave Grant per i neonati e Large Families Scheme, per un sostegno fino a 54.000 dollari singaporiani per figlio (quattro anni prima il massimo era 32.000). Si aggiungono un nuovo congedo parentale condiviso di 10 settimane e il congedo di paternità raddoppiato e obbligatorio. Sul fronte casa, più appartamenti Build-To-Order e più alloggi con tempi di attesa ridotti per coppie e giovani famiglie. Un gruppo di lavoro guidato dalla ministra preparerà un \"Marriage and Parenthood Reset\".",
  "ente_responsabile": "National Population and Talent Division; Ministry of National Development",
- "risultati": "Il discorso di bilancio 2026 indica fecondità a 0,87 nel 2025 e nascite in calo in tutti i gruppi etnici, in parte per l'effetto Anno del Drago. I primi riscontri sul congedo condiviso sono positivi ma i tassi di utilizzo non sono ancora disponibili.",
+ "risultati": "Il discorso di bilancio 2026 indica fecondità a 0,87 nel 2025 (0,97 nel 2024), il minimo storico, in parte per il consueto calo di nascite dopo l'Anno del Drago: le nascite di residenti cinesi sono scese del 15% rispetto al 2024. Il Dipartimento di statistica conferma il dato.",
  "esito": "in_difficolta",
  "motivazione_esito": "Il ministro Indranee Rajah (CoS 2026) riporta il minimo storico della fecondità e parla di sfida esistenziale nonostante gli incentivi esistenti.",
  "fonti": [
@@ -25,6 +25,13 @@
    "editore": "National Population and Talent Division, Singapore",
    "url": "https://www.population.gov.sg/speech-by-minister-indranee-rajah-on-population-at-the-committee-of-supply-debate-2026/",
    "data_pubblicazione": "2026-02-26",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Total Fertility Rate 2025",
+   "editore": "Singapore Department of Statistics",
+   "url": "https://www.singstat.gov.sg/find-data/explore-data-themes/population/births-and-fertility/latest-news-data",
+   "data_pubblicazione": "2026-05-06",
    "lingua": "en"
   }
  ],

@@ -1,0 +1,33 @@
+{
+ "titolo": "Scozia: voto a 16 e 17 anni nel referendum 2014",
+ "paese": "GBR",
+ "regione": "Scozia",
+ "livello": "regionale",
+ "temi": [
+  "partecipazione-rappresentanza"
+ ],
+ "parole_chiave": [
+  "voto a 16 anni",
+  "referendum",
+  "Scozia",
+  "giovani elettori"
+ ],
+ "problema": "I giovani sotto i 18 anni non partecipano alle decisioni politiche che li riguardano.",
+ "politica": "Per il referendum sull'indipendenza del 18 settembre 2014 la Scozia ha esteso il voto ai 16 e 17enni.",
+ "ente_responsabile": "Parlamento e Governo scozzese",
+ "anno_avvio": 2014,
+ "risultati": "Un sondaggio ICM post-voto su 1.852 persone stima l'affluenza dei 16-17enni al 75% (54% tra i 18-24enni), ma il campione di 16-17enni è di 112 persone e l'autore avverte che la stima non è precisa.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Esiste solo una stima da sondaggio con campione limitato; manca un conteggio ufficiale per età.",
+ "fonti": [
+  {
+   "titolo": "So How Many 16 and 17 Year Olds Voted?",
+   "editore": "What Scotland Thinks",
+   "url": "https://www.whatscotlandthinks.org/2014/12/many-16-17-year-olds-voted/",
+   "data_pubblicazione": "2014-12",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

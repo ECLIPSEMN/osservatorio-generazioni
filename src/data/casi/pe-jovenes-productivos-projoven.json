@@ -9,23 +9,29 @@
  "parole_chiave": [
   "formazione professionale",
   "lavoro formale",
-  "informalita",
+  "informalità",
   "giovani poveri"
  ],
- "problema": "In un contesto di alta informalita lavorativa, i giovani poveri hanno poche opportunita di ottenere un impiego formale.",
- "politica": "Il programma di formazione al lavoro del ministero del Lavoro (nato come Projoven, oggi Jóvenes Productivos) prepara giovani a basso reddito per l'inserimento lavorativo.",
- "ente_responsabile": "Ministerio de Trabajo y Promocion del Empleo (MTPE)",
- "anno_avvio": 1996,
- "risultati": "Secondo la nota di Andina su un rapporto CAF, la prima valutazione sperimentale del programma ha trovato un impatto di lungo periodo sulle opportunita di impiego formale; la stessa fonte indica circa 90.000 giovani beneficiati e un tasso di inserimento del 40%, senza quantificare l'effetto sul lavoro formale. L'anno di avvio (1996) deriva da un risultato di ricerca non aperto direttamente e va ricontrollato.",
+ "problema": "In un contesto di alta informalità lavorativa, i giovani poveri hanno poche opportunità di ottenere un impiego formale.",
+ "politica": "Il programma del ministero del Lavoro (nato come Projoven, oggi Jóvenes Productivos) offre gratuitamente formazione tecnica (anche in formato duale con le imprese), certificazione delle competenze, sostegno all'autoimpiego e collegamento con imprese formali a persone dai 15 anni in su in condizione di povertà o vulnerabilità socio-lavorativa.",
+ "ente_responsabile": "Ministerio de Trabajo y Promoción del Empleo (MTPE)",
+ "risultati": "Secondo la nota di Andina su un rapporto CAF (2017), la prima valutazione sperimentale del programma ha trovato un impatto di lungo periodo sulle opportunità di impiego formale; la stessa fonte indica circa 90.000 giovani beneficiati e un tasso di inserimento del 40%, senza quantificare l'effetto sul lavoro formale. Secondo El Peruano, tra il 10 ottobre e il 5 dicembre 2025 il programma ha formato 1.674 giovani e ne ha collocati 768 in imprese formali.",
  "esito": "risultati_positivi",
- "motivazione_esito": "Andina riporta la conclusione della valutazione sperimentale citata da CAF (effetto di lungo periodo sulla formalita); la fonte e secondaria e non quantifica l'effetto.",
+ "motivazione_esito": "Andina riporta la conclusione della valutazione sperimentale citata da CAF (effetto di lungo periodo sulla formalità); la fonte è secondaria e non quantifica l'effetto.",
  "fonti": [
   {
    "titolo": "CAF: programas laborales aumentan oportunidades de empleo formal en Peru",
    "editore": "Agencia Andina",
    "url": "https://andina.pe/ingles/noticia-caf-programas-laborales-aumentan-oportunidades-empleo-formal-peru-669627.aspx",
-   "data_pubblicazione": null,
+   "data_pubblicazione": "2017-06-05",
    "lingua": "en"
+  },
+  {
+   "titolo": "Más de 1 600 jóvenes vulnerables acceden a capacitación y empleo con Jóvenes Productivos",
+   "editore": "El Peruano",
+   "url": "https://elperuano.pe/noticia/285604-mas-de-1-600-jovenes-vulnerables-acceden-a-capacitacion-y-empleo-con-jovenes-productivos",
+   "data_pubblicazione": "2025-12-22",
+   "lingua": "es"
   }
  ],
  "data_verifica": "2026-12-18",

@@ -1,0 +1,41 @@
+{
+ "titolo": "Politica della «doppia riduzione» di compiti e lezioni private (Cina)",
+ "paese": "CHN",
+ "livello": "nazionale",
+ "temi": [
+  "istruzione-competenze",
+  "benessere-salute-mentale",
+  "natalita-famiglie"
+ ],
+ "parole_chiave": [
+  "doppia riduzione",
+  "compiti a casa",
+  "lezioni private",
+  "pressione scolastica"
+ ],
+ "problema": "In Cina oltre il 90% dei bambini in età scolare frequentava qualche forma di istruzione extrascolastica (indagine 2020), con costi elevati per le famiglie e forte pressione sugli studenti.",
+ "politica": "Il 24 luglio 2021 sono state diffuse norme che riducono compiti e formazione extrascolastica nella scuola dell'obbligo: niente compiti scritti per i più piccoli, divieto di lezioni di materie scolastiche nei weekend, nei giorni festivi e durante le vacanze, e obbligo per gli istituti di registrarsi come enti non profit.",
+ "ente_responsabile": "Ufficio generale del Partito comunista cinese e Ufficio generale del Consiglio di Stato",
+ "anno_avvio": 2021,
+ "risultati": "Un rapporto del ministero degli Esteri neozelandese riferisce che circa due terzi degli istituti di ripetizioni di Pechino e più del 20% di quelli di Shanghai hanno chiuso dopo luglio 2021, e che alcune famiglie si sono rivolte a lezioni individuali informali. Le fonti consultate non misurano gli effetti su benessere degli studenti o spese delle famiglie.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le fonti descrivono le norme e l'effetto sul mercato, non gli esiti per studenti e famiglie.",
+ "fonti": [
+  {
+   "titolo": "China launches education industry reforms, November 2021",
+   "editore": "New Zealand Ministry of Foreign Affairs and Trade",
+   "url": "https://www.mfat.govt.nz/en/trade/mfat-market-reports/china-launches-education-industry-reforms-november-2021",
+   "data_pubblicazione": "2021-11",
+   "lingua": "en"
+  },
+  {
+   "titolo": "China Releases \"Double Reduction\" Policy in Education Sector",
+   "editore": "WilmerHale",
+   "url": "https://www.wilmerhale.com/en/insights/client-alerts/20210823-china-releases-double-reduction-policy-in-education-sector",
+   "data_pubblicazione": "2021-08-23",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

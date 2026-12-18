@@ -1,0 +1,50 @@
+{
+ "titolo": "Giovanisì: il progetto della Toscana per l'autonomia dei giovani",
+ "paese": "ITA",
+ "regione": "Toscana",
+ "livello": "regionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze",
+  "imprenditoria-giovanile",
+  "casa-autonomia",
+  "partecipazione-rappresentanza"
+ ],
+ "parole_chiave": [
+  "Giovanisì",
+  "tirocini",
+  "autonomia giovanile",
+  "Toscana",
+  "valutazione IRPET"
+ ],
+ "problema": "I giovani toscani incontrano ostacoli nel passaggio a lavoro, casa e imprenditorialità. Le misure sparse tra assessorati risultavano frammentate.",
+ "politica": "La Regione Toscana ha riunito in un unico progetto, finanziato con risorse regionali, nazionali ed europee, opportunità per chi ha fino a 40 anni. Gli ambiti sono cinque: studio e formazione, lavoro, impresa, partecipazione e cultura. Tra le misure ci sono tirocini cofinanziati, formazione professionale e voucher.",
+ "ente_responsabile": "Regione Toscana",
+ "anno_avvio": 2011,
+ "budget": {
+  "importo": 2000000000,
+  "valuta": "EUR",
+  "nota": "Risorse impegnate complessivamente, indicate dalla Regione come «più di 2 miliardi»."
+ },
+ "risultati": "La Regione dichiara oltre 850.000 giovani coinvolti e più di 110 opportunità. Una valutazione IRPET del 2020, su alcune misure, stima che i tirocini aumentino la probabilità di un avviamento al lavoro di circa 14-16 punti percentuali rispetto a chi si iscrive soltanto al centro per l'impiego. I tirocini cofinanziati da Giovanisì mostrano chance ulteriori.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "La valutazione IRPET (gennaio 2020) con metodo controfattuale rileva effetti positivi dei tirocini; riguarda solo alcune misure e non l'intero progetto.",
+ "fonti": [
+  {
+   "titolo": "Giovanisì",
+   "editore": "Regione Toscana",
+   "url": "https://www.regione.toscana.it/it/giovanisi",
+   "data_pubblicazione": "2026-11-13",
+   "lingua": "it"
+  },
+  {
+   "titolo": "La valutazione di alcune misure del programma GiovaniSì",
+   "editore": "IRPET",
+   "url": "https://www.irpet.it/wp-content/uploads/2023/06/irpet-giovanis-18-02-2020.pdf",
+   "data_pubblicazione": "2020-01-01",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

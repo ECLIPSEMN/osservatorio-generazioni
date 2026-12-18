@@ -1,40 +1,40 @@
 {
- "titolo": "AusBildung bis 18: obbligo formativo fino ai 18 anni",
- "paese": "AUT",
- "livello": "nazionale",
- "temi": [
-  "istruzione-competenze",
-  "lavoro-neet"
- ],
- "parole_chiave": [
-  "obbligo formativo",
-  "abbandono scolastico",
-  "youth coaching",
-  "NEET"
- ],
- "problema": "Chi termina l'obbligo scolastico e non prosegue studi o formazione rischia di restare senza qualifiche e fuori dal mercato del lavoro.",
- "politica": "Dal 2016 la legge sull'obbligo formativo impone ai giovani residenti di proseguire istruzione o formazione dopo i nove anni di scuola, fino ai 18 anni o al conseguimento di un titolo. Il sistema prevede offerte formative, consulenza (tra cui il Jugendcoaching), coordinamento regionale e, come ultimo strumento, sanzioni amministrative.",
- "ente_responsabile": "Ministero federale degli affari sociali (Sozialministerium) con ministeri, Länder e parti sociali",
- "anno_avvio": 2016,
- "risultati": "Secondo il bilancio decennale del ministero (settembre 2026), oltre 36.000 giovani sono stati accompagnati e oltre l'86% degli accompagnamenti si è chiuso positivamente; nel 2025 sono stati seguiti circa 6.000 giovani (circa 2.000 nel 2018). Si tratta di dati ministeriali. Una valutazione scientifica di WIFO, öibf e Statistik Austria è in corso, con risultati attesi a luglio 2027.",
- "esito": "in_corso",
- "motivazione_esito": "Il ministero riporta dati positivi, ma la valutazione scientifica indipendente non è ancora disponibile (prevista per luglio 2027).",
- "fonti": [
-  {
-   "titolo": "10 Jahre Ausbildungspflicht: AusBildung bis 18",
-   "editore": "Sozialministerium (Austria)",
-   "url": "https://www.sozialministerium.gv.at/Services/Aktuelles/archiv-2026/ab18.html",
-   "data_pubblicazione": "2026-09-18",
-   "lingua": "de"
-  },
-  {
-   "titolo": "Education up to the age of 18",
-   "editore": "oesterreich.gv.at",
-   "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/lehre-und-berufsbildende-schulen/ausbildung_bis_18",
-   "data_pubblicazione": null,
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "AusBildung bis 18: obbligo formativo fino ai 18 anni",
+  "paese": "AUT",
+  "livello": "nazionale",
+  "temi": [
+    "istruzione-competenze",
+    "lavoro-neet"
+  ],
+  "parole_chiave": [
+    "obbligo formativo",
+    "abbandono scolastico",
+    "youth coaching",
+    "NEET"
+  ],
+  "problema": "Chi termina l'obbligo scolastico e non prosegue studi o formazione rischia di restare senza qualifiche e fuori dal mercato del lavoro.",
+  "politica": "Dal 2016 la legge sull'obbligo formativo impone ai giovani residenti di proseguire istruzione o formazione dopo i nove anni di scuola, fino ai 18 anni o al conseguimento di un titolo. Il sistema prevede offerte formative, consulenza (tra cui il Jugendcoaching), coordinamento regionale e, come ultimo strumento, sanzioni amministrative.",
+  "ente_responsabile": "Ministero federale degli affari sociali (Sozialministerium) con ministeri, Länder e parti sociali",
+  "anno_avvio": 2016,
+  "risultati": "Secondo il bilancio decennale del ministero (settembre 2026), oltre 36.000 giovani sono stati accompagnati e oltre l'86% degli accompagnamenti si è chiuso positivamente; nel 2025 sono stati seguiti circa 6.000 giovani (circa 2.000 nel 2018). Si tratta di dati ministeriali. Una valutazione scientifica di WIFO, öibf e Statistik Austria è in corso, con risultati attesi a luglio 2027.",
+  "esito": "in_corso",
+  "motivazione_esito": "Il ministero riporta dati positivi, ma la valutazione scientifica indipendente non è ancora disponibile (prevista per luglio 2027).",
+  "fonti": [
+    {
+      "titolo": "10 Jahre Ausbildungspflicht: AusBildung bis 18",
+      "editore": "Sozialministerium (Austria)",
+      "url": "https://www.sozialministerium.gv.at/Services/Aktuelles/archiv-2026/ab18.html",
+      "data_pubblicazione": "2026-09-18",
+      "lingua": "de"
+    },
+    {
+      "titolo": "Education up to the age of 18",
+      "editore": "oesterreich.gv.at",
+      "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/lehre-und-berufsbildende-schulen/ausbildung_bis_18",
+      "data_pubblicazione": null,
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

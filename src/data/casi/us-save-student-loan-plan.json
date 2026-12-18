@@ -1,5 +1,5 @@
 {
- "titolo": "Stati Uniti: piano di rimborso SAVE per i prestiti universitari, bloccato dai tribunali",
+ "titolo": "Stati Uniti: piano di rimborso SAVE per i prestiti universitari, bloccato dai tribunali e in chiusura",
  "paese": "USA",
  "livello": "nazionale",
  "temi": [
@@ -16,15 +16,22 @@
  "politica": "Il piano SAVE, introdotto dall'amministrazione Biden, calcolava la rata come quota del reddito disponibile e puntava ad abbassare i pagamenti mensili e ad anticipare la cancellazione del residuo rispetto ai piani precedenti.",
  "ente_responsabile": "U.S. Department of Education",
  "anno_avvio": 2023,
- "risultati": "La CBS riporta che circa 8 milioni di iscritti erano coinvolti e che una coalizione di Stati a guida repubblicana ha contestato il piano come eccedente i poteri dell'amministrazione; il 18 luglio 2024 l'8th Circuit ha sospeso le parti non ancora bloccate dai tribunali inferiori. La fonte letta e di luglio 2024 e non copre gli sviluppi successivi.",
+ "risultati": "La CBS riporta che circa 8 milioni di iscritti erano coinvolti e che una coalizione di Stati a guida repubblicana ha contestato il piano come eccedente i poteri dell'amministrazione; il 18 luglio 2024 l'8th Circuit ha sospeso le parti non ancora bloccate dai tribunali inferiori. Il 9 dicembre 2025 il Dipartimento dell'Istruzione ha annunciato con il Missouri una proposta di accordo per chiudere il piano: nessuna nuova iscrizione, domande pendenti respinte e tempo limitato per passare a un altro piano; secondo la CBS gli iscritti erano oltre 7 milioni e l'accordo attendeva l'approvazione del tribunale. Lo stato successivo non è stato verificato.",
  "esito": "in_difficolta",
- "motivazione_esito": "Articolo CBS News del luglio 2024: il piano e stato bloccato in sede giudiziaria dopo il ricorso degli Stati; non e disponibile una valutazione degli effetti sui debitori.",
+ "motivazione_esito": "CBS News (luglio 2024 e dicembre 2025): il piano è stato bloccato in sede giudiziaria e l'amministrazione ha proposto di chiuderlo; non è disponibile una valutazione degli effetti sui debitori.",
  "fonti": [
   {
    "titolo": "Student loan repayment plan SAVE blocked by federal appeals court",
    "editore": "CBS News",
    "url": "https://www.cbsnews.com/news/student-loan-repayment-plan-save-blocked-by-federal-appeals-court",
    "data_pubblicazione": "2024-07-18",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Trump administration moves to end the SAVE plan for millions of student borrowers",
+   "editore": "CBS News",
+   "url": "https://www.cbsnews.com/news/student-loan-repayment-save-plan-ending",
+   "data_pubblicazione": "2025-12-10",
    "lingua": "en"
   }
  ],

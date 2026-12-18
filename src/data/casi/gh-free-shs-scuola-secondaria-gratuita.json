@@ -1,0 +1,40 @@
+{
+ "titolo": "Free SHS: scuola secondaria superiore gratuita in Ghana",
+ "paese": "GHA",
+ "livello": "nazionale",
+ "temi": [
+  "istruzione-competenze",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "scuola secondaria gratuita",
+  "completamento scolastico",
+  "Ghana",
+  "ragazze"
+ ],
+ "problema": "Prima della riforma il Ghana aveva alta frequenza alle elementari ma un accesso molto più basso alle scuole secondarie superiori, frenato soprattutto dai costi per le famiglie.",
+ "politica": "Dal 2017 la politica Free SHS elimina i costi di accesso alla scuola secondaria superiore pubblica (rette, libri, vitto e alloggio nei convitti).",
+ "ente_responsabile": "Ministero dell'Istruzione del Ghana",
+ "anno_avvio": 2017,
+ "risultati": "Uno studio UNU-MERIT confronta distretti con alta e bassa quota di studenti prima esclusi e stima che il completamento delle superiori sia salito di 14,9 punti percentuali. Lo stesso studio non trova prove di un miglioramento della qualità e segnala dubbi sulla sostenibilità finanziaria e sul sovraffollamento. Un esperimento randomizzato precedente (borse di studio, non la politica nazionale) mostra che i costi sono una barriera chiave: 73% di iscrizioni tra i vincitori contro 38% dei non vincitori.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Lo studio UNU-MERIT rileva più completamento ma nessun miglioramento della qualità, con critiche su sostenibilità.",
+ "fonti": [
+  {
+   "titolo": "Ghana's free high school policy: getting more girls to complete secondary education",
+   "editore": "UNU-MERIT",
+   "url": "https://unu.edu/article/ghanas-free-high-school-policy-getting-more-girls-complete-secondary-education",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  },
+  {
+   "titolo": "Estimating the Benefit to Secondary School in Africa: Experimental Evidence from Ghana (policy brief)",
+   "editore": "International Growth Centre (Duflo, Dupas, Kremer)",
+   "url": "https://assets.publishing.service.gov.uk/media/57a08aa5e5274a27b20006d1/Duflo-Et-Al-2012-Policy-Brief.pdf",
+   "data_pubblicazione": "2012-03",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

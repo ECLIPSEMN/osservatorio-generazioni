@@ -1,0 +1,38 @@
+{
+ "titolo": "Danimarca: età pensionabile a 70 anni nel 2040, legata alla speranza di vita",
+ "paese": "DNK",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "età pensionabile",
+  "speranza di vita",
+  "pensioni",
+  "sostenibilità"
+ ],
+ "problema": "L'aumento della longevità aumenta la spesa pensionistica e rischia di caricare i costi sulle generazioni più giovani.",
+ "politica": "Dalla riforma del 2006 l'età della pensione di base segue la speranza di vita, con verifica ogni cinque anni da parte del Parlamento. Il 22 maggio 2025 il Folketing ha approvato il passaggio da 69 a 70 anni nel 2040; gli scatti precedenti sono 68 anni nel 2030 e 69 nel 2035.",
+ "ente_responsabile": "Ministero dell'Occupazione e della Parità di genere; Folketing",
+ "risultati": "Secondo il comunicato del ministero, la misura rafforza le finanze pubbliche di circa 15 miliardi di corone danesi dal 2040 (prezzi 2025). La ministra ha dichiarato che sarà l'ultimo aumento deciso con il meccanismo automatico e che il governo vuole negoziare entro il 2030 un sistema più equo.",
+ "esito": "in_corso",
+ "motivazione_esito": "La legge è stata approvata nel 2025 e produrrà effetti dal 2040; il dato fiscale è una stima ministeriale, non una valutazione ex post.",
+ "fonti": [
+  {
+   "titolo": "Forhøjelse af folkepensionsalderen i 2040 sikrer velfærden",
+   "editore": "Beskæftigelses- og Ligestillingsministeriet (via Ritzau)",
+   "url": "https://via.ritzau.dk/pressemeddelelse/14420769/forhojelse-af-folkepensionsalderen-i-2040-sikrer-velfaerden?lang=da",
+   "data_pubblicazione": "2025-05-22",
+   "lingua": "da"
+  },
+  {
+   "titolo": "Retirement at 70",
+   "editore": "Friedrich-Ebert-Stiftung Nordic Countries",
+   "url": "https://nordics.fes.de/news/retirement-at-70.html",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

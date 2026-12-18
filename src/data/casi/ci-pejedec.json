@@ -1,0 +1,37 @@
+{
+ "titolo": "PEJEDEC: progetto occupazione giovanile e sviluppo delle competenze (Costa d'Avorio)",
+ "paese": "CIV",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "PEJEDEC",
+  "inserimento professionale",
+  "Banca mondiale",
+  "Costa d'Avorio"
+ ],
+ "problema": "La Costa d'Avorio ha un'alta domanda di impiego tra i giovani e cerca dispositivi di inserimento su scala nazionale.",
+ "politica": "Il PEJEDEC è un progetto a fasi con sostegno della Banca mondiale. La fase 3 mira ad accompagnare 68.000 giovani entro il 2026 con un budget superiore a 31 miliardi di franchi CFA.",
+ "ente_responsabile": "Governo della Costa d'Avorio, con Banca mondiale",
+ "budget": {
+  "importo": 31000000000,
+  "valuta": "XOF",
+  "nota": "Oltre 31 miliardi di FCFA per la fase 3, secondo la stampa"
+ },
+ "risultati": "Per le fasi 1 e 2 la stampa riporta il 110% degli obiettivi, con 65.631 beneficiari e il 72% inserito nel lavoro. Sono dati dichiarati dal progetto, non una valutazione indipendente.",
+ "esito": "in_corso",
+ "motivazione_esito": "L'articolo riporta risultati autodichiarati e obiettivi della fase 3 ancora in corso.",
+ "fonti": [
+  {
+   "titolo": "Côte d'Ivoire: PEJEDEC 3, plus de 31 milliards de Fcfa pour la prise en charge de 68 000 jeunes d'ici à 2026",
+   "editore": "AllAfrica",
+   "url": "https://fr.allafrica.com/stories/202303190046.html",
+   "data_pubblicazione": "2023-03-19",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

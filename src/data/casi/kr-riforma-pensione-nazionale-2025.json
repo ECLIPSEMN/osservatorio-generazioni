@@ -1,0 +1,40 @@
+{
+ "titolo": "Riforma della pensione nazionale (Corea del Sud, 2025)",
+ "paese": "KOR",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale",
+  "invecchiamento-solidarieta"
+ ],
+ "parole_chiave": [
+  "pensioni",
+  "aliquota contributiva",
+  "sostenibilità",
+  "giovani contribuenti"
+ ],
+ "problema": "Il fondo pensione pubblico coreano era destinato a esaurirsi nel 2055 senza interventi, e il dibattito sul carico sulle generazioni più giovani era acceso. L'aliquota contributiva era ferma al 9% dal 1998.",
+ "politica": "La riforma approvata il 20 marzo 2025 porta l'aliquota dal 9% al 13% con aumenti di 0,5 punti l'anno dal 2026 e alza il tasso di sostituzione al 43%. Sono stati estesi i crediti contributivi per la nascita di figli e per il servizio militare.",
+ "ente_responsabile": "Assemblea nazionale e governo della Corea del Sud",
+ "anno_avvio": 2025,
+ "risultati": "Secondo il Korea Times la riforma dovrebbe spostare l'esaurimento del fondo dal 2055 al 2064. Un'analisi pubblicata sul portale governativo Korea.kr parla di uno slittamento di 8-15 anni e propone come passo futuro un meccanismo di aggiustamento automatico. Il partito di maggioranza l'ha presentata come misura per «dare speranza alle giovani generazioni».",
+ "esito": "in_corso",
+ "motivazione_esito": "Le fonti riportano proiezioni e non risultati osservati; la riforma entra in vigore dal 2026.",
+ "fonti": [
+  {
+   "titolo": "National pension subscribers to pay more, receive more under first reform in 18 years",
+   "editore": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/business/banking-finance/20250320/national-pension-subscribers-to-pay-more-receive-more-under-first-reform-in-18-years",
+   "data_pubblicazione": "2025-03-20",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Commento sulla riforma della pensione nazionale (S. Jae-eun, Hallym University)",
+   "editore": "Korea.kr - Governo della Corea del Sud",
+   "url": "https://m.korea.kr/news/contributePolicyView.do?newsId=148941915",
+   "data_pubblicazione": "2025-04-17",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

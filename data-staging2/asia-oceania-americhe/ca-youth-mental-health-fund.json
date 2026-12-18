@@ -1,0 +1,32 @@
+{
+ "titolo": "Youth Mental Health Fund (Canada)",
+ "paese": "CAN",
+ "livello": "nazionale",
+ "temi": [
+  "benessere-salute-mentale"
+ ],
+ "parole_chiave": [
+  "salute mentale giovanile",
+  "servizi comunitari",
+  "giovani indigeni",
+  "fondo federale"
+ ],
+ "problema": "In Canada quasi due terzi dei disturbi mentali compaiono prima dei 25 anni e il tasso di suicidio tra i giovani indigeni di 15-24 anni è 5-6 volte quello dei non indigeni.",
+ "politica": "Il fondo federale finanzia organizzazioni comunitarie per ampliare l'accesso a servizi di salute mentale per giovani di 12-25 anni, con priorità a gruppi come giovani neri, indigeni, LGBTQ+, rurali, migranti e a basso reddito. Sostiene anche servizi di benessere guidati da comunità indigene.",
+ "ente_responsabile": "Public Health Agency of Canada / Health Canada",
+ "anno_avvio": 2024,
+ "risultati": "La pagina ufficiale elenca singoli accordi di finanziamento (da circa 400.000 a circa 16 milioni di dollari) con durata fino al 2029. Non riporta risultati.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Programma in avvio; la fonte elenca finanziamenti, non esiti.",
+ "fonti": [
+  {
+   "titolo": "Youth mental health: About the Youth Mental Health Fund",
+   "editore": "Public Health Agency of Canada",
+   "url": "https://www.canada.ca/en/public-health/topics/mental-health-wellness/about-youth-mental-health-fund.html",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

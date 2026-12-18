@@ -1,0 +1,40 @@
+{
+ "titolo": "Le Marche per i giovani: incentivi alle imprese che assumono under 36 disoccupati",
+ "paese": "ITA",
+ "regione": "Marche",
+ "livello": "regionale",
+ "temi": [
+  "lavoro-neet",
+  "fuga-talenti-rientro"
+ ],
+ "parole_chiave": [
+  "incentivo assunzioni",
+  "under 36",
+  "rientro",
+  "POC Marche",
+  "de minimis"
+ ],
+ "problema": "Secondo la Regione nel 2025 solo il 10,4% delle nuove assunzioni era a tempo indeterminato, e il 60% dei giovani indica la mancanza di lavoro come causa principale dell'uscita dalla regione.",
+ "politica": "L'avviso finanzia le imprese che assumono giovani di 18-35 anni disoccupati e residenti nelle Marche, o originari rientrati o provenienti da fuori. L'incentivo forfettario è di 19.500 euro per un tempo indeterminato a tempo pieno e 6.500 euro per un determinato di almeno 12 mesi, fino a 39.000 euro per impresa.",
+ "ente_responsabile": "Regione Marche",
+ "anno_avvio": 2026,
+ "budget": {
+  "importo": 1500000,
+  "valuta": "EUR",
+  "nota": "Risorse POC Marche 2014-2020, annualità 2026."
+ },
+ "risultati": "Le domande si sono aperte l'8 maggio 2026 e chiuse l'8 giugno 2026. Le fonti lette non riportano numero di assunzioni incentivate né esiti.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "L'avviso è recente e non è stata trovata alcuna valutazione.",
+ "fonti": [
+  {
+   "titolo": "Avviso pubblico «Le Marche per i giovani: Aiuti alle assunzioni di giovani disoccupati»",
+   "editore": "Regione Marche",
+   "url": "https://bandi.regione.marche.it/Allegati/25179/Allegato%20A%20AVVISO%20assunzioni%20giovani.pdf",
+   "data_pubblicazione": "2026",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

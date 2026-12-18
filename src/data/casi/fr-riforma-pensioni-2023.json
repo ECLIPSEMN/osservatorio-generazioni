@@ -1,0 +1,32 @@
+{
+ "titolo": "Francia: riforma delle pensioni 2023 (età legale a 64 anni)",
+ "paese": "FRA",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "pensioni",
+  "età legale",
+  "64 anni",
+  "riforma"
+ ],
+ "problema": "L'invecchiamento della popolazione mette sotto pressione l'equilibrio del sistema pensionistico a ripartizione, finanziato dai lavoratori attivi.",
+ "politica": "La legge del 14 aprile 2023 alza l'età legale di pensionamento da 62 a 64 anni, con aumento di tre mesi per generazione dal 1° settembre 2023 (prima generazione interessata: nati dal 1° settembre 1961). La durata contributiva per la pensione piena arriva a 43 anni nel 2027; l'età per la pensione senza penalità resta 67 anni. Restano pensionamenti anticipati per carriere lunghe.",
+ "ente_responsabile": "Governo francese; Parlamento",
+ "anno_avvio": 2023,
+ "risultati": "Il Conseil constitutionnel ha convalidato il 14 aprile 2023 la parte essenziale del testo e annullato alcune disposizioni come cavaliers sociaux (tra cui l'indice senior). La fonte non riporta valutazioni degli effetti sul lavoro dei giovani o sui conti.",
+ "esito": "in_corso",
+ "motivazione_esito": "La riforma è in fase di attuazione graduale; la fonte consultata riporta il contenuto della legge e la decisione costituzionale, non valutazioni di impatto.",
+ "fonti": [
+  {
+   "titolo": "Réforme des retraites : promulgation de la loi le 14 avril 2023",
+   "editore": "La finance pour tous",
+   "url": "https://www.lafinancepourtous.com/2023/04/18/reforme-des-retraites-promulgation-de-la-loi-le-14-avril-2023/",
+   "data_pubblicazione": "2023-04-18",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

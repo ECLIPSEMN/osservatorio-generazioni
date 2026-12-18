@@ -1,0 +1,40 @@
+{
+ "titolo": "Employment Tax Incentive per l'occupazione giovanile (Sudafrica)",
+ "paese": "ZAF",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "incentivo fiscale",
+  "assunzioni giovani",
+  "disoccupazione giovanile",
+  "Sudafrica"
+ ],
+ "problema": "In Sudafrica i giovani tra 18 e 29 anni sono quasi un terzo della popolazione in età lavorativa e la loro disoccupazione è molto alta. Assumere lavoratori giovani e inesperti è percepito come rischioso e costoso dalle imprese.",
+ "politica": "L'Employment Tax Incentive riduce il costo di assunzione di lavoratori tra 18 e 29 anni nel settore formale: il datore di lavoro recupera una parte delle imposte sul lavoro, fino a 1.000 rand al mese per lavoratore nel primo anno. Il sussidio è in vigore da gennaio 2014.",
+ "ente_responsabile": "National Treasury e South African Revenue Service",
+ "anno_avvio": 2014,
+ "risultati": "Il Tesoro riporta 6,3 miliardi di rand richiesti tra gennaio 2014 e febbraio 2016 e un buon raggiungimento della fascia 18-29 anni, ma nota che gli esiti occupazionali dei giovani nel periodo non sono migliorati in modo significativo. Lo studio indipendente di UNU-WIDER (2017) non trova un effetto statisticamente significativo in media sull'occupazione giovanile; un effetto positivo compare solo nelle imprese sotto i 200 addetti, senza poter distinguere causa e crescita normale.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "La valutazione del Tesoro e lo studio UNU-WIDER indicano buona adesione ma nessun effetto medio significativo sull'occupazione giovanile.",
+ "fonti": [
+  {
+   "titolo": "Employment Tax Incentive: descriptive memo and executive summary for Nedlac",
+   "editore": "National Treasury, Repubblica del Sudafrica",
+   "url": "https://archive.treasury.gov.za/comm_media/press/2016/20160810%20-%20ETI%20descriptive%20memo%20With%20Exec%20summ%20For%20Nedlac.pdf",
+   "data_pubblicazione": "2016-08-10",
+   "lingua": "en"
+  },
+  {
+   "titolo": "The effects of the Employment Tax Incentive on South African employment",
+   "editore": "UNU-WIDER (Ebrahim, Leibbrandt, Ranchhod)",
+   "url": "https://wider.unu.edu/publication/effects-employment-tax-incentive-south-african-employment",
+   "data_pubblicazione": "2017-01",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

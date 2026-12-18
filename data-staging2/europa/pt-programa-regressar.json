@@ -1,0 +1,39 @@
+{
+ "titolo": "Portogallo: Programa Regressar per il rientro degli emigrati",
+ "paese": "PRT",
+ "livello": "nazionale",
+ "temi": [
+  "fuga-talenti-rientro"
+ ],
+ "parole_chiave": [
+  "rientro",
+  "emigrati",
+  "incentivi",
+  "IEFP"
+ ],
+ "problema": "Il Portogallo ha perso molti giovani qualificati per l'emigrazione, in particolare dopo la crisi del 2011-2015.",
+ "politica": "Il programma, creato nel 2019, offre sostegno finanziario gestito dall'IEFP agli emigrati che tornano e iniziano un lavoro, con maggiorazione del 25% se si stabiliscono nell'interno. Include riduzione del 50% dell'IRS per cinque anni, aiuto al trasporto dei beni, sostegno alla creazione di impiego e al riconoscimento dei titoli di studio.",
+ "ente_responsabile": "Governo portoghese; IEFP",
+ "anno_avvio": 2019,
+ "risultati": "Nel febbraio 2020 le domande erano 806 per 1.705 persone (con i familiari); il 47% dei richiedenti aveva un titolo superiore e circa l'80% meno di 45 anni. Nel luglio 2025 il coordinatore del programma ha dichiarato oltre 36.000 rientri, di cui oltre il 73% tra 25 e 44 anni, e il primo semestre 2025 come record. Si tratta di dati dichiarati dal governo.",
+ "esito": "in_corso",
+ "motivazione_esito": "Le fonti sono comunicati e dichiarazioni del coordinatore del programma; non è stata trovata una valutazione indipendente.",
+ "fonti": [
+  {
+   "titolo": "Candidaturas ao Programa Regressar já abrangem 1705 pessoas",
+   "editore": "Governo de Portugal",
+   "url": "https://portugal.gov.pt/gc22/comunicacao/comunicados/candidaturas-ao-programa-regressar-ja-abrangem-1705-pessoas",
+   "data_pubblicazione": "2020-02-11",
+   "lingua": "pt"
+  },
+  {
+   "titolo": "Número de emigrantes que usaram o Programa Regressar ultrapassou os 36 mil",
+   "editore": "Diário de Notícias",
+   "url": "https://www.dn.pt/sociedade/n%C3%BAmero-de-emigrantes-que-usaram-o-programa-regressar-ultrapassou-os-36-mil",
+   "data_pubblicazione": "2025-07-18",
+   "lingua": "pt"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

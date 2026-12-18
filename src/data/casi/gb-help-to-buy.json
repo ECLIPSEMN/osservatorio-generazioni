@@ -1,38 +1,45 @@
 {
- "titolo": "Help to Buy (Inghilterra): prestito azionario per l'acquisto della prima casa",
- "paese": "GBR",
- "regione": "Inghilterra",
- "livello": "nazionale",
- "temi": [
-  "casa-autonomia"
- ],
- "parole_chiave": [
-  "prima casa",
-  "acquisto abitazione",
-  "prestito azionario",
-  "edilizia nuova"
- ],
- "problema": "Molti giovani e nuove famiglie faticano a mettere insieme l'anticipo per comprare la prima casa.",
- "politica": "Lo schema Help to Buy ha offerto in Inghilterra un prestito azionario pubblico per acquistare case di nuova costruzione. La seconda fase è stata limitata ai primi acquirenti, con massimali di prezzo regionali. La valutazione indipendente copre il periodo 2013-2023.",
- "ente_responsabile": "Ministry of Housing, Communities and Local Government (MHCLG)",
- "anno_avvio": 2013,
- "budget": {
-  "importo": 24700000000,
-  "valuta": "GBP",
-  "nota": "Valore totale dei prestiti azionari erogati, secondo la valutazione MHCLG (2013-2023)."
- },
- "risultati": "Nel sondaggio sui clienti, il 46% dichiara che non avrebbe potuto comprare senza lo schema; il 54% avrebbe potuto comprare, ma una casa meno grande o meno buona. Lo schema spiega circa il 15% delle nuove costruzioni in Inghilterra (2013-2023), ma ha fatto salire i prezzi di circa il 2% nelle zone di confine analizzate e la quota di acquirenti aggiuntivi è modesta nelle aree meno accessibili. Il valore sociale netto stimato è di 25,1 miliardi di sterline (stima prudenziale).",
- "esito": "risultati_misti",
- "motivazione_esito": "La valutazione MHCLG (aggiornata a settembre 2026) trova effetti positivi su vendite e offerta di nuove case, ma anche effetti sui prezzi e una quota rilevante di acquirenti che avrebbero comprato comunque.",
- "fonti": [
-  {
-   "titolo": "Evaluation of the Help to Buy scheme: evaluation findings report",
-   "editore": "GOV.UK (MHCLG)",
-   "url": "https://www.gov.uk/government/publications/evaluation-of-the-help-to-buy-scheme/evaluation-of-the-help-to-buy-scheme-evaluation-findings-report",
-   "data_pubblicazione": "2026-09-16",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Help to Buy (Inghilterra): prestito azionario per l'acquisto della prima casa",
+  "paese": "GBR",
+  "regione": "Inghilterra",
+  "livello": "nazionale",
+  "temi": [
+    "casa-autonomia"
+  ],
+  "parole_chiave": [
+    "prima casa",
+    "acquisto abitazione",
+    "prestito azionario",
+    "edilizia nuova"
+  ],
+  "problema": "Molti giovani e nuove famiglie faticano a mettere insieme l'anticipo per comprare la prima casa.",
+  "politica": "Lo schema Help to Buy ha offerto in Inghilterra un prestito azionario pubblico per acquistare case di nuova costruzione. La seconda fase è stata limitata ai primi acquirenti, con massimali di prezzo regionali. La valutazione indipendente copre il periodo 2013-2023.",
+  "ente_responsabile": "Ministry of Housing, Communities and Local Government (MHCLG)",
+  "anno_avvio": 2013,
+  "budget": {
+    "importo": 24700000000,
+    "valuta": "GBP",
+    "nota": "Valore totale dei prestiti azionari erogati, secondo la valutazione MHCLG (2013-2023)."
+  },
+  "risultati": "Nel sondaggio sui clienti inglesi, il 46% dichiara che non avrebbe potuto comprare senza lo schema; il restante 54% avrebbe potuto comprare comunque, spesso però una casa più grande o di migliore qualità. Lo schema spiega circa il 15% delle nuove costruzioni in Inghilterra (2013-2023). Nelle zone di confine con il Galles analizzate, durante la prima fase i prezzi sono risultati circa il 2% più alti; il valore sociale netto stimato è di 25,1 miliardi di sterline (stima prudenziale, esclusi gli effetti sui prezzi). Secondo le statistiche ufficiali, tra aprile 2013 e maggio 2023 sono state acquistate 387.195 case, 328.346 da primi acquirenti.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "La valutazione MHCLG (aggiornata a settembre 2026) trova effetti positivi su vendite e offerta di nuove case, ma anche effetti sui prezzi e una quota rilevante di acquirenti che avrebbero comprato comunque.",
+  "fonti": [
+    {
+      "titolo": "Evaluation of the Help to Buy scheme: evaluation findings report",
+      "editore": "GOV.UK (MHCLG)",
+      "url": "https://www.gov.uk/government/publications/evaluation-of-the-help-to-buy-scheme/evaluation-of-the-help-to-buy-scheme-evaluation-findings-report",
+      "data_pubblicazione": "2026-09-16",
+      "lingua": "en"
+    },
+    {
+      "titolo": "Help to Buy (equity loan scheme): data to 31 May 2023",
+      "editore": "GOV.UK (Homes England / MHCLG)",
+      "url": "https://www.gov.uk/government/statistics/help-to-buy-equity-loan-scheme-data-to-31-may-2023/help-to-buy-equity-loan-scheme-data-to-31-may-2023",
+      "data_pubblicazione": null,
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

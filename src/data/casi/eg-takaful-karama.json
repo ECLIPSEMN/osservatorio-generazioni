@@ -1,0 +1,45 @@
+{
+ "titolo": "Takaful e Karama: trasferimenti monetari condizionati (Egitto)",
+ "paese": "EGY",
+ "livello": "nazionale",
+ "temi": [
+  "equita-intergenerazionale",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "trasferimenti condizionati",
+  "Takaful",
+  "scolarizzazione",
+  "Egitto"
+ ],
+ "problema": "Le riforme economiche del 2015, inclusa la rimozione dei sussidi energetici, rischiavano di pesare sulle famiglie povere e sul capitale umano dei loro figli.",
+ "politica": "Takaful concede trasferimenti alle famiglie povere con figli, condizionati a visite sanitarie e frequenza scolastica; Karama sostiene anziani e persone con disabilità. Circa il 75% dei beneficiari sono donne.",
+ "ente_responsabile": "Ministero della Solidarietà Sociale dell'Egitto, con supporto Banca mondiale",
+ "anno_avvio": 2015,
+ "budget": {
+  "importo": 900000000,
+  "valuta": "USD",
+  "nota": "Due prestiti IBRD; il governo finanzia circa il 90% del programma"
+ },
+ "risultati": "A dicembre 2023 i trasferimenti hanno raggiunto circa 4,67 milioni di famiglie. Le valutazioni IFPRI del 2018 e 2022 riportano consumi più alti dell'8,4%, minore probabilità di povertà e maggiore iscrizione scolastica (9 punti percentuali alle primarie, 21 alle secondarie). La Banca mondiale stima una dispersione verso non poveri del 6,4%.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "Le valutazioni d'impatto IFPRI citate dalla Banca mondiale mostrano effetti su consumi, povertà e scolarizzazione.",
+ "fonti": [
+  {
+   "titolo": "Promoting inclusive human capital development and building resilience in Egypt through cash transfer programs",
+   "editore": "Banca mondiale",
+   "url": "https://www.worldbank.org/en/results/2024/05/28/promoting-inclusive-human-capital-development-and-building-resilience-in-egypt-through-cash-transfer-programs",
+   "data_pubblicazione": "2024-05-28",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Impact evaluation study for Egypt's Takaful and Karama cash transfer program: Part 1",
+   "editore": "IFPRI (Breisinger et al.)",
+   "url": "https://cgspace.cgiar.org/items/71f394db-e99d-4650-a362-4e746ef9da67",
+   "data_pubblicazione": "2018-06-18",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

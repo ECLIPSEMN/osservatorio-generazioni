@@ -1,46 +1,46 @@
 {
- "titolo": "Regime fiscale agevolato per i lavoratori impatriati",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "fuga-talenti-rientro"
- ],
- "parole_chiave": [
-  "impatriati",
-  "rientro dei cervelli",
-  "incentivi fiscali",
-  "lavoratori qualificati"
- ],
- "problema": "L'emigrazione di lavoratori qualificati e la scarsa attrazione di talenti dall'estero riducono il capitale umano disponibile in Italia.",
- "politica": "Il regime (art. 16 d.lgs. 147/2015) riduce l'imponibile di chi trasferisce la residenza fiscale in Italia. Dal 2024 e' stato sostituito dall'art. 5 del d.lgs. 209/2023: il reddito concorre per il 50% (40% con figli minori) fino a 600.000 euro, per 5 anni, con requisiti piu' stringenti. Non e' riservato ai giovani, ma e' il principale strumento nazionale di 'rientro dei cervelli'.",
- "ente_responsabile": "Ministero dell'Economia e delle Finanze / Agenzia delle Entrate",
- "anno_avvio": 2015,
- "risultati": "Dati del Dipartimento delle Finanze riportati da ItaliaOggi (17 aprile 2025): 21.200 lavoratori beneficiari nel 2021, 32.600 nel 2022 e 41.020 nel 2023, con un reddito medio dichiarato di 112.443 euro nel 2023.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Le fonti lette riportano solo il numero di beneficiari e il reddito medio, non una valutazione dell'effetto sul rientro di giovani o sul gettito.",
- "fonti": [
-  {
-   "titolo": "Regime fiscale per i rimpatriati, boom di ingressi nel 2023",
-   "editore": "ItaliaOggi",
-   "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/regime-fiscale-per-i-rimpatriati-boom-di-ingressi-nel-2023-x0zqr3td",
-   "data_pubblicazione": "2025-04-17",
-   "lingua": "it"
-  },
-  {
-   "titolo": "Regime impatriati",
-   "editore": "Assolombarda",
-   "url": "https://www.assolombarda.it/servizi/fisco/riforma-fiscale/i-redditi-delle-persone-fisiche/regime-impatriati",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  },
-  {
-   "titolo": "Lavoratori impatriati, regole piu' restrittive dal 2024",
-   "editore": "Il Sole 24 Ore",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/lavoratori-impatriati-regole-piu-restrittive-2024-AFAzsTJC",
-   "data_pubblicazione": "2024-01-12",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Regime fiscale agevolato per i lavoratori impatriati",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "fuga-talenti-rientro"
+  ],
+  "parole_chiave": [
+    "impatriati",
+    "rientro dei cervelli",
+    "incentivi fiscali",
+    "lavoratori qualificati"
+  ],
+  "problema": "L'emigrazione di lavoratori qualificati e la scarsa attrazione di talenti dall'estero riducono il capitale umano disponibile in Italia.",
+  "politica": "Il regime (art. 16 d.lgs. 147/2015) riduce l'imponibile di chi trasferisce la residenza fiscale in Italia. Dal 2024 è stato sostituito dall'art. 5 del d.lgs. 209/2023: il reddito concorre per il 50% (40% con figli minori) fino a 600.000 euro, per 5 anni, con requisiti più stringenti. Non è riservato ai giovani, ma è il principale strumento nazionale di 'rientro dei cervelli'.",
+  "ente_responsabile": "Ministero dell'Economia e delle Finanze / Agenzia delle Entrate",
+  "anno_avvio": 2015,
+  "risultati": "Dati del Dipartimento delle Finanze riportati da ItaliaOggi (17 aprile 2025): 21.200 lavoratori beneficiari nel 2021, 32.600 nel 2022 e 41.020 nel 2023, con un reddito medio dichiarato di 112.443 euro nel 2023.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "Le fonti lette riportano solo il numero di beneficiari e il reddito medio, non una valutazione dell'effetto sul rientro di giovani o sul gettito.",
+  "fonti": [
+    {
+      "titolo": "Regime fiscale per i rimpatriati, boom di ingressi nel 2023",
+      "editore": "ItaliaOggi",
+      "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/regime-fiscale-per-i-rimpatriati-boom-di-ingressi-nel-2023-x0zqr3td",
+      "data_pubblicazione": "2025-04-17",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Regime impatriati",
+      "editore": "Assolombarda",
+      "url": "https://www.assolombarda.it/servizi/fisco/riforma-fiscale/i-redditi-delle-persone-fisiche/regime-impatriati",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    },
+    {
+      "titolo": "Lavoratori impatriati, regole più restrittive dal 2024",
+      "editore": "Il Sole 24 Ore",
+      "url": "https://ntplusfisco.ilsole24ore.com/art/lavoratori-impatriati-regole-piu-restrittive-2024-AFAzsTJC",
+      "data_pubblicazione": "2024-01-12",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

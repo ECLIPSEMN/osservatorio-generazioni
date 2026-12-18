@@ -1,0 +1,42 @@
+{
+ "titolo": "Nidi gratis: la Toscana finanzia la frequenza dei nidi per le famiglie",
+ "paese": "ITA",
+ "regione": "Toscana",
+ "livello": "regionale",
+ "temi": [
+  "natalita-famiglie",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "nidi gratis",
+  "FSE+",
+  "ISEE",
+  "conciliazione",
+  "Toscana"
+ ],
+ "problema": "Mancanza di posti, rette alte e rimborsi anticipati dalle famiglie spingono molte madri a non iscrivere i figli al nido.",
+ "politica": "Dal 2023 la Regione Toscana, con il PR FSE+ 2021-2027, copre le rette dei servizi educativi 0-3 anni per le famiglie sotto una soglia ISEE (35.000 euro nel bando 2024-2025), tramite i comuni.",
+ "ente_responsabile": "Regione Toscana",
+ "anno_avvio": 2023,
+ "risultati": "Una prima valutazione IRPET (dicembre 2024) rileva che, insieme al Bonus nido nazionale, la misura aumenta il reddito disponibile delle famiglie nella parte medio-bassa della distribuzione ISEE e riduce la disuguaglianza. Dall'indagine su donne 25-55 anni emerge che le madri che usano il nido restano più a lungo occupate; è un'associazione, non una prova causale.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "La valutazione IRPET indica effetti distributivi positivi e un'associazione con la permanenza al lavoro delle madri, ma è una prima valutazione.",
+ "fonti": [
+  {
+   "titolo": "A first evaluation of the free childcare measure in Tuscany",
+   "editore": "IRPET",
+   "url": "https://www.irpet.it/en/a-first-evaluation-of-the-free-childcare-measure-in-tuscany/",
+   "data_pubblicazione": "2024-12",
+   "lingua": "it"
+  },
+  {
+   "titolo": "Un anno di «Nidi gratis» in Toscana: primi risultati e prospettive future",
+   "editore": "Regione Toscana",
+   "url": "https://www.regione.toscana.it/it/-/un-anno-di-nidi-gratis-in-toscana-primi-risultati-e-prospettive-future",
+   "data_pubblicazione": "2024-03-15",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "caso": "Molise - Reddito di residenza attiva (700 euro/mese)",
+  "motivo": "Solo fonti giornalistiche con dati discordanti (budget 977.000 vs 1 milione, comuni 100-107); nessuna fonte ufficiale Regione Molise letta, né esiti. 'Molise Rinasce' non trovato."
+ },
+ {
+  "caso": "Umbria - Bando prima casa under 40 (2,5 milioni)",
+  "motivo": "Unica fonte (La Nazione) in conflitto con edilizia.com, che lo descrive come stanziamento ancora in iter; testo ufficiale Ater Umbria non reperito."
+ },
+ {
+  "caso": "Liguria - Bonus affitto entroterra (L.R. 6/2025)",
+  "motivo": "Fonti secondarie (ticonsiglio, camera di commercio con 403); riguarda imprese, non giovani; base normativa non verificata."
+ },
+ {
+  "caso": "Valle d'Aosta - Mutui agevolati prima casa under 35 (Finaosta)",
+  "motivo": "Solo QuiFinanza; tasso 0,5% e soglie non confermati da fonte ufficiale."
+ },
+ {
+  "caso": "Veneto - contributi prima casa/montagna per giovani",
+  "motivo": "Nessuna misura regionale per giovani trovata (FAQ regionale: nessun contributo; Fondo montagna L.R. 3/2026 non descrive aiuti individuali)."
+ },
+ {
+  "caso": "Ollolai (Sardegna) - case a 1 euro",
+  "motivo": "Fonti solo giornalistiche con numeri incoerenti su vendite; scheda accademica senza risultati."
+ },
+ {
+  "caso": "Marche - proposta di legge prima casa aree interne (pdl 104/11)",
+  "motivo": "Solo proposta del 2022, non verificato se approvata."
+ },
+ {
+  "caso": "Campania - Resto al Sud / Garanzia Giovani Campania",
+  "motivo": "Resto al Sud già presente; non trovata fonte specifica regionale con valutazione."
+ },
+ {
+  "caso": "UPB focus asili nido 2025",
+  "motivo": "URL restituisce 403; usate solo le analisi OCPI."
+ },
+ {
+  "caso": "Abruzzo - esiti L.R. 32/2021 (numero beneficiari)",
+  "motivo": "Nessun dato di esito trovato; inserito il caso senza risultati."
+ }
+]

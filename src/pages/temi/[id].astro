@@ -10,7 +10,8 @@ const casi = (await getCasi()).filter((c) => c.temi.includes(t.id));
 <Base title={t.nome} description={t.descrizione}>
   <section class="block"><div class="wrap narrow" style="max-width:none">
     <p class="eyebrow">Tema</p><h1>{t.nome}</h1>
-    <div class="prose"><h2>Definizione</h2><p>{t.definizione}</p><h2>Perché è un problema</h2><p>{t.perche}</p></div>
+    <div class="prose"><h2>Definizione</h2><p>{t.definizione}</p><h2>Perché è un problema</h2><p>{t.perche}</p>
+      {t.fonti && <p class="small"><b>Fonti:</b> {t.fonti.map((f: any, k: number) => <>{k ? ' · ' : ''}<a href={f.url} rel="noopener" target="_blank">{f.titolo}</a> ({f.editore})</>)}</p>}</div>
     {t.indicatori.length > 0 && <><h2>Indicatori a confronto</h2>
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(340px,1fr))">{t.indicatori.map((i: string) => <ChartCard ind={i} />)}</div></>}
     <h2>Casi collegati ({casi.length})</h2>

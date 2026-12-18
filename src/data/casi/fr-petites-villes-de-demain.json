@@ -1,0 +1,44 @@
+{
+ "titolo": "Francia: Petites villes de demain per i piccoli centri",
+ "paese": "FRA",
+ "livello": "nazionale",
+ "temi": [
+  "spopolamento-aree-interne"
+ ],
+ "parole_chiave": [
+  "piccoli centri",
+  "rivitalizzazione",
+  "ingegneria",
+  "aree rurali"
+ ],
+ "problema": "I piccoli centri con funzione di polo nelle aree rurali perdono servizi e attrattività.",
+ "politica": "Il programma, lanciato nel 2020 dall'agenzia ANCT, sostiene con ingegneria e project manager co-finanziati dallo Stato (fino al 75%) la rivitalizzazione dei comuni sotto i 20.000 abitanti. Sono stati selezionati 1.646 comuni (7,3 milioni di abitanti).",
+ "ente_responsabile": "ANCT (Agence nationale de la cohésion des territoires)",
+ "anno_avvio": 2020,
+ "budget": {
+  "importo": 3000000000,
+  "valuta": "EUR",
+  "nota": "Dotazione annunciata su sei anni; secondo Maire-info circa 3,7 miliardi risultavano impegnati."
+ },
+ "risultati": "Metà 2025: il 65% delle azioni degli accordi quadro era impegnato (39%) o realizzato (26%), su 30.000-35.000 azioni stimate. La valutazione interna ANCT è positiva ma provvisoria. Il Senato (ottobre 2025) ha adottato un rapporto con 7 raccomandazioni e segnala un'ambiguità originaria sul finanziamento.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Valutazione ANCT positiva ma non definitiva; il rapporto del Senato evidenzia ambiguità sui finanziamenti e disparità tra territori.",
+ "fonti": [
+  {
+   "titolo": "Programme Petites villes de demain : un bilan positif mais un avenir incertain",
+   "editore": "Maire-info",
+   "url": "https://www.maire-info.com/amenagement-du-territoire/programme-petites-villes-de-demain-un-bilan-positif-mais-un-avenir-incertain-article-30070",
+   "data_pubblicazione": "2025-10-09",
+   "lingua": "fr"
+  },
+  {
+   "titolo": "« Petites villes de demain » : mettre l'avenir au centre (L'essentiel)",
+   "editore": "Sénat",
+   "url": "https://www.senat.fr/rap/r25-040/r25-040-syn.pdf",
+   "data_pubblicazione": "2025-10-15",
+   "lingua": "fr"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

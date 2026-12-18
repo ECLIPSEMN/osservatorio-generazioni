@@ -1,35 +1,42 @@
 {
- "titolo": "Connected Hubs (Our Rural Future): rete nazionale di hub per il lavoro da remoto",
- "paese": "IRL",
- "livello": "nazionale",
- "temi": [
-  "spopolamento-aree-interne",
-  "fuga-talenti-rientro",
-  "lavoro-neet"
- ],
- "parole_chiave": [
-  "lavoro da remoto",
-  "aree rurali",
-  "hub",
-  "coworking",
-  "spopolamento"
- ],
- "problema": "Le aree rurali irlandesi perdono residenti giovani e qualificati che si spostano verso le città per lavorare.",
- "politica": "Nell'ambito della politica rurale Our Rural Future, il governo ha creato una rete nazionale di hub di lavoro da remoto, con una piattaforma online (ConnectedHubs.ie) per trovare e prenotare postazioni, sostegno ai gestori e voucher per l'uso degli hub. Il programma è finanziato dal Dipartimento per lo sviluppo rurale e comunitario ed è gestito da un team della Western Development Commission.",
- "ente_responsabile": "Department of Rural and Community Development (Irlanda); gestione operativa Western Development Commission",
- "anno_avvio": 2021,
- "risultati": "La scheda di buona pratica di Interreg Europe indica un tasso di occupazione degli hub di circa il 75%, due fasi di voucher (3.315 e 4.532) e un National Hub Summit nel 2022. Il numero di hub citato varia tra le sezioni della stessa scheda (321 sulla piattaforma, oltre 350 nella rete, circa 400 identificati). La fonte non misura l'effetto sulla permanenza o sul ritorno dei giovani.",
- "esito": "in_corso",
- "motivazione_esito": "La scheda Interreg Europe del gennaio 2024 riporta dati di utilizzo ma non una valutazione d'impatto sullo spopolamento o sui giovani.",
- "fonti": [
-  {
-   "titolo": "Connected Hubs (good practice)",
-   "editore": "Interreg Europe",
-   "url": "https://www.interregeurope.eu/good-practices/connected-hubs",
-   "data_pubblicazione": "2024-01-15",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Connected Hubs (Our Rural Future): rete nazionale di hub per il lavoro da remoto",
+  "paese": "IRL",
+  "livello": "nazionale",
+  "temi": [
+    "spopolamento-aree-interne",
+    "fuga-talenti-rientro",
+    "lavoro-neet"
+  ],
+  "parole_chiave": [
+    "lavoro da remoto",
+    "aree rurali",
+    "hub",
+    "coworking",
+    "spopolamento"
+  ],
+  "problema": "Le aree rurali irlandesi perdono residenti giovani e qualificati che si spostano verso le città per lavorare.",
+  "politica": "Nell'ambito della politica rurale Our Rural Future, il governo ha creato una rete nazionale di hub di lavoro da remoto, con una piattaforma online (ConnectedHubs.ie) per trovare e prenotare postazioni, sostegno ai gestori e voucher per l'uso degli hub. Il programma è finanziato dal Dipartimento per lo sviluppo rurale e comunitario ed è gestito da un team della Western Development Commission.",
+  "ente_responsabile": "Department of Rural and Community Development (Irlanda); gestione operativa Western Development Commission",
+  "anno_avvio": 2021,
+  "risultati": "La scheda di buona pratica di Interreg Europe indica un tasso di occupazione degli hub di circa il 75%, due fasi di voucher (3.315 e 4.532) e un National Hub Summit nel 2022. Il numero di hub citato varia tra le sezioni della stessa scheda (321 sulla piattaforma, oltre 350 nella rete, circa 400 identificati). La fonte non misura l'effetto sulla permanenza o sul ritorno dei giovani. La Western Development Commission indica oggi oltre 400 hub in tutte le contee.",
+  "esito": "in_corso",
+  "motivazione_esito": "La scheda Interreg Europe del gennaio 2024 riporta dati di utilizzo ma non una valutazione d'impatto sullo spopolamento o sui giovani.",
+  "fonti": [
+    {
+      "titolo": "Connected Hubs (good practice)",
+      "editore": "Interreg Europe",
+      "url": "https://www.interregeurope.eu/good-practices/connected-hubs",
+      "data_pubblicazione": "2024-01-15",
+      "lingua": "en"
+    },
+    {
+      "titolo": "Connected Hubs",
+      "editore": "Western Development Commission",
+      "url": "https://www.westerndevelopment.ie/connected-hubs/",
+      "data_pubblicazione": null,
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

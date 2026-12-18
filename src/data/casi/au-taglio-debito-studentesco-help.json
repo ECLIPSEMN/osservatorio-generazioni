@@ -1,45 +1,45 @@
 {
- "titolo": "Australia: taglio del 20% al debito studentesco HELP e nuova soglia di rimborso",
- "paese": "AUS",
- "livello": "nazionale",
- "temi": [
-  "istruzione-competenze",
-  "equita-intergenerazionale"
- ],
- "parole_chiave": [
-  "HELP",
-  "HECS",
-  "debito studentesco",
-  "indicizzazione"
- ],
- "problema": "Gli studenti australiani finanziano gli studi con prestiti HELP indicizzati: i debiti pesano sul reddito dei giovani lavoratori, e il tema è stato centrale nella campagna elettorale del 2025.",
- "politica": "L'Universities Accord (Cutting Student Debt by 20 Per Cent) Act 2025 riduce del 20% in modo automatico tutti i debiti studenteschi esistenti al 1° giugno 2025, prima dell'indicizzazione. Alza la soglia di reddito per iniziare a rimborsare da 54.435 a 67.000 dollari e fa pagare il 15% solo sul reddito sopra soglia. Un intervento precedente aveva già legato l'indicizzazione al valore più basso tra inflazione e salari.",
- "ente_responsabile": "Department of Education; Australian Taxation Office",
- "anno_avvio": 2025,
- "budget": {
-  "importo": 16000000000,
-  "valuta": "AUD",
-  "nota": "Debiti cancellati con il taglio del 20%, secondo il comunicato del Tesoro; circa 20 miliardi includendo la riforma dell'indicizzazione"
- },
- "risultati": "Il Tesoro dichiara oltre 3 milioni di persone beneficiarie e circa 16 miliardi cancellati, con una riduzione media di 5.520 dollari su un debito medio di 27.600. L'ABC segnala che chi aveva estinto il debito prima del 1° giugno 2025 non riceve riduzioni.",
- "esito": "in_corso",
- "motivazione_esito": "I dati del Tesoro (27 novembre 2025) descrivono l'applicazione della misura; non esistono ancora valutazioni indipendenti degli effetti.",
- "fonti": [
-  {
-   "titolo": "More than three million Australians about to receive 20 per cent student debt cut",
-   "editore": "Treasury, Government of Australia",
-   "url": "https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/more-three-million-australians-about-receive-20-cent",
-   "data_pubblicazione": "2025-11-27",
-   "lingua": "en"
+  "titolo": "Australia: taglio del 20% al debito studentesco HELP e nuova soglia di rimborso",
+  "paese": "AUS",
+  "livello": "nazionale",
+  "temi": [
+    "istruzione-competenze",
+    "equita-intergenerazionale"
+  ],
+  "parole_chiave": [
+    "HELP",
+    "HECS",
+    "debito studentesco",
+    "indicizzazione"
+  ],
+  "problema": "Gli studenti australiani finanziano gli studi con prestiti HELP indicizzati: i debiti pesano sul reddito dei giovani lavoratori.",
+  "politica": "L'Universities Accord (Cutting Student Debt by 20 Per Cent) Act 2025 riduce del 20% in modo automatico tutti i debiti studenteschi esistenti al 1° giugno 2025, prima dell'indicizzazione. Alza la soglia di reddito per iniziare a rimborsare da 54.435 a 67.000 dollari e fa pagare il 15% solo sul reddito sopra soglia. Un intervento precedente aveva già legato l'indicizzazione al valore più basso tra inflazione e salari.",
+  "ente_responsabile": "Department of Education; Australian Taxation Office",
+  "anno_avvio": 2025,
+  "budget": {
+    "importo": 16000000000,
+    "valuta": "AUD",
+    "nota": "Debiti cancellati con il taglio del 20%, secondo il comunicato del Tesoro; circa 20 miliardi includendo la riforma dell'indicizzazione"
   },
-  {
-   "titolo": "How Labor's bill to reduce student debt for 3 million people will affect you",
-   "editore": "ABC News",
-   "url": "https://www.abc.net.au/news/2025-07-23/labor-hecs-relief-bill-questions-answered/105560328",
-   "data_pubblicazione": "2025-07-23",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "risultati": "Il Tesoro dichiara oltre 3 milioni di persone beneficiarie e circa 16 miliardi cancellati, con una riduzione media di 5.520 dollari su un debito medio di 27.600. L'ABC segnala che chi aveva estinto il debito prima del 1° giugno 2025 non riceve riduzioni.",
+  "esito": "in_corso",
+  "motivazione_esito": "I dati del Tesoro (27 novembre 2025) descrivono l'applicazione della misura; non esistono ancora valutazioni indipendenti degli effetti.",
+  "fonti": [
+    {
+      "titolo": "More than three million Australians about to receive 20 per cent student debt cut",
+      "editore": "Treasury, Government of Australia",
+      "url": "https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/more-three-million-australians-about-receive-20-cent",
+      "data_pubblicazione": "2025-11-27",
+      "lingua": "en"
+    },
+    {
+      "titolo": "How Labor's bill to reduce student debt for 3 million people will affect you",
+      "editore": "ABC News",
+      "url": "https://www.abc.net.au/news/2025-07-23/labor-hecs-relief-bill-questions-answered/105560328",
+      "data_pubblicazione": "2025-07-23",
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

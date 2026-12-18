@@ -1,38 +1,52 @@
 {
- "titolo": "Canada: Youth Employment and Skills Strategy (YESS)",
- "paese": "CAN",
- "livello": "nazionale",
- "temi": [
-  "lavoro-neet",
-  "istruzione-competenze"
- ],
- "parole_chiave": [
-  "strategia giovani",
-  "inserimento lavorativo",
-  "giovani con barriere",
-  "valutazione"
- ],
- "problema": "I giovani, in particolare quelli con barriere all'occupazione, incontrano difficolta a ottenere esperienza e competenze utili per entrare stabilmente nel mercato del lavoro.",
- "politica": "La strategia federale coordina programmi di dodici enti governativi guidati da ESDC: esperienze di lavoro retribuite, formazione e servizi di sostegno, con una componente dedicata ai giovani con maggiori ostacoli e la componente Canada Summer Jobs.",
- "ente_responsabile": "Employment and Social Development Canada (ESDC) con 11 altri enti federali",
- "anno_avvio": 2019,
- "budget": {
-  "importo": 5200000000,
-  "valuta": "CAD",
-  "nota": "Quasi 5,2 miliardi di dollari canadesi assegnati alla strategia tra gli anni fiscali 2019-20 e 2024-25 (cifra riportata come 'quasi')."
- },
- "risultati": "La valutazione orizzontale di ESDC (approvata a dicembre 2024) rileva che occupazione e redditi dei partecipanti aumentano dopo i programmi, in particolare per chi ha basso livello di istruzione. I tirocini retribuiti, da soli o con formazione, aumentano la probabilita di impiego; la sola formazione non migliora in modo significativo l'attaccamento al lavoro. Criticita: raccolta dati frammentata e decisioni di finanziamento tardive.",
- "esito": "risultati_positivi",
- "motivazione_esito": "La sintesi della valutazione orizzontale ESDC indica effetti positivi su occupazione e redditi, con raccomandazioni su governance e dati e con analisi di medio periodo ancora necessaria.",
- "fonti": [
-  {
-   "titolo": "Summary of the Horizontal Evaluation of the Youth Employment and Skills Strategy",
-   "editore": "Employment and Social Development Canada",
-   "url": "https://www.canada.ca/en/employment-social-development/corporate/reports/evaluations/youth-employment-and-skills-strategy/summary.html",
-   "data_pubblicazione": "2025-06-27",
-   "lingua": "en"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Canada: Youth Employment and Skills Strategy (YESS)",
+  "paese": "CAN",
+  "livello": "nazionale",
+  "temi": [
+    "lavoro-neet",
+    "istruzione-competenze"
+  ],
+  "parole_chiave": [
+    "strategia giovani",
+    "inserimento lavorativo",
+    "giovani con barriere",
+    "valutazione"
+  ],
+  "problema": "I giovani, in particolare quelli con barriere all'occupazione, incontrano difficoltà a ottenere esperienza e competenze utili per entrare stabilmente nel mercato del lavoro.",
+  "politica": "La strategia federale, guidata da ESDC con altri 11 enti, offre a giovani tra 15 e 30 anni esperienze di lavoro retribuite, formazione e servizi di sostegno. Comprende il programma YESS, rivolto ai giovani con maggiori ostacoli, e Canada Summer Jobs. Secondo la valutazione ESDC è nata nel giugno 2019 come evoluzione della precedente Youth Employment Strategy.",
+  "ente_responsabile": "Employment and Social Development Canada (ESDC) con 11 altri enti federali",
+  "anno_avvio": 2019,
+  "budget": {
+    "importo": 5200000000,
+    "valuta": "CAD",
+    "nota": "Quasi 5,2 miliardi di dollari canadesi assegnati alla strategia tra gli anni fiscali 2019-20 e 2024-25 (cifra riportata come 'quasi')."
+  },
+  "risultati": "La valutazione orizzontale di ESDC (sintesi pubblicata a giugno 2025) rileva che occupazione e redditi dei partecipanti aumentano dopo i programmi, in particolare per chi ha basso livello di istruzione. I tirocini retribuiti, da soli o con formazione, aumentano la probabilità di impiego; la sola formazione non migliora in modo significativo l'attaccamento al lavoro. Criticità: raccolta dati frammentata e decisioni di finanziamento tardive.",
+  "esito": "risultati_positivi",
+  "motivazione_esito": "La sintesi della valutazione orizzontale ESDC indica effetti positivi su occupazione e redditi, con raccomandazioni su governance e dati e con analisi di medio periodo ancora necessaria.",
+  "fonti": [
+    {
+      "titolo": "Summary of the Horizontal Evaluation of the Youth Employment and Skills Strategy",
+      "editore": "Employment and Social Development Canada",
+      "url": "https://www.canada.ca/en/employment-social-development/corporate/reports/evaluations/youth-employment-and-skills-strategy/summary.html",
+      "data_pubblicazione": "2025-06-27",
+      "lingua": "en"
+    },
+    {
+      "titolo": "Backgrounder: Youth Employment and Skills Strategy",
+      "editore": "Employment and Social Development Canada",
+      "url": "https://www.canada.ca/en/employment-social-development/news/2025/09/backgrounder-youth-employment-and-skills-strategy.html",
+      "data_pubblicazione": "2025-09-02",
+      "lingua": "en"
+    },
+    {
+      "titolo": "The Youth Employment and Skills Strategy",
+      "editore": "Employment and Social Development Canada",
+      "url": "https://www.canada.ca/en/employment-social-development/programs/youth-employment-strategy.html",
+      "data_pubblicazione": null,
+      "lingua": "en"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

@@ -1,52 +1,52 @@
 {
- "titolo": "Piano Borghi del PNRR (Attrattivita' dei borghi)",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "spopolamento-aree-interne"
- ],
- "parole_chiave": [
-  "borghi",
-  "PNRR",
-  "spopolamento",
-  "rigenerazione culturale",
-  "piccoli comuni"
- ],
- "problema": "Molti borghi e piccoli comuni perdono residenti e servizi, e il patrimonio storico rischia l'abbandono.",
- "politica": "Misura del PNRR del Ministero della Cultura (marzo 2022) in due linee: la Linea A finanzia 21 progetti pilota (uno per Regione o Provincia autonoma, 20 milioni ciascuno); la Linea B finanzia almeno 229 borghi scelti con avviso pubblico fra circa 1.800 candidature, fino a circa 1,65 milioni per borgo, con un successivo bando per le imprese.",
- "ente_responsabile": "Ministero della Cultura",
- "anno_avvio": 2022,
- "budget": {
-  "importo": 420000000,
-  "valuta": "EUR",
-  "nota": "Solo Linea A (21 borghi x 20 mln). La Linea B e' indicata dal Ministero con due cifre diverse (580 e 380 milioni)."
- },
- "risultati": "Il Post (luglio 2023) riporta critiche sulla selezione della Linea A, ribattezzata 'lotteria dei borghi', sulla somiglianza dei progetti, sull'assenza di incentivi ai privati per ristrutturare le case e sulla carenza di personale nei piccoli comuni. A settembre 2026 l'UNCEM, associazione dei comuni montani, definisce il Piano tra gli interventi PNRR meno efficaci, come aveva sostenuto fin dall'inizio.",
- "esito": "in_corso",
- "motivazione_esito": "Le fonti sono critiche giornalistiche e di parte (UNCEM), non una valutazione di risultato; non ho trovato dati ufficiali di completamento.",
- "fonti": [
-  {
-   "titolo": "Piano Borghi PNRR",
-   "editore": "Ministero della Cultura",
-   "url": "https://cultura.gov.it/pnrr-borghi",
-   "data_pubblicazione": null,
-   "lingua": "it"
+  "titolo": "Piano Borghi del PNRR (Attrattività dei borghi)",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "spopolamento-aree-interne"
+  ],
+  "parole_chiave": [
+    "borghi",
+    "PNRR",
+    "spopolamento",
+    "rigenerazione culturale",
+    "piccoli comuni"
+  ],
+  "problema": "Molti borghi e piccoli comuni perdono residenti e servizi, e il patrimonio storico rischia l'abbandono.",
+  "politica": "Misura del PNRR del Ministero della Cultura (marzo 2022) in due linee: la Linea A finanzia 21 progetti pilota (uno per Regione o Provincia autonoma, 20 milioni ciascuno); la Linea B finanzia almeno 229 borghi scelti con avviso pubblico fra circa 1.800 candidature, fino a circa 1,65 milioni per borgo, con un successivo bando per le imprese.",
+  "ente_responsabile": "Ministero della Cultura",
+  "anno_avvio": 2022,
+  "budget": {
+    "importo": 420000000,
+    "valuta": "EUR",
+    "nota": "Solo Linea A (21 borghi x 20 mln). La Linea B è indicata dal Ministero con due cifre diverse (580 e 380 milioni)."
   },
-  {
-   "titolo": "I problemi del piano borghi del PNRR",
-   "editore": "Il Post",
-   "url": "https://www.ilpost.it/2023/07/09/problemi-piano-borghi-pnrr/",
-   "data_pubblicazione": "2023-07-09",
-   "lingua": "it"
-  },
-  {
-   "titolo": "PNRR come e' andata. Montagne e Comuni in ItaliaDomani",
-   "editore": "UNCEM",
-   "url": "https://uncem.it/wp-content/uploads/2026/09/UNCEM-PNRR-come-e-andata-1sett2026.pdf",
-   "data_pubblicazione": "2026-09-01",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "risultati": "Il Post (luglio 2023) riporta critiche sulla selezione della Linea A, ribattezzata 'lotteria dei borghi', sulla somiglianza dei progetti, sull'assenza di incentivi ai privati per ristrutturare le case e sulla carenza di personale nei piccoli comuni. A settembre 2026 l'UNCEM, associazione dei comuni montani, definisce il Piano tra gli interventi PNRR meno efficaci, come aveva sostenuto fin dall'inizio.",
+  "esito": "in_corso",
+  "motivazione_esito": "Le fonti sono critiche giornalistiche e di parte (UNCEM), non una valutazione di risultato; non ho trovato dati ufficiali di completamento.",
+  "fonti": [
+    {
+      "titolo": "Piano Borghi PNRR",
+      "editore": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/pnrr-borghi",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    },
+    {
+      "titolo": "I problemi del piano borghi del PNRR",
+      "editore": "Il Post",
+      "url": "https://www.ilpost.it/2023/07/09/problemi-piano-borghi-pnrr/",
+      "data_pubblicazione": "2023-07-09",
+      "lingua": "it"
+    },
+    {
+      "titolo": "PNRR come è andata. Montagne e Comuni in ItaliaDomani",
+      "editore": "UNCEM",
+      "url": "https://uncem.it/wp-content/uploads/2026/09/UNCEM-PNRR-come-e-andata-1sett2026.pdf",
+      "data_pubblicazione": "2026-09-01",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

@@ -1,41 +1,41 @@
 {
- "titolo": "Garanzia Giovani in Italia (2014-2022)",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "lavoro-neet",
-  "istruzione-competenze"
- ],
- "parole_chiave": [
-  "NEET",
-  "Garanzia Giovani",
-  "tirocini",
-  "politiche attive",
-  "ANPAL"
- ],
- "problema": "L'Italia ha una quota molto alta di giovani che non studiano e non lavorano (NEET) e servizi per l'impiego con capacita' diseguale tra territori.",
- "politica": "Dal 1 maggio 2014 il programma europeo Garanzia Giovani offre ai giovani registrati una presa in carico e una misura di politica attiva (tirocinio, formazione, incentivo all'assunzione, autoimpiego, servizio civile) gestita dalle Regioni e coordinata a livello nazionale.",
- "ente_responsabile": "ANPAL (oggi Ministero del Lavoro) e Regioni",
- "anno_avvio": 2014,
- "risultati": "Nel rapporto di valutazione ANPAL (periodo maggio 2014-aprile 2022) i giovani presi in carico sono 2.089.087 e quelli con una politica attiva 1.415.995. Un'indagine del 2021 trova il 68% degli intervistati occupato, ma solo il 55,2% nel Mezzogiorno e il 62,2% al netto di chi e' stato assunto con incentivo; chi ha fatto formazione e' al 39,3%. Linkiesta (2020) cita analisi critiche e la Corte dei conti europea, secondo cui l'Italia era l'eccezione in cui l'occupazione non era l'esito piu' comune.",
- "esito": "risultati_misti",
- "motivazione_esito": "La valutazione ANPAL mostra tassi di occupazione elevati ma con forti divari territoriali e tra tipi di misura; le critiche riportate da Linkiesta (con riferimento alla Corte dei conti europea) segnalano esiti deboli.",
- "fonti": [
-  {
-   "titolo": "Rapporto di valutazione Garanzia Giovani",
-   "editore": "ANPAL (copia ospitata da Bollettino ADAPT)",
-   "url": "https://www.bollettinoadapt.it/wp-content/uploads/2023/02/S1_Monografia-GG-Bibloteca-Anpal_10022023.pdf",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  },
-  {
-   "titolo": "Emergenza Neet. Il progetto Garanzia Giovani e' stato un fallimento totale",
-   "editore": "Linkiesta",
-   "url": "https://www.linkiesta.it/2020/07/garanzia-giovani-bando/",
-   "data_pubblicazione": "2020-07-08",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Garanzia Giovani in Italia (2014-2022)",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "lavoro-neet",
+    "istruzione-competenze"
+  ],
+  "parole_chiave": [
+    "NEET",
+    "Garanzia Giovani",
+    "tirocini",
+    "politiche attive",
+    "ANPAL"
+  ],
+  "problema": "L'Italia ha una quota molto alta di giovani che non studiano e non lavorano (NEET) e servizi per l'impiego con capacità diseguale tra territori.",
+  "politica": "Dal 1 maggio 2014 il programma europeo Garanzia Giovani offre ai giovani registrati una presa in carico e una misura di politica attiva (tirocinio, formazione, incentivo all'assunzione, autoimpiego, servizio civile) gestita dalle Regioni e coordinata a livello nazionale.",
+  "ente_responsabile": "ANPAL (oggi Ministero del Lavoro) e Regioni",
+  "anno_avvio": 2014,
+  "risultati": "Nel rapporto di valutazione ANPAL (periodo maggio 2014-aprile 2022) i giovani presi in carico sono 2.089.087 e quelli con una politica attiva 1.415.995. Un'indagine del 2021 trova il 68% degli intervistati occupato, ma solo il 55,2% nel Mezzogiorno e il 62,2% al netto di chi è stato assunto con incentivo; chi ha fatto formazione è al 39,3%. Linkiesta (2020) cita analisi critiche e la Corte dei conti europea, secondo cui l'Italia era l'eccezione in cui l'occupazione non era l'esito più comune.",
+  "esito": "risultati_misti",
+  "motivazione_esito": "La valutazione ANPAL mostra tassi di occupazione elevati ma con forti divari territoriali e tra tipi di misura; le critiche riportate da Linkiesta (con riferimento alla Corte dei conti europea) segnalano esiti deboli.",
+  "fonti": [
+    {
+      "titolo": "Rapporto di valutazione Garanzia Giovani",
+      "editore": "ANPAL (copia ospitata da Bollettino ADAPT)",
+      "url": "https://www.bollettinoadapt.it/wp-content/uploads/2023/02/S1_Monografia-GG-Bibloteca-Anpal_10022023.pdf",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    },
+    {
+      "titolo": "Emergenza Neet. Il progetto Garanzia Giovani è stato un fallimento totale",
+      "editore": "Linkiesta",
+      "url": "https://www.linkiesta.it/2020/07/garanzia-giovani-bando/",
+      "data_pubblicazione": "2020-07-08",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

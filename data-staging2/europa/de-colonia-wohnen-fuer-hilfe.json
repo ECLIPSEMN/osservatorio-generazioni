@@ -1,0 +1,35 @@
+{
+ "titolo": "Colonia: Wohnen für Hilfe, coabitazione studenti-anziani",
+ "paese": "DEU",
+ "regione": "Colonia",
+ "livello": "locale",
+ "temi": [
+  "invecchiamento-solidarieta",
+  "casa-autonomia"
+ ],
+ "parole_chiave": [
+  "coabitazione",
+  "studenti",
+  "anziani",
+  "affitto",
+  "solidarietà"
+ ],
+ "problema": "Gli studenti faticano a trovare alloggi a prezzi accessibili, mentre molte persone anziane vivono sole in case con stanze libere e hanno bisogno di piccoli aiuti quotidiani.",
+ "politica": "Nel progetto Wohnen für Hilfe, a Colonia gestito dall'Università con un'unità di gerontologia, gli studenti vivono in una stanza di persone che offrono spazio e in cambio forniscono aiuto concordato. Il progetto seleziona i candidati, li abbina e accompagna le coppie di coabitazione.",
+ "ente_responsabile": "Università di Colonia (Rehabilitationswissenschaftliche Gerontologie)",
+ "anno_avvio": 2009,
+ "risultati": "Nel 2025 sono state concluse 68 coabitazioni a partire da 110 abbinamenti avviati. Dal rilancio del progetto nel 2009 le coabitazioni concluse sono 1.067. Il rapporto indica che per una coabitazione servono in media due-tre tentativi di abbinamento.",
+ "esito": "in_corso",
+ "motivazione_esito": "Il rapporto di valutazione annuale 2025 documenta numeri di abbinamenti ma non misura effetti su benessere o costi abitativi.",
+ "fonti": [
+  {
+   "titolo": "Evaluationsbericht 2025: Wohnpartnerschaften in Köln",
+   "editore": "Universität zu Köln",
+   "url": "https://hf.uni-koeln.de/data/wfh/File/Evaluation%20WfH%202025%20oF.pdf",
+   "data_pubblicazione": "2025",
+   "lingua": "de"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

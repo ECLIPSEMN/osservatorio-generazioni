@@ -1,0 +1,33 @@
+{
+ "titolo": "Madrid: Programa Convive, studenti che vivono con anziani",
+ "paese": "ESP",
+ "regione": "Madrid",
+ "livello": "locale",
+ "temi": [
+  "invecchiamento-solidarieta",
+  "casa-autonomia"
+ ],
+ "parole_chiave": [
+  "convivenza",
+  "studenti",
+  "anziani",
+  "solitudine"
+ ],
+ "problema": "Molti anziani vivono soli e molti studenti fuori sede trovano difficile pagare un alloggio.",
+ "politica": "Solidarios para el Desarrollo, con il Comune di Madrid e otto università, abbina studenti da 18 a 36 anni a persone over 65 che vivono sole. Lo studente non paga affitto, contribuisce alle utenze fino a 100-120 euro al mese e dedica 2-3 ore al giorno alla compagnia. La convivenza dura un anno accademico rinnovabile.",
+ "ente_responsabile": "Solidarios para el Desarrollo; Comune di Madrid; università madrilene",
+ "risultati": "La pagina consultata non riporta numeri sui partecipanti né valutazioni; descrive solo requisiti e impegni.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Nessuna valutazione nelle fonti consultate.",
+ "fonti": [
+  {
+   "titolo": "Convive",
+   "editore": "Universidad Autónoma de Madrid",
+   "url": "https://www.uam.es/uam/voluntariado-cooperacion-solidaridad/convive",
+   "data_pubblicazione": null,
+   "lingua": "es"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

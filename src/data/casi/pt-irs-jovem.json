@@ -12,16 +12,16 @@
   "emigrazione giovanile",
   "under 35"
  ],
- "problema": "Il Portogallo vuole frenare l'emigrazione dei giovani qualificati, attratti da salari piu' alti all'estero.",
- "politica": "Regime di esenzione dell'imposta sul reddito per i lavoratori sotto i 35 anni, della durata di dieci anni: 100% del reddito esente il primo anno, 75% dal secondo al quarto, 50% dal quinto al settimo, 25% dall'ottavo al decimo. Il Governo lo ha ampliato proprio per limitare l'emigrazione giovanile.",
+ "problema": "Il Portogallo vuole frenare l'emigrazione dei giovani qualificati, attratti da salari più alti all'estero.",
+ "politica": "Dal 2025 il nuovo modello di esenzione dell'imposta sul reddito (IRS Jovem) vale per i lavoratori fino a 35 anni (prima 30), per dieci anni: 100% del reddito esente il primo anno, 75% dal secondo al quarto, 50% dal quinto al settimo, 25% dall'ottavo al decimo, con un tetto di 55 volte l'IAS (28.737,50 euro nel 2025). Secondo ECO il Governo lo giustifica come strumento per frenare l'emigrazione giovanile.",
  "ente_responsabile": "Governo del Portogallo - Ministero delle Finanze",
  "anno_avvio": 2025,
  "budget": {
   "importo": 693000000,
   "valuta": "EUR",
-  "nota": "Stima del Ministero delle Finanze del minor gettito fiscale nel 2026 (non e' una dotazione di spesa)."
+  "nota": "Stima del Ministero delle Finanze del minor gettito fiscale nel 2026 (non è una dotazione di spesa)."
  },
- "risultati": "Nella dichiarazione conclusiva della missione Article IV (6 maggio 2026) lo staff del FMI raccomanda di eliminare le esenzioni fiscali specifiche per i giovani: aumentano i costi per il bilancio, creano distorsioni e non c'e' evidenza chiara che frenino l'emigrazione. Il testo non cita il nome 'IRS Jovem'; ECO lo collega esplicitamente alla misura. Il Governo la difende come regime fiscale molto vantaggioso.",
+ "risultati": "Nella dichiarazione conclusiva della missione Article IV (6 maggio 2026) lo staff del FMI raccomanda di eliminare le esenzioni fiscali specifiche per i giovani: aumentano i costi per il bilancio, creano distorsioni e non c'è evidenza chiara che frenino l'emigrazione. Il testo non cita il nome 'IRS Jovem'; ECO lo collega esplicitamente alla misura. Il Governo la difende come regime fiscale molto vantaggioso.",
  "esito": "in_difficolta",
  "motivazione_esito": "Il FMI (dichiarazione di missione del 6 maggio 2026) chiede di invertire la misura per costi e assenza di evidenza di efficacia; il Governo la sostiene.",
  "fonti": [
@@ -37,6 +37,13 @@
    "editore": "ECO",
    "url": "https://eco.sapo.pt/2026/05/06/fmi-pede-que-governo-reverta-irs-jovem-aumenta-custos-e-cria-distorcoes/",
    "data_pubblicazione": "2026-05-06",
+   "lingua": "pt"
+  },
+  {
+   "titolo": "Novo modelo de IRS Jovem em 2025",
+   "editore": "Governo del Portogallo (gov.pt)",
+   "url": "https://www.gov.pt/en/noticias/novo-modelo-de-irs-jovem-em-2025",
+   "data_pubblicazione": "2025-01-03",
    "lingua": "pt"
   }
  ],

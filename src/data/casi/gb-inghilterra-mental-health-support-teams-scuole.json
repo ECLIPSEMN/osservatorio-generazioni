@@ -1,0 +1,41 @@
+{
+ "titolo": "Inghilterra: Mental Health Support Teams nelle scuole",
+ "paese": "GBR",
+ "regione": "Inghilterra",
+ "livello": "nazionale",
+ "temi": [
+  "benessere-salute-mentale",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "salute mentale",
+  "scuole",
+  "giovani",
+  "servizi NHS"
+ ],
+ "problema": "Molti bambini e ragazzi con problemi di salute mentale non ricevono un intervento precoce.",
+ "politica": "Dal 2018-2019 il servizio sanitario inglese costituisce équipe di supporto alla salute mentale che operano in scuole e college. Il Spending Review 2025 ha confermato l'estensione a tutte le scuole d'Inghilterra entro dicembre 2029.",
+ "ente_responsabile": "NHS England; Department for Education",
+ "anno_avvio": 2018,
+ "risultati": "Nel 2025-26 le équipe coprono 5,8 milioni di alunni (60% del totale) e 11.800 scuole e college (48%); 79% degli alunni delle secondarie statali. Un sondaggio nel 2025 su 2.421 istituti (risposta 26%) rileva che il 92% è d'accordo che l'équipe abbia fornito un supporto utile e l'87% che abbia migliorato l'approccio della scuola.",
+ "esito": "in_corso",
+ "motivazione_esito": "La fonte ufficiale riporta copertura e soddisfazione auto-dichiarata degli istituti (tasso di risposta 26%), non risultati clinici.",
+ "fonti": [
+  {
+   "titolo": "Mental Health Support Teams: coverage and school and college experience",
+   "editore": "Department for Education",
+   "url": "https://www.gov.uk/government/publications/mental-health-support-teams-coverage-and-school-and-college-experience",
+   "data_pubblicazione": "2026-06-10",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Mental Health Support Teams coverage and school and college experiences data release",
+   "editore": "Department for Education",
+   "url": "https://assets.publishing.service.gov.uk/media/6a1af3e865bc5f798327f55d/Mental_Health_Support_Teams_coverage_and_school_and_college_experiences_data_release.pdf",
+   "data_pubblicazione": "2026-06-10",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

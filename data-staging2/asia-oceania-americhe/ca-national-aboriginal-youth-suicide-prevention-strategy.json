@@ -1,0 +1,37 @@
+{
+ "titolo": "National Aboriginal Youth Suicide Prevention Strategy (Canada)",
+ "paese": "CAN",
+ "livello": "nazionale",
+ "temi": [
+  "benessere-salute-mentale"
+ ],
+ "parole_chiave": [
+  "prevenzione del suicidio",
+  "giovani indigeni",
+  "Prime Nazioni",
+  "Inuit"
+ ],
+ "problema": "Tra i giovani delle Prime Nazioni e Inuit i tassi di suicidio restano molto più alti della media canadese.",
+ "politica": "La strategia sostiene progetti guidati dalle comunità per i giovani di 10-30 anni delle Prime Nazioni nelle riserve e degli Inuit, rafforzando i fattori protettivi e riducendo quelli di rischio. È iniziata nel 2005 con 65 milioni di dollari in cinque anni, seguiti da altri 75 milioni annunciati nel bilancio 2010.",
+ "ente_responsabile": "Indigenous Services Canada",
+ "anno_avvio": 2005,
+ "budget": {
+  "importo": 140000000,
+  "valuta": "CAD",
+  "nota": "65 milioni (2005-2010) più 75 milioni annunciati nel 2010 per la seconda fase"
+ },
+ "risultati": "Nella prima fase sono stati finanziati circa 200 progetti l'anno. Uno studio speciale e alcuni casi di studio segnalano meno delinquenza e abuso di sostanze, più partecipazione dei giovani e maggiore formazione sulla prevenzione. La pagina precisa che sono indicatori iniziali e che i tassi di suicidio restano molto sopra la media.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "La fonte ufficiale riporta effetti positivi su indicatori intermedi, ma ammette che i tassi di suicidio restano elevati.",
+ "fonti": [
+  {
+   "titolo": "National Aboriginal Youth Suicide Prevention Strategy (NAYSPS) Program Framework",
+   "editore": "Indigenous Services Canada",
+   "url": "https://sac-isc.gc.ca/eng/1576092066815/1576092115467",
+   "data_pubblicazione": null,
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

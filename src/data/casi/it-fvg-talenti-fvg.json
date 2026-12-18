@@ -1,42 +1,42 @@
 {
- "titolo": "Friuli Venezia Giulia: Talenti FVG per far restare e rientrare i giovani qualificati",
- "paese": "ITA",
- "regione": "Friuli Venezia Giulia",
- "livello": "regionale",
- "temi": [
-  "fuga-talenti-rientro",
-  "casa-autonomia"
- ],
- "parole_chiave": [
-  "Talenti FVG",
-  "giovani qualificati",
-  "rientro",
-  "contributo abitativo",
-  "STEM"
- ],
- "problema": "La Regione vuole favorire la permanenza, il rientro e l'attrazione di giovani professionalita' altamente specializzate.",
- "politica": "Il programma (LR 9/2021) prevede, per giovani fino a 35 anni con titoli come ITS Academy, laurea STEM, master o dottorato, un contributo una tantum di 2.000 euro se assunti a tempo indeterminato da un datore privato in regione, piu' 4.000 euro l'anno per tre anni per chi trasferisce residenza e domicilio (con maggiorazioni per comuni montani e per figli minori). Un'altra linea finanzia le imprese, fino a 5.000 euro l'anno, per iniziative di recruiting rivolte a questi giovani.",
- "ente_responsabile": "Regione autonoma Friuli Venezia Giulia",
- "anno_avvio": 2021,
- "risultati": "Le pagine ufficiali lette non riportano numero di domande, beneficiari ne' risultati.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Nelle fonti ufficiali non ci sono dati di attuazione o valutazioni.",
- "fonti": [
-  {
-   "titolo": "Talenti FVG: incentivi ai giovani altamente specializzati",
-   "editore": "Regione autonoma Friuli Venezia Giulia",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/formazione-lavoro/lavoro/FOGLIA136/",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  },
-  {
-   "titolo": "Talenti FVG: incentivi alle imprese per attrarre giovani professionalita'",
-   "editore": "Regione autonoma Friuli Venezia Giulia",
-   "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/formazione-lavoro/lavoro/FOGLIA138/",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "titolo": "Friuli Venezia Giulia: Talenti FVG per far restare e rientrare i giovani qualificati",
+  "paese": "ITA",
+  "regione": "Friuli Venezia Giulia",
+  "livello": "regionale",
+  "temi": [
+    "fuga-talenti-rientro",
+    "casa-autonomia"
+  ],
+  "parole_chiave": [
+    "Talenti FVG",
+    "giovani qualificati",
+    "rientro",
+    "contributo abitativo",
+    "STEM"
+  ],
+  "problema": "La Regione vuole favorire la permanenza, il rientro e l'attrazione di giovani professionalità altamente specializzate.",
+  "politica": "Il programma (LR 9/2021) prevede, per giovani fino a 35 anni con titoli come ITS Academy, laurea STEM, master o dottorato, un contributo una tantum di 2.000 euro se assunti a tempo indeterminato da un datore privato in regione, più 4.000 euro l'anno per tre anni per chi trasferisce residenza e domicilio (con maggiorazioni per comuni montani e per figli minori). Un'altra linea finanzia le imprese, fino a 5.000 euro l'anno, per iniziative di recruiting rivolte a questi giovani.",
+  "ente_responsabile": "Regione autonoma Friuli Venezia Giulia",
+  "anno_avvio": 2021,
+  "risultati": "Le pagine ufficiali lette non riportano numero di domande, beneficiari né risultati.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "Nelle fonti ufficiali non ci sono dati di attuazione o valutazioni.",
+  "fonti": [
+    {
+      "titolo": "Talenti FVG: incentivi ai giovani altamente specializzati",
+      "editore": "Regione autonoma Friuli Venezia Giulia",
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/formazione-lavoro/lavoro/FOGLIA136/",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    },
+    {
+      "titolo": "Talenti FVG: incentivi alle imprese per attrarre giovani professionalità",
+      "editore": "Regione autonoma Friuli Venezia Giulia",
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/formazione-lavoro/lavoro/FOGLIA138/",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

@@ -1,0 +1,34 @@
+{
+ "titolo": "Bonus giovani: esonero contributivo per assumere under 35 a tempo indeterminato",
+ "paese": "ITA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "decontribuzione",
+  "under 35",
+  "assunzioni stabili",
+  "decreto Coesione",
+  "Mezzogiorno"
+ ],
+ "problema": "I giovani entrano nel lavoro prevalentemente con contratti precari e instabili.",
+ "politica": "Il decreto Coesione (D.L. 60/2024) esonera i datori privati dal 100% dei contributi a loro carico, fino a 500 euro al mese per 24 mesi, per assunzioni o stabilizzazioni a tempo indeterminato di under 35 mai occupati a tempo indeterminato. Nelle regioni della ZES unica del Mezzogiorno il tetto sale a 650 euro.",
+ "ente_responsabile": "Governo italiano; INPS",
+ "anno_avvio": 2024,
+ "risultati": "Le assunzioni coperte vanno dal 1° settembre 2024 al 31 dicembre 2025 e la domanda INPS è attiva dal 16 maggio 2025 (circolare 90/2025). La fonte letta non riporta numeri di rapporti incentivati né effetti.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "La pagina INPS descrive regole operative; non è stata trovata una valutazione.",
+ "fonti": [
+  {
+   "titolo": "Bonus giovani under 35: requisiti e istruzioni",
+   "editore": "INPS",
+   "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.05.bonus-giovani-under-35-requisiti-e-istruzioni.html",
+   "data_pubblicazione": "2025-05-13",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

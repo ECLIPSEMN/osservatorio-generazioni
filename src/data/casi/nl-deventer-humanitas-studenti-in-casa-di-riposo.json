@@ -1,0 +1,41 @@
+{
+ "titolo": "Deventer: studenti che vivono gratis nella casa di riposo Humanitas",
+ "paese": "NLD",
+ "regione": "Deventer",
+ "livello": "locale",
+ "temi": [
+  "invecchiamento-solidarieta",
+  "casa-autonomia",
+  "benessere-salute-mentale"
+ ],
+ "parole_chiave": [
+  "casa di riposo",
+  "studenti",
+  "solitudine",
+  "intergenerazionale"
+ ],
+ "problema": "Gli anziani nelle strutture residenziali rischiano solitudine e isolamento, mentre gli studenti cercano alloggi economici.",
+ "politica": "La residenza Humanitas ospita studenti senza affitto in cambio di tempo trascorso con gli anziani come buoni vicini (almeno 30 ore al mese secondo la fonte). Gli studenti non pagano la camera, possono entrare e uscire liberamente e non devono disturbare gli ospiti.",
+ "ente_responsabile": "Humanitas (direttrice Gea Sijpkes)",
+ "risultati": "Nel 2015 la struttura ospitava sei studenti di due università e circa 160 anziani. Responsabili riferiscono che gli studenti guardano lo sport con i residenti, festeggiano compleanni e fanno compagnia ai malati, e che questo aiuta a ridurre l'isolamento. Non è citata una valutazione formale.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Le fonti (PBS, The Conversation) riportano solo testimonianze e il disegno del progetto, senza dati di valutazione; la seconda nota anzi che l'impatto sugli studenti sembra ancora da esplorare.",
+ "fonti": [
+  {
+   "titolo": "Dutch retirement home offers rent-free housing to students, with one condition",
+   "editore": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/rundown/dutch-retirement-home-offers-rent-free-housing-students-one-condition",
+   "data_pubblicazione": "2015-04-05",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Here's why some Dutch university students are living in nursing homes",
+   "editore": "The Conversation (Johanna Harris, University of Exeter)",
+   "url": "https://theconversation.com/heres-why-some-dutch-university-students-are-living-in-nursing-homes-68253",
+   "data_pubblicazione": "2016-11-29",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

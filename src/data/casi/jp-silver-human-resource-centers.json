@@ -1,0 +1,38 @@
+{
+ "titolo": "Silver Human Resource Centers (Giappone)",
+ "paese": "JPN",
+ "livello": "nazionale",
+ "temi": [
+  "invecchiamento-solidarieta"
+ ],
+ "parole_chiave": [
+  "lavoro degli anziani",
+  "lavori leggeri",
+  "centri silver",
+  "invecchiamento attivo"
+ ],
+ "problema": "Il Giappone ha una delle popolazioni più anziane al mondo e molti pensionati vogliono continuare a lavorare in modo flessibile.",
+ "politica": "I Silver Human Resource Centers sono organizzazioni su base associativa che offrono ad anziani e pensionati lavori temporanei, di breve durata o leggeri, come potatura, pulizie e gestione di parcheggi per biciclette. Per i servizi di intermediazione e somministrazione una modifica di legge consente fino a 40 ore settimanali. Il Ministero della Salute li cita tra le misure per l'occupazione degli anziani, insieme all'obbligo di fare il possibile per garantire lavoro fino a 70 anni (in vigore dal 1° aprile 2021).",
+ "ente_responsabile": "Ministero della Salute, del Lavoro e del Welfare (Giappone)",
+ "risultati": "Le fonti consultate descrivono il modello ma non riportano valutazioni quantitative degli esiti.",
+ "esito": "non_ancora_valutato",
+ "motivazione_esito": "Nessuna delle fonti aperte contiene dati di impatto.",
+ "fonti": [
+  {
+   "titolo": "Age of the 100-Year Life - Current State of Employment Measures for the Elderly",
+   "editore": "Ministry of Health, Labour and Welfare (Japan)",
+   "url": "https://www.mhlw.go.jp/content/10500000/001086776.pdf",
+   "data_pubblicazione": "2023-03",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Silver Human Resources Centers",
+   "editore": "Nomura Research Institute",
+   "url": "https://www.nri.com/en/knowledge/report/20170301_2.html",
+   "data_pubblicazione": "2017-03-01",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

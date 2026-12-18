@@ -13,12 +13,12 @@
   "istruzione professionale"
  ],
  "problema": "Molti giovani neozelandesi lasciano la scuola con poche o nessuna qualifica e hanno difficoltà ad accedere alla formazione professionale.",
- "politica": "Il fondo Youth Guarantee finanzia la formazione terziaria gratuita per i giovani tra 16 e 24 anni. Con il bilancio 2026 il governo ha stanziato 86,9 milioni di dollari neozelandesi per aggiungere 1.000 posti ogni anno dal 1° luglio 2026, usando risorse liberate dalla fine del programma Fees Free.",
+ "politica": "Il fondo Youth Guarantee finanzia la formazione terziaria gratuita per i giovani tra 16 e 24 anni. Con il bilancio 2026 il governo ha stanziato 86,9 milioni di dollari neozelandesi per aggiungere 1.000 posti su base permanente dal 1° luglio 2026, usando risorse liberate dalla fine dell'ultimo anno del programma Fees Free.",
  "ente_responsabile": "Tertiary Education Commission; Ministry of Education (Nuova Zelanda)",
  "budget": {
   "importo": 86908000,
   "valuta": "NZD",
-  "nota": "Finanziamento operativo per 1.000 posti aggiuntivi, bilancio 2026"
+  "nota": "Finanziamento operativo per 1.000 posti aggiuntivi, bilancio 2026; secondo RNZ circa 22 milioni l'anno, 87 milioni in quattro anni."
  },
  "risultati": "La fonte letta descrive l'espansione dei posti ma non riporta valutazioni dei risultati dei partecipanti.",
  "esito": "non_ancora_valutato",
@@ -28,6 +28,13 @@
    "titolo": "Tertiary education initiatives, Budget 2026",
    "editore": "Ministry of Education, New Zealand",
    "url": "https://www.education.govt.nz/our-work/publications/corporate-documents/budget-2026/tertiary-education-initiatives",
+   "data_pubblicazione": "2026-05-28",
+   "lingua": "en"
+  },
+  {
+   "titolo": "Boost for trades training as tertiary subsidies frozen",
+   "editore": "RNZ (via Otago Daily Times)",
+   "url": "https://www.odt.co.nz/news/national/boost-for-trades-training-as-tertiary-subsidies-frozen-da03lr2i",
    "data_pubblicazione": "2026-05-28",
    "lingua": "en"
   }

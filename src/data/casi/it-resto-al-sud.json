@@ -1,54 +1,47 @@
 {
- "titolo": "Resto al Sud: incentivi all'autoimpiego e alle nuove imprese nel Mezzogiorno",
- "paese": "ITA",
- "livello": "nazionale",
- "temi": [
-  "imprenditoria-giovanile",
-  "spopolamento-aree-interne",
-  "lavoro-neet"
- ],
- "parole_chiave": [
-  "autoimpiego",
-  "Mezzogiorno",
-  "startup",
-  "fondo perduto",
-  "Invitalia"
- ],
- "problema": "Nel Mezzogiorno la creazione di nuove imprese e di lavoro autonomo da parte di giovani e disoccupati e' stata considerata un modo per contrastare la mancanza di lavoro e lo svuotamento dei territori.",
- "politica": "Misura gestita da Invitalia, istituita dal DL 91/2017 e operativa dal gennaio 2018. Sostiene nuove attivita' imprenditoriali e libero-professionali nelle regioni del Sud, nel cratere sismico del Centro Italia e nelle isole minori, con un mix di contributo a fondo perduto e finanziamento bancario agevolato. Il limite d'eta' e' stato alzato piu' volte (oggi sotto i 56 anni). Lo sportello e' chiuso dal 14 ottobre 2025.",
- "ente_responsabile": "Invitalia, per conto della Presidenza del Consiglio dei ministri",
- "anno_avvio": 2017,
- "budget": {
-  "importo": 1250000000,
-  "valuta": "EUR",
-  "nota": "Dotazione indicata da Invitalia; cofinanziamento del Programma nazionale Giovani, donne e lavoro FSE+ 2021-2027."
- },
- "risultati": "Secondo Invitalia (dati al 1 ottobre 2026) i progetti finanziati sono 20.062, con 854 milioni di euro di agevolazioni nette e 64.991 posti di lavoro indicati. Il documento di valutazione del Nucleo di valutazione della coesione (2020) osserva che il numero di domande e di agevolazioni dice poco su chi c'e' dietro le domande e sulla sopravvivenza delle imprese, e segnala che nel secondo semestre 2019 solo un quinto delle domande e' stato ammesso.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Le fonti lette riportano dati di monitoraggio e una valutazione preliminare (NUVAP, 2020), ma non una valutazione di impatto su sopravvivenza delle imprese o occupazione aggiuntiva.",
- "fonti": [
-  {
-   "titolo": "Resto al Sud",
-   "editore": "Invitalia",
-   "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud",
-   "data_pubblicazione": null,
-   "lingua": "it"
+  "titolo": "Resto al Sud: incentivi all'autoimpiego e alle nuove imprese nel Mezzogiorno",
+  "paese": "ITA",
+  "livello": "nazionale",
+  "temi": [
+    "imprenditoria-giovanile",
+    "spopolamento-aree-interne",
+    "lavoro-neet"
+  ],
+  "parole_chiave": [
+    "autoimpiego",
+    "Mezzogiorno",
+    "startup",
+    "fondo perduto",
+    "Invitalia"
+  ],
+  "problema": "Nel Mezzogiorno la creazione di nuove imprese e di lavoro autonomo da parte di giovani e disoccupati è stata considerata un modo per contrastare la mancanza di lavoro e lo svuotamento dei territori.",
+  "politica": "Misura gestita da Invitalia, attiva dal 15 gennaio 2018. Sostiene nuove attività imprenditoriali e libero-professionali nelle regioni del Sud, nel cratere sismico del Centro Italia e nelle isole minori, con un mix di contributo a fondo perduto e finanziamento bancario agevolato. Il limite d'età attuale è sotto i 56 anni. Lo sportello è chiuso dal 14 ottobre 2025.",
+  "ente_responsabile": "Invitalia, per conto della Presidenza del Consiglio dei ministri",
+  "anno_avvio": 2018,
+  "budget": {
+    "importo": 1250000000,
+    "valuta": "EUR",
+    "nota": "Dotazione indicata da Invitalia; cofinanziamento del Programma nazionale Giovani, donne e lavoro FSE+ 2021-2027."
   },
-  {
-   "titolo": "Piano di valutazione della politica di coesione 2014-20: per chi e dove sono piu' efficaci le misure per l'autoimpiego (scheda sintetica)",
-   "editore": "Nucleo di valutazione e analisi per la programmazione (NUVAP) - valutazionecoesione.it",
-   "url": "https://www.valutazionecoesione.it/valutazioni/doc/resto-al-sud/RaS_scheda-sintetica.pdf",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  },
-  {
-   "titolo": "Resto al Sud",
-   "editore": "Wikipedia",
-   "url": "https://it.wikipedia.org/wiki/Resto_al_Sud",
-   "data_pubblicazione": null,
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "risultati": "Secondo Invitalia (dati al 1 ottobre 2026) i progetti finanziati sono 20.062, con 854 milioni di euro di agevolazioni nette e 64.991 posti di lavoro indicati. Il documento di valutazione del Nucleo di valutazione della coesione (2020) osserva che il numero di domande e di agevolazioni dice poco su chi c'è dietro le domande e sulla sopravvivenza delle imprese, e segnala che nel secondo semestre 2019 solo un quinto delle domande è stato ammesso.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "Le fonti lette riportano dati di monitoraggio e una valutazione preliminare (NUVAP, 2020), ma non una valutazione di impatto su sopravvivenza delle imprese o occupazione aggiuntiva.",
+  "fonti": [
+    {
+      "titolo": "Resto al Sud",
+      "editore": "Invitalia",
+      "url": "https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    },
+    {
+      "titolo": "Piano di valutazione della politica di coesione 2014-20: per chi e dove sono più efficaci le misure per l'autoimpiego (scheda sintetica)",
+      "editore": "Nucleo di valutazione e analisi per la programmazione (NUVAP) - valutazionecoesione.it",
+      "url": "https://www.valutazionecoesione.it/valutazioni/doc/resto-al-sud/RaS_scheda-sintetica.pdf",
+      "data_pubblicazione": null,
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

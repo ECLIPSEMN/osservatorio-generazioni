@@ -1,0 +1,39 @@
+{
+ "titolo": "Scuola Viva: scuole campane aperte al territorio contro la povertà educativa",
+ "paese": "ITA",
+ "regione": "Campania",
+ "livello": "regionale",
+ "temi": [
+  "istruzione-competenze",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "Scuola Viva",
+  "povertà educativa",
+  "scuole aperte",
+  "FSE+",
+  "Campania"
+ ],
+ "problema": "In Campania la dispersione scolastica e la povertà educativa sono più forti nei contesti fragili, dove la scuola è spesso l'unico presidio educativo.",
+ "politica": "Il programma finanzia laboratori extracurricolari proposti dalle scuole con partner del territorio, per aprire gli istituti alla comunità. Dal 2022 è sostenuto dal PR FSE+ 2021-2027 in continuità con il ciclo 2014-2020. Le «Azioni di accompagnamento» coinvolgono il Terzo settore.",
+ "ente_responsabile": "Regione Campania",
+ "budget": {
+  "importo": 25000000,
+  "valuta": "EUR",
+  "nota": "Dotazione della prima annualità (a.s. 2022/2023); costo ammesso 24,99 milioni."
+ },
+ "risultati": "La prima annualità ha finanziato 476 progetti in 173 comuni (circa il 31% dei 550 comuni campani), con 33.470 destinatari. Nei sondaggi oltre il 90% di dirigenti e docenti rileva più competenze specifiche, e tra studenti e famiglie l'80% indica più motivazione ad andare a scuola.",
+ "esito": "risultati_positivi",
+ "motivazione_esito": "L'executive summary della valutazione regionale (2025) conclude che gli obiettivi principali sono stati raggiunti; i dati sono però soprattutto percezioni raccolte con indagini, senza gruppo di controllo.",
+ "fonti": [
+  {
+   "titolo": "Executive Summary - Valutazione Scuola Viva I annualità e Azioni di accompagnamento",
+   "editore": "Regione Campania - FSE",
+   "url": "https://fse.regione.campania.it/wp-content/uploads/2026/04/20250730_Scuola-Viva_-Executive-Summary_Pubbl.pdf",
+   "data_pubblicazione": "2025-07-30",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

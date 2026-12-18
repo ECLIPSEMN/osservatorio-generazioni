@@ -1,47 +1,47 @@
 {
- "titolo": "Emilia-Romagna: legge e bandi sulle cooperative di comunita'",
- "paese": "ITA",
- "regione": "Emilia-Romagna",
- "livello": "regionale",
- "temi": [
-  "spopolamento-aree-interne",
-  "imprenditoria-giovanile",
-  "partecipazione-rappresentanza"
- ],
- "parole_chiave": [
-  "cooperative di comunita'",
-  "aree interne",
-  "montagna",
-  "innovazione sociale"
- ],
- "problema": "Nelle zone montane, nelle aree interne e in alcune periferie urbane mancano servizi e occasioni di lavoro, e le cooperative di comunita' erano prive di un quadro normativo regionale chiaro.",
- "politica": "La legge regionale 12/2022 riconosce le cooperative di comunita', crea un elenco regionale e permette alla Regione di concedere contributi per la costituzione, lo sviluppo e gli interventi. Il bando 2025 ha stanziato 250.000 euro: fino a 3.200 euro per l'avviamento e il consolidamento e fino al 70% (massimo 10.000 euro) per investimenti.",
- "ente_responsabile": "Regione Emilia-Romagna",
- "anno_avvio": 2022,
- "budget": {
-  "importo": 250000,
-  "valuta": "EUR",
-  "nota": "Dotazione del bando 2025."
- },
- "risultati": "Nel 2021, secondo le centrali cooperative citate nella relazione al progetto di legge, esistevano 33 cooperative di comunita' associate, di cui 26 in aree interne o rurali. Il bando 2025 era rivolto a 30 cooperative iscritte all'elenco e a quattro con iscrizione sospesa; la graduatoria e' stata approvata con delibera GPG/2025/1660, senza dettaglio dei risultati.",
- "esito": "non_ancora_valutato",
- "motivazione_esito": "Le fonti riportano la norma, la dotazione e la graduatoria ma non valutazioni sugli effetti su spopolamento o occupazione giovanile.",
- "fonti": [
-  {
-   "titolo": "Progetto di legge 'Disposizioni in materia di cooperative di comunita'' - Relazione illustrativa",
-   "editore": "Bollettino Ufficiale Regione Emilia-Romagna",
-   "url": "https://bur.regione.emilia-romagna.it/area-bollettini/bollettini-in-lavorazione/supplemento-speciale-n-73-del-13-o4.2022.2022-04-13.5099477238/relazione-1/relazione",
-   "data_pubblicazione": "2022-04-13",
-   "lingua": "it"
+  "titolo": "Emilia-Romagna: legge e bandi sulle cooperative di comunità",
+  "paese": "ITA",
+  "regione": "Emilia-Romagna",
+  "livello": "regionale",
+  "temi": [
+    "spopolamento-aree-interne",
+    "imprenditoria-giovanile",
+    "partecipazione-rappresentanza"
+  ],
+  "parole_chiave": [
+    "cooperative di comunità",
+    "aree interne",
+    "montagna",
+    "innovazione sociale"
+  ],
+  "problema": "Nelle zone montane, nelle aree interne e in alcune periferie urbane mancano servizi e occasioni di lavoro, e le cooperative di comunità erano prive di un quadro normativo regionale chiaro.",
+  "politica": "La legge regionale 12/2022 riconosce le cooperative di comunità, crea un elenco regionale e permette alla Regione di concedere contributi per la costituzione, lo sviluppo e gli interventi. Il bando 2025 ha stanziato 250.000 euro: fino a 3.200 euro per l'avviamento e il consolidamento e fino al 70% (massimo 10.000 euro) per investimenti.",
+  "ente_responsabile": "Regione Emilia-Romagna",
+  "anno_avvio": 2022,
+  "budget": {
+    "importo": 250000,
+    "valuta": "EUR",
+    "nota": "Dotazione del bando 2025."
   },
-  {
-   "titolo": "Bando per le cooperative di comunita' 2025",
-   "editore": "Regione Emilia-Romagna - Politiche territoriali",
-   "url": "https://politicheterritoriali.regione.emilia-romagna.it/leggi-atti-bandi/bandi/cooperative-comunita/bando-per-le-cooperative-di-comunita-2025",
-   "data_pubblicazione": "2025-07-11",
-   "lingua": "it"
-  }
- ],
- "data_verifica": "2026-12-18",
- "aggiunto_il": "2026-12-18"
+  "risultati": "Nel 2021, secondo le centrali cooperative citate nella relazione al progetto di legge, esistevano 33 cooperative di comunità associate, di cui 26 in aree interne o rurali. Il bando 2025 era rivolto a 30 cooperative iscritte all'elenco e a quattro con iscrizione sospesa; la graduatoria è stata approvata con delibera GPG/2025/1660, senza dettaglio dei risultati.",
+  "esito": "non_ancora_valutato",
+  "motivazione_esito": "Le fonti riportano la norma, la dotazione e la graduatoria ma non valutazioni sugli effetti su spopolamento o occupazione giovanile.",
+  "fonti": [
+    {
+      "titolo": "Progetto di legge 'Disposizioni in materia di cooperative di comunità - Relazione illustrativa",
+      "editore": "Bollettino Ufficiale Regione Emilia-Romagna",
+      "url": "https://bur.regione.emilia-romagna.it/area-bollettini/bollettini-in-lavorazione/supplemento-speciale-n-73-del-13-o4.2022.2022-04-13.5099477238/relazione-1/relazione",
+      "data_pubblicazione": "2022-04-13",
+      "lingua": "it"
+    },
+    {
+      "titolo": "Bando per le cooperative di comunità 2025",
+      "editore": "Regione Emilia-Romagna - Politiche territoriali",
+      "url": "https://politicheterritoriali.regione.emilia-romagna.it/leggi-atti-bandi/bandi/cooperative-comunita/bando-per-le-cooperative-di-comunita-2025",
+      "data_pubblicazione": "2025-07-11",
+      "lingua": "it"
+    }
+  ],
+  "data_verifica": "2026-12-18",
+  "aggiunto_il": "2026-12-18"
 }

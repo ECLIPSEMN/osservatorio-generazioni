@@ -1,0 +1,32 @@
+{
+ "titolo": "Formazione in competenze socio-emotive per giovani urbani (Tanzania)",
+ "paese": "TZA",
+ "livello": "nazionale",
+ "temi": [
+  "lavoro-neet",
+  "istruzione-competenze"
+ ],
+ "parole_chiave": [
+  "competenze socio-emotive",
+  "RCT",
+  "genere",
+  "Tanzania"
+ ],
+ "problema": "Molti giovani urbani tanzaniani non studiano né lavorano a tempo pieno e le competenze trasversali sono spesso ritenute un freno all'occupazione.",
+ "politica": "Un programma di formazione ha assegnato in modo casuale 4.728 giovani a tre curricula (consapevolezza, gestione, combinato) o a un gruppo di controllo.",
+ "ente_responsabile": "Ricercatori della Banca mondiale (Cassidy, Das, Delavallade, Kipchumba, Sulaiman)",
+ "risultati": "Le competenze dichiarate sono migliorate nel breve periodo ma i guadagni sono svaniti dopo un anno. Solo gli uomini in cerca di lavoro all'inizio hanno avuto guadagni occupazionali modesti ma duraturi; per le donne nessun miglioramento.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "Lo studio randomizzato rileva effetti solo su un sottogruppo e nessun effetto per le donne.",
+ "fonti": [
+  {
+   "titolo": "Gender and Goals Matter for Youth Employment: Returns to Socio-Emotional Skills Training in Tanzania",
+   "editore": "Banca mondiale, Policy Research Working Paper 11399",
+   "url": "https://ideas.repec.org/p/wbk/wbrwps/11399.html",
+   "data_pubblicazione": "2026",
+   "lingua": "en"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}

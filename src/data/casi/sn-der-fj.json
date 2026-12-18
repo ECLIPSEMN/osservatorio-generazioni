@@ -13,7 +13,7 @@
   "finanziamento"
  ],
  "problema": "In Senegal giovani e donne hanno difficoltà di accesso al credito per avviare o far crescere piccole imprese e creare occupazione.",
- "politica": "Nel 2017 lo Stato ha creato la DER/FJ per finanziare e accompagnare micro, piccole e medie imprese guidate da giovani e donne. L'Agenzia francese di sviluppo sostiene il programma PAVIE I con un prestito sovrano di 20 milioni di euro, in un quadro di finanziamento complessivo di circa 113 milioni con la Banca africana di sviluppo e lo Stato.",
+ "politica": "La DER/FJ è stata creata con decreto del 15 novembre 2017 per finanziare e accompagnare micro, piccole e medie imprese guidate da giovani e donne. L'Agenzia francese di sviluppo sostiene il progetto PAVIE I (30 giugno 2020 - 30 giugno 2025, concluso) con un prestito sovrano di 20 milioni di euro, in un quadro di finanziamento complessivo di circa 113 milioni con la Banca africana di sviluppo e lo Stato.",
  "ente_responsabile": "DER/FJ, Governo del Senegal",
  "anno_avvio": 2017,
  "budget": {
@@ -21,15 +21,22 @@
   "valuta": "EUR",
   "nota": "Finanziamento complessivo del progetto PAVIE I, di cui 20 milioni di euro dell'AFD."
  },
- "risultati": "Nelle fonti aperte non è stata verificata alcuna valutazione indipendente degli effetti su occupazione o redditi. La scheda AFD descrive obiettivi e finanziamento, non risultati misurati.",
+ "risultati": "Secondo Financial Afrik (novembre 2022), dal 2017 la DER/FJ dichiarava oltre 203.000 imprenditori accompagnati, circa 92 miliardi di franchi CFA investiti e oltre 343.000 crediti; sono cifre di attività dell'ente, non una valutazione degli effetti su occupazione o redditi. Nelle fonti aperte non è stata verificata alcuna valutazione indipendente.",
  "esito": "non_ancora_valutato",
- "motivazione_esito": "La fonte consultata (AFD) descrive solo il progetto e i fondi; non sono stati letti rapporti di valutazione.",
+ "motivazione_esito": "Le fonti consultate (AFD, Financial Afrik) descrivono progetto, fondi e cifre di attività; non sono stati letti rapporti di valutazione.",
  "fonti": [
   {
    "titolo": "Appui et valorisation des initiatives entrepreneuriales des femmes et des jeunes (PAVIE I)",
    "editore": "Agence Française de Développement",
    "url": "https://www.afd.fr/fr/projets/appui-et-valorisation-des-initiatives-entrepreneuriales-des-femmes-et-des-jeunes",
    "data_pubblicazione": null,
+   "lingua": "fr"
+  },
+  {
+   "titolo": "Sénégal : la DER/FJ célèbre ses 5 ans et 203 000 initiatives pour les entrepreneurs",
+   "editore": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2022/11/12/senegal-la-der-fj-celebre-ses-5-ans-et-203-000-initiatives-pour-les-entrepreneurs/",
+   "data_pubblicazione": "2022-11-12",
    "lingua": "fr"
   }
  ],

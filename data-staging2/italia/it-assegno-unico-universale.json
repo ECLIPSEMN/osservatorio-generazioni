@@ -1,0 +1,48 @@
+{
+ "titolo": "Assegno unico e universale per i figli",
+ "paese": "ITA",
+ "livello": "nazionale",
+ "temi": [
+  "natalita-famiglie",
+  "equita-intergenerazionale"
+ ],
+ "parole_chiave": [
+  "assegno unico",
+  "figli a carico",
+  "natalità",
+  "povertà minorile",
+  "ISEE"
+ ],
+ "problema": "Il sistema italiano di sostegni ai figli era frammentato e escludeva lavoratori autonomi e incapienti. La natalità resta tra le più basse dell'area OCSE.",
+ "politica": "Dal 1° marzo 2022 l'INPS paga un assegno mensile per ogni figlio a carico, con importo base modulato sull'ISEE e maggiorazioni per numero di figli, disabilità e altre condizioni. Ha sostituito assegni familiari, assegno di natalità, premio alla nascita e altre misure e ha assorbito le detrazioni per figli fino a 21 anni.",
+ "ente_responsabile": "INPS; Governo italiano",
+ "anno_avvio": 2022,
+ "risultati": "Un lavoro preliminare di Dal Bianco, De Paola e Parodi su dati amministrativi INPS suggerisce un effetto positivo ma temporaneo sulla fertilità. Prima dell'avvio, la Banca d'Italia aveva stimato con microsimulazione una riduzione notevole di disuguaglianza e povertà assoluta, soprattutto minorile; è una stima ex ante, non una valutazione degli effetti reali.",
+ "esito": "risultati_misti",
+ "motivazione_esito": "L'unica evidenza ex post letta (abstract INPS Visiting Scholars, risultati preliminari) indica un effetto sulla fertilità positivo ma temporaneo.",
+ "fonti": [
+  {
+   "titolo": "Osservatorio statistico sull'Assegno Unico Universale - luglio 2025",
+   "editore": "INPS",
+   "url": "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/osservatori-statistici/osservatorio-auu/Osservatorio_AUU_luglio2025.pdf",
+   "data_pubblicazione": "2025-07",
+   "lingua": "it"
+  },
+  {
+   "titolo": "Child-Related Transfers, Household Labor Supply, and Fertility (abstract)",
+   "editore": "INPS Visiting Scholars",
+   "url": "https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/attivita-ricerca/visitinps-scholars/2024/Abstract_12_03.pdf",
+   "data_pubblicazione": "2024-04",
+   "lingua": "it"
+  },
+  {
+   "titolo": "L'assegno unico e universale per i figli: aspetti di equità ed efficienza (QEF n. 636)",
+   "editore": "Banca d'Italia",
+   "url": "https://www.bancaditalia.it/pubblicazioni/qef/2021-0636/index.html",
+   "data_pubblicazione": "2021-07",
+   "lingua": "it"
+  }
+ ],
+ "data_verifica": "2026-12-18",
+ "aggiunto_il": "2026-12-18"
+}
